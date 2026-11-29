@@ -14,7 +14,7 @@ Module Python tính **volume profile** và **TPO (Market Profile)** theo ngày, 
 pip install -e .            # numpy, pandas, matplotlib
 pip install -e ".[yfinance]"   # nếu muốn tải dữ liệu Yahoo
 pip install -e ".[mt5]"        # nếu lấy dữ liệu từ MetaTrader 5 (Windows)
-pytest -q                      # 58 test, dữ liệu tổng hợp, không cần mạng
+pytest -q                      # 59 test, dữ liệu tổng hợp, không cần mạng
 ```
 
 ## Chạy nhanh bằng dòng lệnh
@@ -133,7 +133,7 @@ Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `ohlc_h4` 
 - Dựng từ đúng nến 1h của profile tháng và khối `ohlc` D1 (cùng mã, cùng `cfd_scale` / `cfd_shift`), nên gộp các nến H4 cùng `d` sẽ ra đúng nến D1.
 - `t` là giờ bắt đầu nến theo giờ sàn (`tz`), `d` là ngày giao dịch (cùng quy ước với `ohlc.bars[].d` và `week.start`/`end`). Nến 4 giờ được neo theo giờ chuyển phiên `roll_hour`: CME 17:00, 21:00, 01:00, 05:00, 09:00, 13:00 CT; chỉ số châu Âu (roll 0) 08:00, 12:00, 16:00.
 - 120 nến gần nhất (khoảng 4 tuần với futures CME, 8 tuần với chỉ số cash châu Âu). Nến chưa xong bị bỏ: đủ 4 giờ, hoặc với nến chứa giờ đóng cửa thì sau giờ đóng cửa + 20 phút.
-- Ảnh `<MÃ>_h4.png`: nến H4, vùng giá trị (VAL–VAH) và POC của từng tuần tô trên đúng các nến của tuần đó (tuần đang hình thành tô gạch chéo, POC chấm), POC/VAH/VAL của tuần tham chiếu (`week`) kéo sang mép phải có nhãn. Panel dưới là MFI(14) H4 (khối `mfi_h4`), có đường nối hai điểm swing nếu có phân kỳ.
+- Ảnh `<MÃ>_h4.png`: nến H4, vùng giá trị (VAL–VAH) và POC của từng tuần tô trên đúng các nến của tuần đó (tuần đang hình thành tô gạch chéo, POC chấm), POC/VAH/VAL của tuần tham chiếu (`week`) kéo sang mép phải có nhãn. Panel giữa là volume H4: volume của chính nến H4 (futures, KOSPI, CSI300, A50); với chỉ số cash không có volume (FDAX, HSI…) là volume của ETF proxy dùng cho MFI, tiêu đề panel ghi rõ nguồn. Panel dưới là MFI(14) H4 (khối `mfi_h4`), có đường nối hai điểm swing nếu có phân kỳ.
 - Lỗi của một mã chỉ ghi `"ohlc_h4": {"error": "..."}`; lỗi vẽ ảnh ghi vào `ohlc_h4.error` nhưng vẫn giữ nến.
 
 ### MFI(14) khung H4
@@ -149,7 +149,7 @@ Khối `mfi_h4` có cùng cấu trúc với khối `mfi` D1 (xem mục dưới),
   "divergence": "bullish",
   "divergence_points": [{"t": "2026-11-20 16:00", "d": "2026-11-20", "mfi": 4.4, "c": 204.65},
                         {"t": "2026-11-25 16:00", "d": "2026-11-25", "mfi": 21.0, "c": 203.95}],
-  "series": [{"t": "2026-11-27 16:00", "d": "2026-11-27", "mfi": 40.6, "c": 209.6}, ...],   // 120 nến H4
+  "series": [{"t": "2026-11-27 16:00", "d": "2026-11-27", "mfi": 40.6, "c": 209.6, "v": 10814}, ...],   // 120 nến H4
   "error": null
 }
 ```
@@ -173,7 +173,7 @@ Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `mfi` (cá
   "cross": null,                       // above_80/below_80/above_20/below_20/above_50/below_50 ở phiên cuối
   "divergence": null,                  // bearish / bullish trong 20 phiên gần nhất
   "divergence_points": null,           // [P1, P2]: hai điểm swing của phân kỳ (cùng dạng phần tử series), null nếu không có
-  "series": [{"d": "2026-11-27", "mfi": 32.4, "c": 22.84}, ...],   // 60 phiên, c = giá đóng cửa của mã tính MFI
+  "series": [{"d": "2026-11-27", "mfi": 32.4, "c": 22.84, "v": 562930083}, ...],   // 60 phiên, c / v = giá đóng cửa / volume của mã tính MFI
   "error": null
 }
 ```
@@ -183,7 +183,7 @@ Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `mfi` (cá
 - MFI = 100 − 100 / (1 + Σflow dương 14 phiên / Σflow âm 14 phiên). Σâm = 0 → 100; cả hai = 0 → `null`.
 - Tải 1 năm nến D1 (~250 phiên). Nến hôm nay bị bỏ nếu phiên của sàn niêm yết mã đó chưa đóng cửa (giờ đóng cửa + 20 phút, theo giờ địa phương của sàn); nến có ngày lớn hơn ngày địa phương (futures CME sau 17:00 CT) cũng bị bỏ.
 - `cross`: so MFI phiên cuối với phiên trước. Nếu cắt nhiều mốc trong một phiên, ghi mốc gần giá trị mới nhất (đi lên: mốc cao nhất bị cắt; đi xuống: mốc thấp nhất).
-- Giá trị MFI làm tròn 1 chữ số, giá `c` làm tròn 2 chữ số.
+- Giá trị MFI làm tròn 1 chữ số, giá `c` làm tròn 2 chữ số. `v` là volume của mã tính MFI (`null` nếu 0/NaN).
 
 **Nguồn volume**: MFI bắt buộc phải có volume, OHLC và volume luôn lấy từ CÙNG một mã.
 
@@ -299,5 +299,5 @@ amt_profile/
   plot.py      vẽ profile cạnh nhau, ảnh MFI và chart nến H4 bằng matplotlib
   cli.py       dòng lệnh (python -m amt_profile)
 examples/build_features.py   ví dụ ghép feature vào tín hiệu
-tests/                       58 test với dữ liệu tổng hợp
+tests/                       59 test với dữ liệu tổng hợp
 ```

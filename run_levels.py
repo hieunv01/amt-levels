@@ -335,7 +335,7 @@ def run_mfi(symbol: str, data_dir: Path, out: Path) -> dict:
 _BAR = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"o": [^\n]*\n(?:\s+"[hlcv]": [^\n]*\n){4}\s+\}')
 
 
-_POINT = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"mfi": [^\n]*\n\s+"c": [^\n]*\n\s+\}')
+_POINT = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"mfi": [^\n]*\n\s+"c": [^\n]*\n(?:\s+"v": [^\n]*\n)?\s+\}')
 
 
 def dump_levels(combined: dict) -> str:

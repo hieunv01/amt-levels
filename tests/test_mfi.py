@@ -108,6 +108,7 @@ def test_mfi_block_shape():
     assert len(b["series"]) == 60 and b["error"] is None
     assert b["last_date"] == b["series"][-1]["d"] and b["value"] == b["series"][-1]["mfi"]
     assert b["prev"] == b["series"][-2]["mfi"]
+    assert list(b["series"][0]) == ["d", "mfi", "c", "v"] and all(isinstance(x["v"], int) for x in b["series"])
     assert set(b) == {"period", "timeframe", "source", "last_date", "value", "prev", "zone", "cross",
                       "divergence", "divergence_points", "series", "error"}
     short = mfi_block(bars(tp[:10], [1] * 10), "test")
