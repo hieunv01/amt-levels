@@ -14,7 +14,7 @@ Module Python tính **volume profile** và **TPO (Market Profile)** theo ngày, 
 pip install -e .            # numpy, pandas, matplotlib
 pip install -e ".[yfinance]"   # nếu muốn tải dữ liệu Yahoo
 pip install -e ".[mt5]"        # nếu lấy dữ liệu từ MetaTrader 5 (Windows)
-pytest -q                      # 28 test, dữ liệu tổng hợp, không cần mạng
+pytest -q                      # 39 test, dữ liệu tổng hợp, không cần mạng
 ```
 
 ## Chạy nhanh bằng dòng lệnh
@@ -57,7 +57,7 @@ regime: imbalance_down | last close 25010.0 (CFD) is below last completed value 
 
 ## Chạy tự động mỗi ngày
 
-`run_levels.py` tính profile tuần và tháng cho nhiều mã (mặc định NQ, ES, NKD, YM, RTY, FDAX, FESX, Z, HSI, SPI, KOSPI, A50, HSCEI, HSTECH, CSI300) rồi ghi vào `out/`: file `<MÃ>_week.json`, `<MÃ>_month.json`, ảnh `<MÃ>_week.png`, và `levels_latest.json` gộp tất cả. Log ghi ở `out/run.log`.
+`run_levels.py` tính profile tuần và tháng cho nhiều mã (mặc định NQ, ES, NKD, YM, RTY, FDAX, FESX, Z, HSI, SPI, KOSPI, A50, HSCEI, HSTECH, CSI300) rồi ghi vào `out/`: file `<MÃ>_week.json`, `<MÃ>_month.json`, ảnh `<MÃ>_week.png`, ảnh `<MÃ>_mfi.png`, và `levels_latest.json` gộp tất cả (kèm khối `mfi`, xem mục [MFI(14) khung D1](#mfi14-khung-d1)). Log ghi ở `out/run.log`.
 
 **Windows**: mở PowerShell trong thư mục module và chạy một lần:
 ```powershell
@@ -92,6 +92,62 @@ Với mã cash, mức giá là của chỉ số cash (khớp với CFD cash hơn
 - Mặc định `levels_in = "etf"`: POC/VAH/VAL tính bằng HKD của ETF, kèm `poc_rel`, `vah_rel`, `val_rel` = mức / giá đóng cửa ETF. Mức CFD = `*_rel` × giá CHINA50 hiện tại.
 - `--cfd A50=13050`: nhân toàn bộ nến ETF với 13050 / giá đóng cửa ETF, nên profile và ảnh ra thẳng đơn vị CFD (`levels_in = "cfd"`, hệ số ở `cfd_scale`).
 - Tỷ lệ ETF/chỉ số trôi dần theo phí quỹ, cổ tức và tỷ giá CNY/HKD, nên profile tháng cũ lệch nhiều hơn profile tuần.
+
+## MFI(14) khung D1
+
+Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `mfi` (các trường cũ giữ nguyên). Lỗi MFI của một mã chỉ ghi vào `mfi.error` của mã đó, không làm hỏng file.
+
+```json
+"mfi": {
+  "period": 14, "timeframe": "D1",
+  "source": "yfinance:2800.HK (ETF proxy)",
+  "last_date": "2026-11-27",          // ngày của điểm MFI cuối (nến đã đóng cửa)
+  "value": 32.4, "prev": 31.6,
+  "zone": "neutral",                   // overbought > 80, oversold < 20, còn lại neutral
+  "cross": null,                       // above_80/below_80/above_20/below_20/above_50/below_50 ở phiên cuối
+  "divergence": null,                  // bearish / bullish trong 20 phiên gần nhất
+  "series": [{"d": "2026-11-27", "mfi": 32.4, "c": 22.84}, ...],   // 60 phiên, c = giá đóng cửa của mã tính MFI
+  "error": null
+}
+```
+
+**Cách tính** (`amt_profile/mfi.py`):
+- TP = (High + Low + Close) / 3, raw money flow = TP × Volume. Flow dương nếu TP > TP phiên trước, âm nếu nhỏ hơn, bằng nhau thì bỏ qua.
+- MFI = 100 − 100 / (1 + Σflow dương 14 phiên / Σflow âm 14 phiên). Σâm = 0 → 100; cả hai = 0 → `null`.
+- Tải 1 năm nến D1 (~250 phiên). Nến hôm nay bị bỏ nếu phiên của sàn niêm yết mã đó chưa đóng cửa (giờ đóng cửa + 20 phút, theo giờ địa phương của sàn); nến có ngày lớn hơn ngày địa phương (futures CME sau 17:00 CT) cũng bị bỏ.
+- `cross`: so MFI phiên cuối với phiên trước. Nếu cắt nhiều mốc trong một phiên, ghi mốc gần giá trị mới nhất (đi lên: mốc cao nhất bị cắt; đi xuống: mốc thấp nhất).
+- Giá trị MFI làm tròn 1 chữ số, giá `c` làm tròn 2 chữ số.
+
+**Nguồn volume**: MFI bắt buộc phải có volume, OHLC và volume luôn lấy từ CÙNG một mã.
+
+| Mã | kind | Nguồn MFI (thử theo thứ tự) | Ghi chú |
+|---|---|---|---|
+| ES, NQ, YM, RTY, NKD | volume | `ES=F`, `NQ=F`, `YM=F`, `RTY=F`, `NKD=F` | futures CME, đúng dữ liệu đang dùng |
+| KOSPI | volume | `^KS11` | cash có volume |
+| CSI300 | volume | `000300.SS` | Yahoo chỉ trả 1 nến D1 cho mã này, nên D1 được gộp từ nến 1h của chính `000300.SS` (`source` ghi "D1 from 1h") |
+| A50 | volume | `2823.HK` | ETF, giá HKD |
+| HSI | tpo | `2800.HK` (Tracker Fund) | ETF proxy |
+| HSCEI | tpo | `2828.HK` | ETF proxy |
+| HSTECH | tpo | `3033.HK`, `3032.HK`, `3067.HK` | ETF proxy |
+| SPI | tpo | `STW.AX`, `IOZ.AX` | ETF proxy |
+| FDAX | tpo | `EXS1.DE`, `DBXD.DE` | ETF proxy (Xetra) |
+| FESX | tpo | `EXW1.DE`, `FEZ` | ETF proxy |
+| Z | tpo | `ISF.L`, `VUKE.L` | ETF proxy (ISF.L giá bằng pence) |
+| CAC40 | tpo | `CAC.PA`, `C40.PA` | ETF proxy |
+| IBEX35 | tpo | `BBVAI.MC`, `LYXIB.MC` | ETF proxy |
+| FTSEMIB | tpo | `ETFMIB.MI`, `IMIB.MI` | ETF proxy |
+
+Một mã bị loại (thử mã kế tiếp, hết mã thì `value = null` kèm `error`) nếu trong 120 phiên gần nhất volume toàn 0/NaN, hoặc số phiên volume 0/NaN cộng số ngày thường bị thiếu hẳn vượt 20%, hoặc còn dưới 74 phiên đã đóng cửa. Nếu nến 1d của một mã không đạt, module thử gộp D1 từ nến 1h của cùng mã. Đã kiểm tra 11/2026: `2833.HK` (volume = 0) và `3040.HK` (54% phiên thiếu volume) bị loại. File `data/<MÃ>.csv` nếu có thì được dùng cho MFI giống như cho profile.
+
+Với mã proxy, MFI phản ánh dòng tiền vào ETF chứ không phải futures; `series[].c` là giá ETF, không phải giá chỉ số. MFI của futures (ES=F) và của chỉ số cash/ETF (^GSPC, SPY) có thể khác nhau đáng kể vì trọng số volume khác nhau.
+
+**Divergence** (20 phiên cuối của `series`):
+- Đỉnh swing: giá đóng cửa lớn hơn hẳn 2 phiên trước và không nhỏ hơn tối đa 2 phiên sau (phía sau bị cắt ở phiên cuối, nên 1–2 phiên gần nhất vẫn có thể là đỉnh chưa xác nhận). Đáy swing ngược lại.
+- Lấy đỉnh gần nhất P2 và đỉnh gần nhất trước nó cách P2 ≥ 3 phiên là P1. **bearish** nếu close(P2) > close(P1) nhưng MFI(P2) < MFI(P1).
+- **bullish**: tương tự với hai đáy, close(P2) < close(P1) nhưng MFI(P2) > MFI(P1).
+- Có cả hai thì lấy cái có P2 gần hơn; không có thì `null`.
+
+Ảnh `levels/<MÃ>_mfi.png`: panel trên là giá đóng cửa 60 phiên của mã tính MFI, panel dưới là MFI với đường 20/50/80, vùng trên 80 và dưới 20 tô nhạt.
 
 ## Dùng trong code
 
@@ -170,8 +226,9 @@ amt_profile/
   periods.py   ngày giao dịch theo múi giờ và giờ chuyển phiên, profile theo kỳ, nến ngày, profile tùy chọn
   signals.py   vị trí, dịch chuyển giá trị, cân bằng, chấp nhận, failed auction, tóm tắt, feature ML
   data.py      preset hợp đồng, đọc CSV/Parquet, yfinance, MT5, basis
-  plot.py      vẽ profile cạnh nhau bằng matplotlib
+  mfi.py       MFI(14) D1, vùng/cắt mốc/phân kỳ, bảng nguồn volume proxy
+  plot.py      vẽ profile cạnh nhau và ảnh MFI bằng matplotlib
   cli.py       dòng lệnh (python -m amt_profile)
 examples/build_features.py   ví dụ ghép feature vào tín hiệu
-tests/                       25 test với dữ liệu tổng hợp
+tests/                       39 test với dữ liệu tổng hợp
 ```
