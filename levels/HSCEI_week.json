@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-11-27T19:56:16+00:00",
+  "generated_utc": "2026-11-29T13:08:50+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",

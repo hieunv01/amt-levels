@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-11-27T19:56:01+00:00",
+  "generated_utc": "2026-11-29T13:08:32+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,8 +49,8 @@
       "high": 53913.0,
       "low": 48054.0,
       "va_width": 3025.0,
-      "va_share": 0.7052,
-      "total": 1926086.0,
+      "va_share": 0.7055,
+      "total": 1927828.0,
       "shape": "B",
       "hvn": [
         49287.5,
@@ -234,8 +234,8 @@
       "high": 53913.0,
       "low": 48054.0,
       "va_width": 3025.0,
-      "va_share": 0.7052,
-      "total": 1926086.0,
+      "va_share": 0.7055,
+      "total": 1927828.0,
       "shape": "B",
       "hvn": [
         49287.5,
