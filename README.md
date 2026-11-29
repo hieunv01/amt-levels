@@ -14,7 +14,7 @@ Module Python tính **volume profile** và **TPO (Market Profile)** theo ngày, 
 pip install -e .            # numpy, pandas, matplotlib
 pip install -e ".[yfinance]"   # nếu muốn tải dữ liệu Yahoo
 pip install -e ".[mt5]"        # nếu lấy dữ liệu từ MetaTrader 5 (Windows)
-pytest -q                      # 48 test, dữ liệu tổng hợp, không cần mạng
+pytest -q                      # 53 test, dữ liệu tổng hợp, không cần mạng
 ```
 
 ## Chạy nhanh bằng dòng lệnh
@@ -57,7 +57,7 @@ regime: imbalance_down | last close 25010.0 (CFD) is below last completed value 
 
 ## Chạy tự động mỗi ngày
 
-`run_levels.py` tính profile tuần và tháng cho nhiều mã (mặc định NQ, ES, NKD, YM, RTY, FDAX, FESX, Z, HSI, SPI, KOSPI, A50, HSCEI, HSTECH, CSI300) rồi ghi vào `out/`: file `<MÃ>_week.json`, `<MÃ>_month.json`, ảnh `<MÃ>_week.png`, ảnh `<MÃ>_mfi.png`, và `levels_latest.json` gộp tất cả (kèm khối `mfi` và `ohlc`, xem mục [MFI(14) khung D1](#mfi14-khung-d1) và [Nến D1 và khoảng thời gian vùng giá trị](#nến-d1-và-khoảng-thời-gian-vùng-giá-trị)). Log ghi ở `out/run.log`.
+`run_levels.py` tính profile tuần và tháng cho nhiều mã (mặc định NQ, ES, NKD, YM, RTY, FDAX, FESX, Z, HSI, SPI, KOSPI, A50, HSCEI, HSTECH, CSI300) rồi ghi vào `out/`: file `<MÃ>_week.json`, `<MÃ>_month.json`, ảnh `<MÃ>_week.png`, ảnh `<MÃ>_mfi.png`, ảnh `<MÃ>_h4.png`, và `levels_latest.json` gộp tất cả (kèm khối `mfi`, `ohlc` và `ohlc_h4`, xem mục [MFI(14) khung D1](#mfi14-khung-d1), [Nến D1 và khoảng thời gian vùng giá trị](#nến-d1-và-khoảng-thời-gian-vùng-giá-trị) và [Nến H4 và chart H4](#nến-h4-và-chart-h4)). Log ghi ở `out/run.log`.
 
 **Windows**: mở PowerShell trong thư mục module và chạy một lần:
 ```powershell
@@ -116,6 +116,25 @@ Với mã cash, mức giá là của chỉ số cash (khớp với CFD cash hơn
 - 60 phiên gần nhất, ngày tăng dần. Nến của phiên chưa đóng cửa bị bỏ (cùng giờ đóng cửa + 20 phút như MFI). Vì `last_close_futures` vẫn lấy giá của phiên đang chạy, trong giờ giao dịch nến cuối sẽ là phiên trước đó và hai số này khác nhau.
 - Giá làm tròn 2 chữ số như POC/VAH/VAL. `v` là tổng volume các nến 1h, `null` nếu bằng 0 hoặc không có (các chỉ số cash dùng TPO).
 - Lỗi dựng nến của một mã chỉ ghi `"ohlc": {"error": "..."}` cho mã đó. Mỗi nến được ghi trên một dòng để file gọn hơn (~250 KB thay vì ~350 KB).
+
+## Nến H4 và chart H4
+
+Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `ohlc_h4` (các trường cũ giữ nguyên), và mỗi mã có ảnh `levels/<MÃ>_h4.png`:
+
+```json
+"ohlc_h4": {
+  "timeframe": "H4", "tz": "America/Chicago",
+  "source": "yfinance:ES=F H4 from 1h",
+  "levels_in": "futures",
+  "bars": [{"t": "2026-11-26 17:00", "d": "2026-11-27", "o": 7290.0, "h": 7310.25, "l": 7285.5, "c": 7301.0, "v": 51234}, ...]
+}
+```
+
+- Dựng từ đúng nến 1h của profile tháng và khối `ohlc` D1 (cùng mã, cùng `cfd_scale` / `cfd_shift`), nên gộp các nến H4 cùng `d` sẽ ra đúng nến D1.
+- `t` là giờ bắt đầu nến theo giờ sàn (`tz`), `d` là ngày giao dịch (cùng quy ước với `ohlc.bars[].d` và `week.start`/`end`). Nến 4 giờ được neo theo giờ chuyển phiên `roll_hour`: CME 17:00, 21:00, 01:00, 05:00, 09:00, 13:00 CT; chỉ số châu Âu (roll 0) 08:00, 12:00, 16:00.
+- 120 nến gần nhất (khoảng 4 tuần với futures CME, 8 tuần với chỉ số cash châu Âu). Nến chưa xong bị bỏ: đủ 4 giờ, hoặc với nến chứa giờ đóng cửa thì sau giờ đóng cửa + 20 phút.
+- Ảnh `<MÃ>_h4.png`: nến H4, vùng giá trị (VAL–VAH) và POC của từng tuần tô trên đúng các nến của tuần đó (tuần đang hình thành tô gạch chéo, POC chấm), POC/VAH/VAL của tuần tham chiếu (`week`) kéo sang mép phải có nhãn.
+- Lỗi của một mã chỉ ghi `"ohlc_h4": {"error": "..."}`; lỗi vẽ ảnh ghi vào `ohlc_h4.error` nhưng vẫn giữ nến.
 
 ## MFI(14) khung D1
 
@@ -251,9 +270,9 @@ amt_profile/
   signals.py   vị trí, dịch chuyển giá trị, cân bằng, chấp nhận, failed auction, tóm tắt, feature ML
   data.py      preset hợp đồng, đọc CSV/Parquet, yfinance, MT5, basis
   mfi.py       MFI(14) D1, vùng/cắt mốc/phân kỳ, bảng nguồn volume proxy
-  ohlc.py      khối nến D1 (ohlc) cùng dữ liệu với profile, kiểm tra tính hợp lệ
-  plot.py      vẽ profile cạnh nhau và ảnh MFI bằng matplotlib
+  ohlc.py      khối nến D1 (ohlc) và H4 (ohlc_h4) cùng dữ liệu với profile, kiểm tra tính hợp lệ
+  plot.py      vẽ profile cạnh nhau, ảnh MFI và chart nến H4 bằng matplotlib
   cli.py       dòng lệnh (python -m amt_profile)
 examples/build_features.py   ví dụ ghép feature vào tín hiệu
-tests/                       48 test với dữ liệu tổng hợp
+tests/                       53 test với dữ liệu tổng hợp
 ```
