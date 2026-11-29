@@ -67,3 +67,49 @@ def plot_profiles(profiles: Sequence[Profile], daily: Optional[pd.DataFrame] = N
         fig.savefig(path, dpi=130)
         plt.close(fig)
     return fig
+
+
+MFI_COLOR = POC_COLOR
+ZONE_COLOR = "#b4b2a9"
+
+
+def plot_mfi(block: dict, title: str = "", path: Optional[str] = None):
+    """Two panels from an ``mfi`` JSON block: close of the MFI ticker (top), MFI with 20/50/80 (bottom).
+    Same canvas (16 x 6.5 in, dpi 130) and default fonts as the weekly profile image."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    s = block.get("series") or []
+    if not s:
+        raise ValueError("no MFI series to plot")
+    d = pd.to_datetime([x["d"] for x in s])
+    c = np.array([np.nan if x["c"] is None else x["c"] for x in s], float)
+    m = np.array([np.nan if x["mfi"] is None else x["mfi"] for x in s], float)
+    fig, (ax1, ax2) = plt.subplots(2, 1, figsize=(16, 6.5), sharex=True, gridspec_kw={"height_ratios": [3, 2]})
+    ax1.plot(d, c, color=PRICE_COLOR, lw=1.2, marker="o", ms=2.5)
+    ax1.annotate(f"{c[-1]:,.2f}", xy=(d[-1], c[-1]), xytext=(6, 0), textcoords="offset points",
+                 fontsize=8.5, va="center")
+    ax1.set_ylabel("close", fontsize=8.5)
+    ax2.axhspan(80, 100, color=ZONE_COLOR, alpha=0.25, lw=0)
+    ax2.axhspan(0, 20, color=ZONE_COLOR, alpha=0.25, lw=0)
+    for lv, ls in ((20, "--"), (50, ":"), (80, "--")):
+        ax2.axhline(lv, color="#555", lw=0.8, ls=ls)
+    ax2.plot(d, m, color=MFI_COLOR, lw=1.4)
+    if not np.isnan(m[-1]):
+        ax2.annotate(f"{m[-1]:.1f}", xy=(d[-1], m[-1]), xytext=(6, 0), textcoords="offset points",
+                     fontsize=8.5, va="center")
+    ax2.set_ylim(0, 100)
+    ax2.set_yticks([0, 20, 50, 80, 100])
+    ax2.set_ylabel(f"MFI({block.get('period', 14)})", fontsize=8.5)
+    for ax in (ax1, ax2):
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.tick_params(labelsize=8)
+        ax.grid(axis="y", color="#e6e4dd", lw=0.6)
+    if title:
+        fig.suptitle(title, fontsize=11)
+    fig.tight_layout()
+    if path:
+        fig.savefig(path, dpi=130)
+        plt.close(fig)
+    return fig
