@@ -35,7 +35,7 @@ INSTRUMENTS: dict[str, dict] = {
     "Z":    dict(tick=0.5,  yf="^FTSE", yf_kind="tpo", tz="Europe/London", roll_hour=0, rth=("08:00", "16:30"), cfd="UK100"),
     # Asia: tick left to inference, check your exchange spec
     "HSI":  dict(tick=None, yf="^HSI", yf_kind="tpo", tz="Asia/Hong_Kong", roll_hour=17.25, rth=("09:15", "16:30"), cfd="HK50"),
-    "SPI":  dict(tick=None, yf="^AXJO", yf_kind="tpo", tz="Australia/Sydney", roll_hour=17.1, rth=("09:50", "16:30"), cfd="AUS200"),
+    "SPI":  dict(tick=None, yf="^AXJO", yf_kind="tpo", tz="Australia/Sydney", roll_hour=17, rth=("09:50", "16:30"), cfd="AUS200"),
     # Yahoo's A50 index (XIN9.FGI) has no usable intraday bars, so fall back to the iShares FTSE A50
     # ETF in HKD: real volume, but prices are in ETF units (see yf_type="etf").
     "A50":  dict(tick=None, yf="2823.HK", yf_type="etf", tz="Asia/Singapore", roll_hour=17.0,
