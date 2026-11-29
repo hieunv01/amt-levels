@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:NKD=F",
   "kind": "volume",
-  "generated_utc": "2026-11-29T13:33:57+00:00",
+  "generated_utc": "2026-11-29T15:02:52+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",

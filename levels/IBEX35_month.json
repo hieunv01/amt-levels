@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-11-29T13:34:08+00:00",
+  "generated_utc": "2026-11-29T15:03:01+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
