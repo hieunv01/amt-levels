@@ -191,6 +191,14 @@ def volume_problem(daily: pd.DataFrame, lookback: int = 120) -> Optional[str]:
 # --------------------------------------------------------------------------- #
 # JSON block
 # --------------------------------------------------------------------------- #
+def _v(x):
+    """Volume for JSON: None if 0/NaN, int when whole."""
+    if x is None or pd.isna(x) or float(x) <= 0:
+        return None
+    x = float(x)
+    return int(x) if x.is_integer() else round(x, 2)
+
+
 def _r(x, nd=1):
     return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), nd)
 
@@ -209,9 +217,9 @@ def _block(bars: pd.DataFrame, source: str, n: int, n_series: int, timeframe: st
     first = m.first_valid_index()
     if first is None:
         return empty_block(source, f"not enough data for MFI({n}): {len(bars)} bars", timeframe)
-    tail = pd.DataFrame({"mfi": m, "c": bars["close"]}).loc[first:].tail(n_series)
+    tail = pd.DataFrame({"mfi": m, "c": bars["close"], "v": bars["volume"]}).loc[first:].tail(n_series)
     keys = [label(ts) for ts in tail.index]
-    series = [{**k, "mfi": _r(r.mfi), "c": _r(r.c, 2)} for k, (_, r) in zip(keys, tail.iterrows())]
+    series = [{**k, "mfi": _r(r.mfi), "c": _r(r.c, 2), "v": _v(r.v)} for k, (_, r) in zip(keys, tail.iterrows())]
     value = series[-1]["mfi"]
     prev = series[-2]["mfi"] if len(series) > 1 else None
     out = empty_block(source, timeframe=timeframe)

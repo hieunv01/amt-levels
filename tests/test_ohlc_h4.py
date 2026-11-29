@@ -77,6 +77,7 @@ def test_end_to_end_file(tmp_path):
     h4 = r["ohlc_h4"]
     assert ohlc_h4_problems(h4) == [] and h4["source"] == "file:ES.csv H4 from bars"
     assert (out / "ES_h4.png").stat().st_size > 10_000
+    assert all(x["v"] is not None for x in h4["bars"])
     m4 = r["mfi_h4"]
     assert m4["error"] is None and m4["source"] == "file:ES.csv H4 from bars"
     assert m4["series"][-1]["t"] == h4["bars"][-1]["t"]        # MFI H4 ends on the last H4 candle
@@ -99,7 +100,8 @@ def test_mfi_h4_block_and_local_file(tmp_path):
     h4 = h4_bars(b, "America/Chicago", 17)
     m = mfi_h4_block(h4, "test")
     assert m["timeframe"] == "H4" and len(m["series"]) == N_SERIES_H4 and m["error"] is None
-    assert list(m["series"][0]) == ["t", "d", "mfi", "c"]
+    assert list(m["series"][0]) == ["t", "d", "mfi", "c", "v"]
+    assert m["series"][-1]["v"] == int(h4["volume"].iloc[-1])           # MFI source's own H4 volume
     assert m["last_time"] == m["series"][-1]["t"] and m["last_date"] == m["series"][-1]["d"]
     assert all(0 <= x["mfi"] <= 100 for x in m["series"])
     assert m["series"][-1]["c"] == round(float(h4["close"].iloc[-1]), 2)
@@ -135,3 +137,18 @@ def test_run_mfi_h4_reuses_profile_bars_and_tries_proxies(monkeypatch, tmp_path)
     assert calls == [] and es["source"] == "yfinance:ES=F H4 from 1h" and es["error"] is None
     fdax = run_levels.run_mfi_h4("FDAX", tmp_path)
     assert calls == ["EXS1.DE", "DBXD.DE"] and fdax["source"] == "yfinance:DBXD.DE H4 from 1h (ETF proxy)"
+
+
+def test_plot_h4_volume_panel_falls_back_to_mfi_source(tmp_path):
+    from amt_profile.mfi import mfi_h4_block
+    from amt_profile.plot import plot_h4
+    b = cme_hourly(days=40)
+    blk = ohlc_h4_block(b, "x", "futures", "America/Chicago", 17, "America/Chicago", "16:00", now=SUN)
+    m = mfi_h4_block(h4_bars(b, "America/Chicago", 17), "proxy")
+    no_vol = dict(blk, bars=[dict(x, v=None) for x in blk["bars"]])       # cash index: no volume
+    for blk_, mfi, n_axes in ((blk, None, 2), (no_vol, m, 3), (no_vol, None, 1), (blk, m, 3)):
+        fig = plot_h4(blk_, mfi=mfi)
+        assert len(fig.axes) == n_axes
+    fig = plot_h4(no_vol, mfi=m)
+    assert fig.axes[1].get_title(loc="left") == "Volume H4: proxy"
+    assert max(p.get_height() for p in fig.axes[1].patches) == max(x["v"] for x in m["series"])

@@ -148,12 +148,14 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     developing week is drawn hatched. ``ref``: the reference (last completed) week, whose POC/VAH/VAL are
     extended to the right edge and labelled. ``mfi``: an ``mfi_h4`` block, drawn in a panel below and
     matched to the candles by ``t``; its divergence (if any) is drawn on both panels. Candles are placed
-    by index (no gaps for nights / weekends); vertical lines separate weeks. Canvas 16 x 6.5 in
-    (16 x 8.5 with the MFI panel), dpi 130.
+    by index (no gaps for nights / weekends); vertical lines separate weeks. A volume panel shows the
+    candles' own volume, or, when they have none (cash indices), the MFI source's volume (ETF proxy).
+    Canvas 16 x 6.5 in, +1.6 in with volume, +2 in with MFI, dpi 130.
     """
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
+    import matplotlib.ticker
 
     bars = block.get("bars") or []
     if not bars:
@@ -163,11 +165,23 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     pos = {b["t"]: i for i, b in enumerate(bars)}
     x = np.arange(len(bars))
     has_mfi = bool(mfi and mfi.get("series"))
-    if has_mfi:
-        fig, (ax, ax2) = plt.subplots(2, 1, figsize=(16, 8.5), sharex=True, gridspec_kw={"height_ratios": [3, 1.3]})
-    else:
-        fig, ax = plt.subplots(figsize=(16, 6.5))
-        ax2 = None
+    # volume: the candles' own, else the MFI source's (ETF proxy for cash indices without volume)
+    vol = np.array([np.nan if b.get("v") is None else b["v"] for b in bars], float)
+    vol_src = block.get("source", "")
+    if np.isnan(vol).all() and has_mfi:
+        vol = np.full(len(bars), np.nan)
+        for pt in mfi["series"]:
+            if pt["t"] in pos and pt.get("v") is not None:
+                vol[pos[pt["t"]]] = pt["v"]
+        vol_src = mfi.get("source", "")
+    has_vol = not np.isnan(vol).all()
+    ratios = [3] + ([0.9] if has_vol else []) + ([1.3] if has_mfi else [])
+    fig, axes = plt.subplots(len(ratios), 1, figsize=(16, 6.5 + 1.6 * has_vol + 2.0 * has_mfi), sharex=True,
+                             gridspec_kw={"height_ratios": ratios})
+    axes = list(np.atleast_1d(axes))
+    ax = axes[0]
+    axv = axes[1] if has_vol else None
+    ax2 = axes[-1] if has_mfi else None
 
     for w in weeks:
         if w.get("start") is None or w.get("vah") is None:
@@ -190,10 +204,19 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     # week separators and one date label per trading week
     wk = days.to_period("W-SUN")
     first = np.r_[0, np.flatnonzero(wk[1:] != wk[:-1]) + 1]
-    for a in (ax, ax2) if has_mfi else (ax,):
+    for a in axes:
         for i in first[1:]:
             a.axvline(i - 0.5, color="#d3d1c7", lw=0.8)
-    (ax2 if has_mfi else ax).set_xticks(first, [f"{days[i]:%d/%m}" for i in first])
+    axes[-1].set_xticks(first, [f"{days[i]:%d/%m}" for i in first])
+
+    if has_vol:
+        axv.bar(x, np.nan_to_num(vol), width=0.65, color=col, alpha=0.6, lw=0)
+        vmax = np.nanmax(vol)
+        axv.set_ylim(0, vmax * 1.1)
+        div, unit = next(((d, u) for d, u in ((1e9, "B"), (1e6, "M"), (1e3, "K")) if vmax >= d), (1, ""))
+        axv.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda y, _: f"{y / div:g}{unit}" if y else "0"))
+        axv.set_ylabel("volume", fontsize=8.5)
+        axv.set_title(f"Volume H4: {vol_src}", fontsize=8.5, loc="left")
 
     lo, hi = np.nanmin(l), np.nanmax(h)
     if ref and ref.get("vah") is not None:
@@ -232,7 +255,7 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
         ax2.set_title(f"MFI({mfi.get('period', 14)}) H4: {src}" + (f"  |  {mfi['error']}" if mfi.get("error") else ""),
                       fontsize=8.5, loc="left")
 
-    for a in (ax, ax2) if has_mfi else (ax,):
+    for a in axes:
         a.spines[["top", "right"]].set_visible(False)
         a.tick_params(labelsize=8)
         a.grid(axis="y", color="#e6e4dd", lw=0.6)
