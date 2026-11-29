@@ -18,21 +18,27 @@ Tùy chọn:  python run_levels.py --symbols NQ ES NKD --out out
   giờ UTC) luôn được ưu tiên và tính volume profile.
 - MFI(14) khung D1: khối "mfi" trong levels_latest.json và ảnh out/<MÃ>_mfi.png. Mã TPO dùng volume
   của ETF tương ứng (xem MFI_SOURCES trong amt_profile/mfi.py).
+- Nến D1 60 phiên: khối "ohlc" trong levels_latest.json, dựng từ chính nến 1h của profile tháng (cùng mã,
+  cùng thang giá với POC/VAH/VAL). week/month có thêm start/end, và prev_week là tuần hoàn tất trước đó.
 Kết quả: out/<MÃ>_week.json, out/<MÃ>_month.json, out/<MÃ>_week.png, out/<MÃ>_mfi.png và out/levels_latest.json gộp tất cả.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import traceback
 from datetime import datetime, timezone
 from pathlib import Path
 
+import pandas as pd
+
 from amt_profile import daily_bars, load_csv, load_yfinance, preset, profiles_by_period, summary
 from amt_profile.data import basis, yf_type
 from amt_profile.mfi import (MFI_SOURCES, N_SERIES, PERIOD, drop_unclosed, empty_block, load_daily_yf,
                               mfi_block, volume_problem)
+from amt_profile.ohlc import ohlc_block
 from amt_profile.plot import plot_mfi, plot_profiles
 
 DEFAULT_SYMBOLS = ["NQ", "ES", "NKD", "YM", "RTY", "FDAX", "FESX", "CAC40", "IBEX35", "FTSEMIB", "Z", "HSI", "SPI", "KOSPI",
@@ -52,6 +58,41 @@ def _rescale(bars, k: float):
     cols = [c for c in ("open", "high", "low", "close", "price") if c in b.columns]
     b[cols] = b[cols] * k
     return b
+
+
+def session_close(symbol: str) -> tuple[str, str]:
+    """(exchange tz, session close HH:MM) used to drop a D1 bar whose session is still open."""
+    cands = MFI_SOURCES.get(symbol)
+    if cands:  # same exchange as the profile ticker (proxies are listed on the index's own exchange)
+        return cands[0][2], cands[0][3]
+    p = preset(symbol)
+    return p.get("tz", "UTC"), (p.get("rth") or (None, "23:59"))[1]
+
+
+def _date(x) -> str | None:
+    return None if x is None else str(pd.Timestamp(x).date())
+
+
+def _levels(prof, shift: float) -> dict:
+    return {"period": prof.label, "start": _date(prof.start), "end": _date(prof.end),
+            **{k: round(getattr(prof, k) + shift, 2) for k in ("poc", "vah", "val")}}
+
+
+def run_ohlc(symbol: str, daily, source: str, levels_in: str, shift: float, scale: float) -> dict:
+    """D1 candles from the same bars as the monthly profile. Never raises: problems go to {"error"}."""
+    try:
+        label = f"{source} D1 from {'1h' if source.startswith('yfinance:') else 'bars'}"
+        if yf_type(preset(symbol)) == "etf":
+            label += " (ETF price, HKD)" if scale == 1.0 else f" (ETF price x cfd_scale {round(scale, 6)})"
+        if shift:
+            label += f" + cfd_shift {round(shift, 2)}"
+        tz, close = session_close(symbol)
+        block = ohlc_block(daily, label, levels_in, tz, close, shift=shift)
+        if not block["bars"]:
+            return {"error": f"{label}: no closed D1 bars"}
+        return block
+    except Exception as e:
+        return {"error": f"{type(e).__name__}: {e}"}
 
 
 def run_symbol(symbol: str, data_dir: Path, out: Path, cfd_price: float | None) -> dict:
@@ -101,6 +142,11 @@ def run_symbol(symbol: str, data_dir: Path, out: Path, cfd_price: float | None) 
                       for k in ("period", "poc", "vah", "val", "shape", "migration", "high_quality", "low_quality")}
         result[by].update({"regime": snap.get("regime"), "position": (snap.get("position") or {}).get("pos"),
                            "acceptance": snap.get("acceptance"), "failed_auction_today": snap.get("failed_auction_today")})
+        done = [x for x in profs if x.complete]
+        # first / last trading day of the reference period, for shading the value area on a chart
+        result[by].update(start=_date(ref.get("start")), end=_date(ref.get("end")))
+        if by == "week":
+            result["prev_week"] = _levels(done[-2], shift) if len(done) > 1 else None
     result["last_date"] = snap.get("last_date")
     result["last_close_futures"] = snap.get("last_close")
     result["cfd_shift"] = round(shift, 2)
@@ -115,6 +161,11 @@ def run_symbol(symbol: str, data_dir: Path, out: Path, cfd_price: float | None) 
             for k in ("poc", "vah", "val"):
                 if result[by].get(k) is not None:
                     result[by][f"{k}_rel"] = round(result[by][k] / etf_close, 5)
+        if result.get("prev_week"):
+            for k in ("poc", "vah", "val"):
+                result["prev_week"][f"{k}_rel"] = round(result["prev_week"][k] / etf_close, 5)
+    # `daily` / `shift` are the monthly (1h) ones: the same series as last_close_futures
+    result["ohlc"] = run_ohlc(symbol, daily, source, result["levels_in"], shift, scale)
     return result
 
 
@@ -187,6 +238,15 @@ def run_mfi(symbol: str, data_dir: Path, out: Path) -> dict:
     return block
 
 
+_BAR = re.compile(r'\{\n\s+"d": "[^"\n]*",\n\s+"o": [^\n]*\n(?:\s+"[hlcv]": [^\n]*\n){4}\s+\}')
+
+
+def dump_levels(combined: dict) -> str:
+    """Indented JSON, with each ohlc bar on one line (keeps the file readable and ~40% smaller)."""
+    text = json.dumps(combined, ensure_ascii=False, indent=2, default=str)
+    return _BAR.sub(lambda m: json.dumps(json.loads(m.group(0)), ensure_ascii=False), text)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--symbols", nargs="+", default=DEFAULT_SYMBOLS)
@@ -210,16 +270,18 @@ def main(argv=None) -> int:
             print(f"{s:5s} tuần {w['period']}: POC {w['poc']}  VAH {w['vah']}  VAL {w['val']}  "
                   f"| giá {w['position']} | {w['regime']}")
         except Exception as e:  # keep going with the other symbols
-            combined["symbols"][s] = {"error": str(e)}
+            combined["symbols"][s] = {"error": str(e), "ohlc": {"error": f"no data: {e}"}}
             print(f"{s:5s} LỖI: {e}", file=sys.stderr)
             if not isinstance(e, RuntimeError):
                 traceback.print_exc(limit=2)
+        o = combined["symbols"][s].get("ohlc") or {}
+        if "error" in o:
+            print(f"{'':5s} OHLC LỖI: {o['error']}", file=sys.stderr)
         mfi = run_mfi(s, data_dir, out)
         combined["symbols"][s]["mfi"] = mfi
         print(f"{'':5s} MFI {mfi['value']} ({mfi['zone']}, {mfi['last_date']}) {mfi['source']}"
               + (f"  LỖI: {mfi['error']}" if mfi["error"] else ""))
-    (out / "levels_latest.json").write_text(json.dumps(combined, ensure_ascii=False, indent=2, default=str),
-                                            encoding="utf-8")
+    (out / "levels_latest.json").write_text(dump_levels(combined), encoding="utf-8")
     print(f"\nĐã ghi {out.resolve()}/levels_latest.json ({ok}/{len(a.symbols)} mã thành công)")
     return 0 if ok else 1
 

@@ -20,3 +20,6 @@ amt-profile = "amt_profile.cli:main"
 
 [tool.setuptools]
 packages = ["amt_profile"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
