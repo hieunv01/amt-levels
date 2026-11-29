@@ -106,13 +106,13 @@ def _pivots(x: np.ndarray, high: bool, k: int = 2) -> list[int]:
     return out
 
 
-def divergence(close: Sequence[float], mfi: Sequence[float], window: int = DIV_WINDOW,
-               min_gap: int = DIV_MIN_GAP) -> Optional[str]:
-    """Bearish: last two swing highs of close (>= min_gap bars apart, inside the last ``window``
-    bars) make a higher high while MFI at the later one is lower. Bullish: mirror on swing lows.
-    If both appear, the one whose later swing is more recent wins."""
-    c = np.asarray(close, float)[-window:]
-    m = np.asarray(mfi, float)[-window:]
+def divergence_points(close: Sequence[float], mfi: Sequence[float], window: int = DIV_WINDOW,
+                      min_gap: int = DIV_MIN_GAP) -> Optional[tuple[str, int, int]]:
+    """(kind, p1, p2) of the divergence found by ``divergence``; p1/p2 index into the full input."""
+    c_all = np.asarray(close, float)
+    off = max(len(c_all) - window, 0)
+    c = c_all[off:]
+    m = np.asarray(mfi, float)[off:]
     found = []
     for high, name in ((True, "bearish"), (False, "bullish")):
         piv = [i for i in _pivots(c, high) if not np.isnan(m[i])]
@@ -123,10 +123,22 @@ def divergence(close: Sequence[float], mfi: Sequence[float], window: int = DIV_W
         if p1 is None:
             continue
         if high and c[p2] > c[p1] and m[p2] < m[p1]:
-            found.append((p2, name))
+            found.append((p2, name, p1))
         if not high and c[p2] < c[p1] and m[p2] > m[p1]:
-            found.append((p2, name))
-    return max(found)[1] if found else None
+            found.append((p2, name, p1))
+    if not found:
+        return None
+    p2, name, p1 = max(found)
+    return name, p1 + off, p2 + off
+
+
+def divergence(close: Sequence[float], mfi: Sequence[float], window: int = DIV_WINDOW,
+               min_gap: int = DIV_MIN_GAP) -> Optional[str]:
+    """Bearish: last two swing highs of close (>= min_gap bars apart, inside the last ``window``
+    bars) make a higher high while MFI at the later one is lower. Bullish: mirror on swing lows.
+    If both appear, the one whose later swing is more recent wins."""
+    r = divergence_points(close, mfi, window, min_gap)
+    return r[0] if r else None
 
 
 # --------------------------------------------------------------------------- #
@@ -183,24 +195,64 @@ def _r(x, nd=1):
     return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), nd)
 
 
-def empty_block(source: Optional[str] = None, error: Optional[str] = None) -> dict:
-    return {"period": PERIOD, "timeframe": "D1", "source": source, "last_date": None, "value": None,
-            "prev": None, "zone": None, "cross": None, "divergence": None, "series": [], "error": error}
+def empty_block(source: Optional[str] = None, error: Optional[str] = None, timeframe: str = "D1") -> dict:
+    out = {"period": PERIOD, "timeframe": timeframe, "source": source, "last_date": None, "value": None,
+           "prev": None, "zone": None, "cross": None, "divergence": None, "divergence_points": None,
+           "series": [], "error": error}
+    if timeframe == "H4":
+        out["last_time"] = None
+    return out
+
+
+def _block(bars: pd.DataFrame, source: str, n: int, n_series: int, timeframe: str, label) -> dict:
+    m = mfi_series(bars, n)
+    first = m.first_valid_index()
+    if first is None:
+        return empty_block(source, f"not enough data for MFI({n}): {len(bars)} bars", timeframe)
+    tail = pd.DataFrame({"mfi": m, "c": bars["close"]}).loc[first:].tail(n_series)
+    keys = [label(ts) for ts in tail.index]
+    series = [{**k, "mfi": _r(r.mfi), "c": _r(r.c, 2)} for k, (_, r) in zip(keys, tail.iterrows())]
+    value = series[-1]["mfi"]
+    prev = series[-2]["mfi"] if len(series) > 1 else None
+    out = empty_block(source, timeframe=timeframe)
+    dv = divergence_points(tail["c"].to_numpy(), tail["mfi"].to_numpy())
+    out.update(last_date=series[-1]["d"], value=value, prev=prev, zone=zone(value), cross=cross(prev, value),
+               divergence=dv[0] if dv else None,
+               divergence_points=[series[i] for i in dv[1:]] if dv else None, series=series)
+    if timeframe == "H4":
+        out["last_time"] = series[-1]["t"]
+    if len(series) < n_series:
+        out["error"] = f"only {len(series)} MFI points (wanted {n_series})"
+    return out
 
 
 def mfi_block(daily: pd.DataFrame, source: str, n: int = PERIOD, n_series: int = N_SERIES) -> dict:
     """The ``mfi`` JSON block from closed daily bars of ONE ticker."""
-    m = mfi_series(daily, n)
-    first = m.first_valid_index()
-    if first is None:
-        return empty_block(source, f"not enough data for MFI({n}): {len(daily)} sessions")
-    tail = pd.DataFrame({"mfi": m, "c": daily["close"]}).loc[first:].tail(n_series)
-    series = [{"d": str(pd.Timestamp(d).date()), "mfi": _r(r.mfi), "c": _r(r.c, 2)} for d, r in tail.iterrows()]
-    value = series[-1]["mfi"]
-    prev = series[-2]["mfi"] if len(series) > 1 else None
-    out = empty_block(source)
-    out.update(last_date=series[-1]["d"], value=value, prev=prev, zone=zone(value), cross=cross(prev, value),
-               divergence=divergence(tail["c"].to_numpy(), tail["mfi"].to_numpy()), series=series)
-    if len(series) < n_series:
-        out["error"] = f"only {len(series)} MFI points (wanted {n_series})"
-    return out
+    return _block(daily, source, n, n_series, "D1", lambda ts: {"d": str(pd.Timestamp(ts).date())})
+
+
+# --------------------------------------------------------------------------- #
+# H4
+# --------------------------------------------------------------------------- #
+N_SERIES_H4 = 120
+
+
+def h4_volume_problem(h4: pd.DataFrame, lookback: int = N_SERIES_H4) -> Optional[str]:
+    """Why a ticker's H4 volume is unusable, or None (share of 0/NaN-volume H4 bars)."""
+    v = h4["volume"].tail(lookback)
+    if not len(v):
+        return "no bars"
+    zero = int(((v <= 0) | v.isna()).sum())
+    if zero == len(v):
+        return "volume is all 0/NaN"
+    if zero / len(v) > MAX_BAD_VOLUME:
+        return f"volume 0/NaN on {zero / len(v):.0%} of {len(v)} H4 bars"
+    return None
+
+
+def mfi_h4_block(h4: pd.DataFrame, source: str, n: int = PERIOD, n_series: int = N_SERIES_H4) -> dict:
+    """The ``mfi_h4`` JSON block from closed H4 bars of ONE ticker (``ohlc.h4_bars`` output:
+    index = bucket start in exchange time, column ``date`` = trading date)."""
+    dates = h4["date"]
+    return _block(h4, source, n, n_series, "H4",
+                  lambda ts: {"t": f"{pd.Timestamp(ts):%Y-%m-%d %H:%M}", "d": str(pd.Timestamp(dates[ts]).date())})

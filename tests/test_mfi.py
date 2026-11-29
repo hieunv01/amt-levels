@@ -109,6 +109,27 @@ def test_mfi_block_shape():
     assert b["last_date"] == b["series"][-1]["d"] and b["value"] == b["series"][-1]["mfi"]
     assert b["prev"] == b["series"][-2]["mfi"]
     assert set(b) == {"period", "timeframe", "source", "last_date", "value", "prev", "zone", "cross",
-                      "divergence", "series", "error"}
+                      "divergence", "divergence_points", "series", "error"}
     short = mfi_block(bars(tp[:10], [1] * 10), "test")
     assert short["value"] is None and "not enough" in short["error"]
+
+
+def test_divergence_points_index_full_series():
+    from amt_profile.mfi import divergence_points
+    # 30 flat bars, then a bearish divergence in the last window: higher high in close, lower MFI
+    c = [10] * 30 + [11, 12, 15, 13, 12, 13, 16, 14, 13]
+    m = [50] * 30 + [55, 60, 80, 70, 60, 62, 70, 60, 55]
+    kind, p1, p2 = divergence_points(c, m)
+    assert kind == "bearish" and (p1, p2) == (32, 36)
+    assert divergence(c, m) == "bearish"
+
+
+def test_mfi_block_divergence_points_are_series_entries():
+    c = list(100 + np.r_[np.linspace(0, 5, 60), [6, 7, 10, 8, 7, 8, 11, 9, 8, 7]])
+    v = [100] * 60 + [100, 100, 300, 50, 50, 50, 20, 50, 50, 50]
+    b = mfi_block(bars(c, v), "test")
+    assert b["divergence"] == "bearish"
+    p1, p2 = b["divergence_points"]
+    assert p1 in b["series"] and p2 in b["series"] and p1["d"] < p2["d"]
+    assert p2["c"] > p1["c"] and p2["mfi"] < p1["mfi"]          # higher high, lower MFI
+    assert mfi_block(bars(np.arange(80.0) + 1, [100] * 80), "up")["divergence_points"] is None

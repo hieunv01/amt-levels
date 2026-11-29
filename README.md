@@ -14,7 +14,7 @@ Module Python tính **volume profile** và **TPO (Market Profile)** theo ngày, 
 pip install -e .            # numpy, pandas, matplotlib
 pip install -e ".[yfinance]"   # nếu muốn tải dữ liệu Yahoo
 pip install -e ".[mt5]"        # nếu lấy dữ liệu từ MetaTrader 5 (Windows)
-pytest -q                      # 53 test, dữ liệu tổng hợp, không cần mạng
+pytest -q                      # 58 test, dữ liệu tổng hợp, không cần mạng
 ```
 
 ## Chạy nhanh bằng dòng lệnh
@@ -57,7 +57,7 @@ regime: imbalance_down | last close 25010.0 (CFD) is below last completed value 
 
 ## Chạy tự động mỗi ngày
 
-`run_levels.py` tính profile tuần và tháng cho nhiều mã (mặc định NQ, ES, NKD, YM, RTY, FDAX, FESX, Z, HSI, SPI, KOSPI, A50, HSCEI, HSTECH, CSI300) rồi ghi vào `out/`: file `<MÃ>_week.json`, `<MÃ>_month.json`, ảnh `<MÃ>_week.png`, ảnh `<MÃ>_mfi.png`, ảnh `<MÃ>_h4.png`, và `levels_latest.json` gộp tất cả (kèm khối `mfi`, `ohlc` và `ohlc_h4`, xem mục [MFI(14) khung D1](#mfi14-khung-d1), [Nến D1 và khoảng thời gian vùng giá trị](#nến-d1-và-khoảng-thời-gian-vùng-giá-trị) và [Nến H4 và chart H4](#nến-h4-và-chart-h4)). Log ghi ở `out/run.log`.
+`run_levels.py` tính profile tuần và tháng cho nhiều mã (mặc định NQ, ES, NKD, YM, RTY, FDAX, FESX, Z, HSI, SPI, KOSPI, A50, HSCEI, HSTECH, CSI300) rồi ghi vào `out/`: file `<MÃ>_week.json`, `<MÃ>_month.json`, ảnh `<MÃ>_week.png`, ảnh `<MÃ>_mfi.png`, ảnh `<MÃ>_h4.png`, và `levels_latest.json` gộp tất cả (kèm khối `mfi`, `ohlc`, `ohlc_h4` và `mfi_h4`, xem mục [MFI(14) khung D1](#mfi14-khung-d1), [Nến D1 và khoảng thời gian vùng giá trị](#nến-d1-và-khoảng-thời-gian-vùng-giá-trị) và [Nến H4 và chart H4](#nến-h4-và-chart-h4)). Log ghi ở `out/run.log`.
 
 **Windows**: mở PowerShell trong thư mục module và chạy một lần:
 ```powershell
@@ -133,8 +133,31 @@ Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `ohlc_h4` 
 - Dựng từ đúng nến 1h của profile tháng và khối `ohlc` D1 (cùng mã, cùng `cfd_scale` / `cfd_shift`), nên gộp các nến H4 cùng `d` sẽ ra đúng nến D1.
 - `t` là giờ bắt đầu nến theo giờ sàn (`tz`), `d` là ngày giao dịch (cùng quy ước với `ohlc.bars[].d` và `week.start`/`end`). Nến 4 giờ được neo theo giờ chuyển phiên `roll_hour`: CME 17:00, 21:00, 01:00, 05:00, 09:00, 13:00 CT; chỉ số châu Âu (roll 0) 08:00, 12:00, 16:00.
 - 120 nến gần nhất (khoảng 4 tuần với futures CME, 8 tuần với chỉ số cash châu Âu). Nến chưa xong bị bỏ: đủ 4 giờ, hoặc với nến chứa giờ đóng cửa thì sau giờ đóng cửa + 20 phút.
-- Ảnh `<MÃ>_h4.png`: nến H4, vùng giá trị (VAL–VAH) và POC của từng tuần tô trên đúng các nến của tuần đó (tuần đang hình thành tô gạch chéo, POC chấm), POC/VAH/VAL của tuần tham chiếu (`week`) kéo sang mép phải có nhãn.
+- Ảnh `<MÃ>_h4.png`: nến H4, vùng giá trị (VAL–VAH) và POC của từng tuần tô trên đúng các nến của tuần đó (tuần đang hình thành tô gạch chéo, POC chấm), POC/VAH/VAL của tuần tham chiếu (`week`) kéo sang mép phải có nhãn. Panel dưới là MFI(14) H4 (khối `mfi_h4`), có đường nối hai điểm swing nếu có phân kỳ.
 - Lỗi của một mã chỉ ghi `"ohlc_h4": {"error": "..."}`; lỗi vẽ ảnh ghi vào `ohlc_h4.error` nhưng vẫn giữ nến.
+
+### MFI(14) khung H4
+
+Khối `mfi_h4` có cùng cấu trúc với khối `mfi` D1 (xem mục dưới), thêm `last_time` và trường `t` trong `series`:
+
+```json
+"mfi_h4": {
+  "period": 14, "timeframe": "H4",
+  "source": "yfinance:EXS1.DE H4 from 1h (ETF proxy)",
+  "last_date": "2026-11-27", "last_time": "2026-11-27 16:00",
+  "value": 40.6, "prev": 39.3, "zone": "neutral", "cross": null,
+  "divergence": "bullish",
+  "divergence_points": [{"t": "2026-11-20 16:00", "d": "2026-11-20", "mfi": 4.4, "c": 204.65},
+                        {"t": "2026-11-25 16:00", "d": "2026-11-25", "mfi": 21.0, "c": 203.95}],
+  "series": [{"t": "2026-11-27 16:00", "d": "2026-11-27", "mfi": 40.6, "c": 209.6}, ...],   // 120 nến H4
+  "error": null
+}
+```
+
+- Cùng nguồn volume với MFI D1 (bảng bên dưới): futures/cash có volume dùng chính mã đó, chỉ số cash không có volume dùng ETF proxy. Nến H4 gộp từ nến 1h của mã nguồn, theo múi giờ và giờ chuyển phiên của mã chính, nên `t` trùng với `ohlc_h4.bars[].t` (khác nhau nếu ETF proxy thiếu nến, hoặc với `FEZ` niêm yết ở New York).
+- Với mã proxy, `c` là giá ETF, không phải giá chỉ số; phân kỳ cũng xét trên giá ETF. Trên ảnh, đường phân kỳ ở panel giá được vẽ qua giá đóng cửa của nến chỉ số cùng thời điểm.
+- Bỏ nến H4 chưa xong (như `ohlc_h4`). Mã bị loại (thử mã kế tiếp) nếu còn dưới 134 nến H4 đã xong, hoặc hơn 20% trong 120 nến H4 gần nhất có volume 0/NaN.
+- Phân kỳ, vùng, cắt mốc: cùng quy tắc với MFI D1, áp lên 20 nến H4 gần nhất.
 
 ## MFI(14) khung D1
 
@@ -149,6 +172,7 @@ Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `mfi` (cá
   "zone": "neutral",                   // overbought > 80, oversold < 20, còn lại neutral
   "cross": null,                       // above_80/below_80/above_20/below_20/above_50/below_50 ở phiên cuối
   "divergence": null,                  // bearish / bullish trong 20 phiên gần nhất
+  "divergence_points": null,           // [P1, P2]: hai điểm swing của phân kỳ (cùng dạng phần tử series), null nếu không có
   "series": [{"d": "2026-11-27", "mfi": 32.4, "c": 22.84}, ...],   // 60 phiên, c = giá đóng cửa của mã tính MFI
   "error": null
 }
@@ -189,8 +213,9 @@ Với mã proxy, MFI phản ánh dòng tiền vào ETF chứ không phải futur
 - Lấy đỉnh gần nhất P2 và đỉnh gần nhất trước nó cách P2 ≥ 3 phiên là P1. **bearish** nếu close(P2) > close(P1) nhưng MFI(P2) < MFI(P1).
 - **bullish**: tương tự với hai đáy, close(P2) < close(P1) nhưng MFI(P2) > MFI(P1).
 - Có cả hai thì lấy cái có P2 gần hơn; không có thì `null`.
+- `divergence_points` = [P1, P2], mỗi điểm là phần tử tương ứng của `series` (ngày/giờ, `mfi`, `c`). P2 có thể là 1–2 phiên cuối, tức đỉnh/đáy chưa xác nhận.
 
-Ảnh `levels/<MÃ>_mfi.png`: panel trên là giá đóng cửa 60 phiên của mã tính MFI, panel dưới là MFI với đường 20/50/80, vùng trên 80 và dưới 20 tô nhạt.
+Ảnh `levels/<MÃ>_mfi.png`: panel trên là giá đóng cửa 60 phiên của mã tính MFI, panel dưới là MFI với đường 20/50/80, vùng trên 80 và dưới 20 tô nhạt. Nếu có phân kỳ, P1–P2 được nối trên cả hai panel (đỏ: phân kỳ giảm, xanh: phân kỳ tăng).
 
 ## Dùng trong code
 
@@ -269,10 +294,10 @@ amt_profile/
   periods.py   ngày giao dịch theo múi giờ và giờ chuyển phiên, profile theo kỳ, nến ngày, profile tùy chọn
   signals.py   vị trí, dịch chuyển giá trị, cân bằng, chấp nhận, failed auction, tóm tắt, feature ML
   data.py      preset hợp đồng, đọc CSV/Parquet, yfinance, MT5, basis
-  mfi.py       MFI(14) D1, vùng/cắt mốc/phân kỳ, bảng nguồn volume proxy
+  mfi.py       MFI(14) D1 và H4, vùng/cắt mốc/phân kỳ, bảng nguồn volume proxy
   ohlc.py      khối nến D1 (ohlc) và H4 (ohlc_h4) cùng dữ liệu với profile, kiểm tra tính hợp lệ
   plot.py      vẽ profile cạnh nhau, ảnh MFI và chart nến H4 bằng matplotlib
   cli.py       dòng lệnh (python -m amt_profile)
 examples/build_features.py   ví dụ ghép feature vào tín hiệu
-tests/                       53 test với dữ liệu tổng hợp
+tests/                       58 test với dữ liệu tổng hợp
 ```
