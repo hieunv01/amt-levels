@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-11-29T15:08:09+00:00",
+  "generated_utc": "2026-11-29T15:25:48+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
