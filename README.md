@@ -14,7 +14,7 @@ Module Python tính **volume profile** và **TPO (Market Profile)** theo ngày, 
 pip install -e .            # numpy, pandas, matplotlib
 pip install -e ".[yfinance]"   # nếu muốn tải dữ liệu Yahoo
 pip install -e ".[mt5]"        # nếu lấy dữ liệu từ MetaTrader 5 (Windows)
-pytest -q                      # 39 test, dữ liệu tổng hợp, không cần mạng
+pytest -q                      # 48 test, dữ liệu tổng hợp, không cần mạng
 ```
 
 ## Chạy nhanh bằng dòng lệnh
@@ -57,7 +57,7 @@ regime: imbalance_down | last close 25010.0 (CFD) is below last completed value 
 
 ## Chạy tự động mỗi ngày
 
-`run_levels.py` tính profile tuần và tháng cho nhiều mã (mặc định NQ, ES, NKD, YM, RTY, FDAX, FESX, Z, HSI, SPI, KOSPI, A50, HSCEI, HSTECH, CSI300) rồi ghi vào `out/`: file `<MÃ>_week.json`, `<MÃ>_month.json`, ảnh `<MÃ>_week.png`, ảnh `<MÃ>_mfi.png`, và `levels_latest.json` gộp tất cả (kèm khối `mfi`, xem mục [MFI(14) khung D1](#mfi14-khung-d1)). Log ghi ở `out/run.log`.
+`run_levels.py` tính profile tuần và tháng cho nhiều mã (mặc định NQ, ES, NKD, YM, RTY, FDAX, FESX, Z, HSI, SPI, KOSPI, A50, HSCEI, HSTECH, CSI300) rồi ghi vào `out/`: file `<MÃ>_week.json`, `<MÃ>_month.json`, ảnh `<MÃ>_week.png`, ảnh `<MÃ>_mfi.png`, và `levels_latest.json` gộp tất cả (kèm khối `mfi` và `ohlc`, xem mục [MFI(14) khung D1](#mfi14-khung-d1) và [Nến D1 và khoảng thời gian vùng giá trị](#nến-d1-và-khoảng-thời-gian-vùng-giá-trị)). Log ghi ở `out/run.log`.
 
 **Windows**: mở PowerShell trong thư mục module và chạy một lần:
 ```powershell
@@ -92,6 +92,30 @@ Với mã cash, mức giá là của chỉ số cash (khớp với CFD cash hơn
 - Mặc định `levels_in = "etf"`: POC/VAH/VAL tính bằng HKD của ETF, kèm `poc_rel`, `vah_rel`, `val_rel` = mức / giá đóng cửa ETF. Mức CFD = `*_rel` × giá CHINA50 hiện tại.
 - `--cfd A50=13050`: nhân toàn bộ nến ETF với 13050 / giá đóng cửa ETF, nên profile và ảnh ra thẳng đơn vị CFD (`levels_in = "cfd"`, hệ số ở `cfd_scale`).
 - Tỷ lệ ETF/chỉ số trôi dần theo phí quỹ, cổ tức và tỷ giá CNY/HKD, nên profile tháng cũ lệch nhiều hơn profile tuần.
+
+## Nến D1 và khoảng thời gian vùng giá trị
+
+Để bản tin vẽ chung một chart nến + vùng giá trị + MFI, mỗi mục trong `levels_latest.json` → `symbols` có thêm (các trường cũ giữ nguyên):
+
+```json
+"week":  {..., "start": "2026-11-16", "end": "2026-11-20"},   // phiên đầu và phiên cuối của kỳ tham chiếu
+"month": {..., "start": "2026-10-01", "end": "2026-10-30"},
+"prev_week": {"period": "2026-11-09/2026-11-15", "start": "2026-11-09", "end": "2026-11-13",
+              "poc": 7613.75, "vah": 7630.0, "val": 7517.5},   // tuần hoàn tất ngay trước week
+"ohlc": {
+  "timeframe": "D1",
+  "source": "yfinance:ES=F D1 from 1h",
+  "levels_in": "futures",                // luôn bằng levels_in của mục
+  "bars": [{"d": "2026-11-27", "o": 7305.25, "h": 7320.5, "l": 7222.75, "c": 7316.5, "v": 702579}, ...]
+}
+```
+
+- `start`/`end` là ngày giao dịch đầu và cuối thực có dữ liệu trong kỳ (không phải thứ Hai/Chủ nhật của lịch), cùng quy ước ngày với `bars[].d`, nên tô vùng giá trị từ `start` đến `end` là khớp nến. `prev_week` là `null` nếu chưa đủ 2 tuần hoàn tất. Với A50 (`levels_in = "etf"`), `prev_week` có thêm `*_rel` như `week`.
+- **Nến dựng từ đúng dữ liệu của profile tháng** (nến 1h của cùng mã Yahoo, cùng giờ chuyển phiên `roll_hour`, cùng hệ số `cfd_scale` / `cfd_shift`), nên POC/VAH/VAL và nến cùng một trục giá, và `c` của nến cuối bằng `last_close_futures` khi phiên đó đã đóng cửa. Không dùng nến 1d của Yahoo: với futures CME, nến 1d theo phiên khác và lệch so với nến intraday (đo 11/2026: NQ lệch tới 148 điểm giá đóng cửa, 382 điểm giá cao). Vì vậy mọi mã đều ghi "D1 from 1h" trong `source` (CSI300 cũng vậy, như MFI). File `data/<MÃ>.csv` thì ghi "D1 from bars".
+- Không dùng ETF proxy của MFI: nến của FDAX là `^GDAXI`, của HSI là `^HSI`... (giá chỉ số cash). Riêng A50 là giá ETF `2823.HK` bằng HKD, `source` ghi "(ETF price, HKD)"; nếu chạy `--cfd A50=...` thì nến đã nhân `cfd_scale`, `levels_in = "cfd"`.
+- 60 phiên gần nhất, ngày tăng dần. Nến của phiên chưa đóng cửa bị bỏ (cùng giờ đóng cửa + 20 phút như MFI). Vì `last_close_futures` vẫn lấy giá của phiên đang chạy, trong giờ giao dịch nến cuối sẽ là phiên trước đó và hai số này khác nhau.
+- Giá làm tròn 2 chữ số như POC/VAH/VAL. `v` là tổng volume các nến 1h, `null` nếu bằng 0 hoặc không có (các chỉ số cash dùng TPO).
+- Lỗi dựng nến của một mã chỉ ghi `"ohlc": {"error": "..."}` cho mã đó. Mỗi nến được ghi trên một dòng để file gọn hơn (~250 KB thay vì ~350 KB).
 
 ## MFI(14) khung D1
 
@@ -227,8 +251,9 @@ amt_profile/
   signals.py   vị trí, dịch chuyển giá trị, cân bằng, chấp nhận, failed auction, tóm tắt, feature ML
   data.py      preset hợp đồng, đọc CSV/Parquet, yfinance, MT5, basis
   mfi.py       MFI(14) D1, vùng/cắt mốc/phân kỳ, bảng nguồn volume proxy
+  ohlc.py      khối nến D1 (ohlc) cùng dữ liệu với profile, kiểm tra tính hợp lệ
   plot.py      vẽ profile cạnh nhau và ảnh MFI bằng matplotlib
   cli.py       dòng lệnh (python -m amt_profile)
 examples/build_features.py   ví dụ ghép feature vào tín hiệu
-tests/                       39 test với dữ liệu tổng hợp
+tests/                       48 test với dữ liệu tổng hợp
 ```
