@@ -77,6 +77,9 @@ def test_end_to_end_file(tmp_path):
     h4 = r["ohlc_h4"]
     assert ohlc_h4_problems(h4) == [] and h4["source"] == "file:ES.csv H4 from bars"
     assert (out / "ES_h4.png").stat().st_size > 10_000
+    m4 = r["mfi_h4"]
+    assert m4["error"] is None and m4["source"] == "file:ES.csv H4 from bars"
+    assert m4["series"][-1]["t"] == h4["bars"][-1]["t"]        # MFI H4 ends on the last H4 candle
     # H4 and D1 come from the same bars: last H4 close of a day = that day's D1 close
     d1 = {x["d"]: x["c"] for x in r["ohlc"]["bars"]}
     last_h4 = {}
@@ -85,4 +88,50 @@ def test_end_to_end_file(tmp_path):
     assert all(d1[k] == v for k, v in last_h4.items() if k in d1)
     text = run_levels.dump_levels({"symbols": {"ES": r}})
     assert json.loads(text)["symbols"]["ES"]["ohlc_h4"] == json.loads(json.dumps(h4))
-    assert sum(ln.strip().startswith('{"t":') for ln in text.splitlines()) == len(h4["bars"])
+    assert sum(ln.strip().startswith('{"t":') and '"o":' in ln for ln in text.splitlines()) == len(h4["bars"])
+    assert sum(ln.strip().startswith('{"t":') and '"mfi":' in ln for ln in text.splitlines()) == \
+        len(m4["series"]) + len(m4["divergence_points"] or [])
+
+
+def test_mfi_h4_block_and_local_file(tmp_path):
+    from amt_profile.mfi import N_SERIES_H4, h4_volume_problem, mfi_h4_block
+    b = cme_hourly(days=40)
+    h4 = h4_bars(b, "America/Chicago", 17)
+    m = mfi_h4_block(h4, "test")
+    assert m["timeframe"] == "H4" and len(m["series"]) == N_SERIES_H4 and m["error"] is None
+    assert list(m["series"][0]) == ["t", "d", "mfi", "c"]
+    assert m["last_time"] == m["series"][-1]["t"] and m["last_date"] == m["series"][-1]["d"]
+    assert all(0 <= x["mfi"] <= 100 for x in m["series"])
+    assert m["series"][-1]["c"] == round(float(h4["close"].iloc[-1]), 2)
+    assert h4_volume_problem(h4) is None
+    assert h4_volume_problem(h4.assign(volume=0)) == "volume is all 0/NaN"
+    assert "H4 bars" in h4_volume_problem(h4.assign(volume=np.where(np.arange(len(h4)) % 3 == 0, 0, 1)))
+    # run_mfi_h4 reads data/<SYM>.csv and lines up with the ohlc_h4 candles
+    (tmp_path / "data").mkdir()
+    b.rename_axis("time").reset_index().to_csv(tmp_path / "data" / "ES.csv", index=False)
+    r = run_levels.run_mfi_h4("ES", tmp_path / "data")
+    assert r["error"] is None and r["source"] == "file:ES.csv H4 from bars" and r["last_time"].endswith(":00")
+
+
+def test_mfi_h4_no_volume_is_error(tmp_path):
+    (tmp_path / "data").mkdir()
+    cme_hourly(days=40).assign(volume=0).rename_axis("time").reset_index().to_csv(tmp_path / "data" / "ES.csv",
+                                                                                  index=False)
+    r = run_levels.run_mfi_h4("ES", tmp_path / "data")
+    assert r["value"] is None and "volume is all 0/NaN" in r["error"] and r["timeframe"] == "H4"
+
+
+def test_run_mfi_h4_reuses_profile_bars_and_tries_proxies(monkeypatch, tmp_path):
+    calls = []
+    b = cme_hourly(days=40)
+
+    def fake(ticker, interval):
+        calls.append(ticker)
+        if ticker == "EXS1.DE":
+            raise RuntimeError("no data")
+        return b
+    monkeypatch.setattr(run_levels, "load_yfinance", fake)
+    es = run_levels.run_mfi_h4("ES", tmp_path, own_bars=b)
+    assert calls == [] and es["source"] == "yfinance:ES=F H4 from 1h" and es["error"] is None
+    fdax = run_levels.run_mfi_h4("FDAX", tmp_path)
+    assert calls == ["EXS1.DE", "DBXD.DE"] and fdax["source"] == "yfinance:DBXD.DE H4 from 1h (ETF proxy)"

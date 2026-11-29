@@ -20,8 +20,9 @@ Tùy chọn:  python run_levels.py --symbols NQ ES NKD --out out
   của ETF tương ứng (xem MFI_SOURCES trong amt_profile/mfi.py).
 - Nến D1 60 phiên: khối "ohlc" trong levels_latest.json, dựng từ chính nến 1h của profile tháng (cùng mã,
   cùng thang giá với POC/VAH/VAL). week/month có thêm start/end, và prev_week là tuần hoàn tất trước đó.
-- Nến H4 120 nến: khối "ohlc_h4" (cùng nến 1h đó, gộp 4 giờ theo giờ sàn, mốc từ giờ chuyển phiên) và
-  ảnh out/<MÃ>_h4.png (nến H4 + vùng giá trị của từng tuần, POC/VAH/VAL tuần tham chiếu kéo sang phải).
+- Nến H4 120 nến: khối "ohlc_h4" (cùng nến 1h đó, gộp 4 giờ theo giờ sàn, mốc từ giờ chuyển phiên),
+  khối "mfi_h4" (MFI(14) trên nến H4, cùng nguồn volume với MFI D1) và ảnh out/<MÃ>_h4.png (nến H4 +
+  vùng giá trị của từng tuần, POC/VAH/VAL tuần tham chiếu kéo sang phải, panel MFI H4 và phân kỳ).
 Kết quả: out/<MÃ>_week.json, out/<MÃ>_month.json, out/<MÃ>_week.png, out/<MÃ>_mfi.png, out/<MÃ>_h4.png và out/levels_latest.json gộp tất cả.
 """
 from __future__ import annotations
@@ -38,9 +39,9 @@ import pandas as pd
 
 from amt_profile import daily_bars, load_csv, load_yfinance, preset, profiles_by_period, summary
 from amt_profile.data import basis, yf_type
-from amt_profile.mfi import (MFI_SOURCES, N_SERIES, PERIOD, drop_unclosed, empty_block, load_daily_yf,
-                              mfi_block, volume_problem)
-from amt_profile.ohlc import ohlc_block, ohlc_h4_block
+from amt_profile.mfi import (MFI_SOURCES, N_SERIES, N_SERIES_H4, PERIOD, drop_unclosed, empty_block,
+                              h4_volume_problem, load_daily_yf, mfi_block, mfi_h4_block, volume_problem)
+from amt_profile.ohlc import h4_bars, h4_closed, ohlc_block, ohlc_h4_block
 from amt_profile.plot import plot_h4, plot_mfi, plot_profiles
 
 DEFAULT_SYMBOLS = ["NQ", "ES", "NKD", "YM", "RTY", "FDAX", "FESX", "CAC40", "IBEX35", "FTSEMIB", "Z", "HSI", "SPI", "KOSPI",
@@ -97,10 +98,9 @@ def run_ohlc(symbol: str, daily, source: str, levels_in: str, shift: float, scal
         return {"error": f"{type(e).__name__}: {e}"}
 
 
-def run_ohlc_h4(symbol: str, bars, source: str, levels_in: str, shift: float, scale: float,
-                week_profs=(), week_shift: float = 0.0, out: Path | None = None) -> dict:
-    """H4 candles from the same 1h bars as the monthly profile (and the D1 block), plus the
-    <MÃ>_h4.png chart with the weekly value areas. Never raises: problems go to {"error"}."""
+def run_ohlc_h4(symbol: str, bars, source: str, levels_in: str, shift: float, scale: float) -> dict:
+    """H4 candles from the same 1h bars as the monthly profile (and the D1 block).
+    Never raises: problems go to {"error"}."""
     try:
         p = preset(symbol)
         label = f"{source} H4 from {'1h' if source.startswith('yfinance:') else 'bars'}"
@@ -113,18 +113,75 @@ def run_ohlc_h4(symbol: str, bars, source: str, levels_in: str, shift: float, sc
                               close_tz, close, shift=shift)
         if not block["bars"]:
             return {"error": f"{label}: no closed H4 bars"}
+        return block
     except Exception as e:
         return {"error": f"{type(e).__name__}: {e}"}
-    if out is not None:
-        try:
-            weeks = [{**_levels(w, week_shift), "complete": w.complete} for w in week_profs]
-            done = [w for w in weeks if w["complete"]]
-            plot_h4(block, weeks, ref=done[-1] if done else None, path=str(out / f"{symbol}_h4.png"),
-                    title=f"{symbol} ({p.get('cfd')})  H4  |  value area tuần  |  {label}  |  "
-                          f"đến {block['bars'][-1]['t']} ({block['tz']})")
-        except Exception as e:  # a failed image must not drop the candles
-            block["error"] = f"plot: {e}"
-    return block
+
+
+def _mfi_from_h4(bars, label: str, tz: str, roll: float, close_tz: str, close: str):
+    """Intraday bars -> closed H4 bars -> mfi_h4 block, or (None, reason) if the volume is unusable."""
+    h4 = h4_bars(bars, tz, roll)
+    h4 = h4[h4_closed(h4, tz, close_tz, close)]
+    if len(h4) < PERIOD + N_SERIES_H4:
+        return None, f"{label}: only {len(h4)} closed H4 bars"
+    bad = h4_volume_problem(h4)
+    if bad:
+        return None, f"{label}: {bad}"
+    return mfi_h4_block(h4, label), None
+
+
+def run_mfi_h4(symbol: str, data_dir: Path, own_bars=None) -> dict:
+    """MFI(14) on H4 bars. Same volume sources as the D1 MFI (MFI_SOURCES), H4 built from 1h bars of
+    the source ticker with the profile's tz / session roll, so the candles line up with ohlc_h4.
+    ``own_bars``: the profile's own (unscaled) 1h bars, reused when the source is the profile ticker.
+    Never raises: problems go to block["error"]."""
+    p = preset(symbol)
+    tz, roll = p.get("tz", "UTC"), p.get("roll_hour", 0.0)
+    errors, tried = [], None
+    try:
+        cands = MFI_SOURCES.get(symbol, [])
+        local = find_local(symbol, data_dir)
+        if local:
+            ctz, close = session_close(symbol)
+            tried = f"file:{local.name} H4 from bars"
+            block, err = _mfi_from_h4(load_csv(str(local), tz="UTC"), tried, tz, roll, ctz, close)
+            if block is not None:
+                return block
+            errors.append(err)
+        elif not cands:
+            errors.append(f"no MFI volume source configured for {symbol}")
+        for ticker, kind, ctz, close in ([] if local else cands):
+            label = f"yfinance:{ticker} H4 from 1h" + (" (ETF proxy)" if kind == "etf proxy" else "")
+            tried = tried or label
+            try:
+                own = own_bars is not None and ticker == p.get("yf")
+                bars = own_bars if own else load_yfinance(ticker, "1h")
+                block, err = _mfi_from_h4(bars, label, tz, roll, ctz, close)
+            except Exception as e:  # network / empty download: try the next ticker
+                block, err = None, f"{label}: {e}"
+            if block is not None:
+                return block
+            errors.append(err)
+        return empty_block(tried, "; ".join(errors), timeframe="H4")
+    except Exception as e:
+        return empty_block(tried, f"{type(e).__name__}: {e}", timeframe="H4")
+
+
+def plot_h4_image(symbol: str, result: dict, week_profs, week_shift: float, out: Path) -> None:
+    """<MÃ>_h4.png: H4 candles + weekly value areas, MFI(14) H4 panel. Errors go to ohlc_h4.error."""
+    block = result.get("ohlc_h4") or {}
+    if not block.get("bars"):
+        return
+    try:
+        p = preset(symbol)
+        weeks = [{**_levels(w, week_shift), "complete": w.complete} for w in week_profs]
+        done = [w for w in weeks if w["complete"]]
+        plot_h4(block, weeks, ref=done[-1] if done else None, mfi=result.get("mfi_h4"),
+                path=str(out / f"{symbol}_h4.png"),
+                title=f"{symbol} ({p.get('cfd')})  H4  |  value area tuần  |  {block['source']}  |  "
+                      f"đến {block['bars'][-1]['t']} ({block['tz']})")
+    except Exception as e:  # a failed image must not drop the candles
+        block["error"] = f"plot: {e}"
 
 
 def run_symbol(symbol: str, data_dir: Path, out: Path, cfd_price: float | None) -> dict:
@@ -142,6 +199,7 @@ def run_symbol(symbol: str, data_dir: Path, out: Path, cfd_price: float | None) 
         kind, src_type = p.get("yf_kind", "volume"), yf_type(p)
     else:
         raise RuntimeError(f"không có dữ liệu cho {symbol}: đặt file {data_dir}/{symbol}.csv")
+    raw_m = bars_m   # before any ETF -> CFD rescale (MFI H4 uses the ticker's own prices)
 
     scale = 1.0
     if src_type == "etf":
@@ -199,8 +257,9 @@ def run_symbol(symbol: str, data_dir: Path, out: Path, cfd_price: float | None) 
                 result["prev_week"][f"{k}_rel"] = round(result["prev_week"][k] / etf_close, 5)
     # `daily` / `shift` are the monthly (1h) ones: the same series as last_close_futures
     result["ohlc"] = run_ohlc(symbol, daily, source, result["levels_in"], shift, scale)
-    result["ohlc_h4"] = run_ohlc_h4(symbol, bars_m, source, result["levels_in"], shift, scale,
-                                    week_profs, week_shift, out)
+    result["ohlc_h4"] = run_ohlc_h4(symbol, bars_m, source, result["levels_in"], shift, scale)
+    result["mfi_h4"] = run_mfi_h4(symbol, data_dir, None if local else raw_m)
+    plot_h4_image(symbol, result, week_profs, week_shift, out)
     return result
 
 
@@ -276,10 +335,14 @@ def run_mfi(symbol: str, data_dir: Path, out: Path) -> dict:
 _BAR = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"o": [^\n]*\n(?:\s+"[hlcv]": [^\n]*\n){4}\s+\}')
 
 
+_POINT = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"mfi": [^\n]*\n\s+"c": [^\n]*\n\s+\}')
+
+
 def dump_levels(combined: dict) -> str:
-    """Indented JSON, with each ohlc / ohlc_h4 bar on one line (keeps the file readable and ~40% smaller)."""
+    """Indented JSON, with each ohlc / ohlc_h4 bar and each MFI point on one line (readable, much smaller)."""
     text = json.dumps(combined, ensure_ascii=False, indent=2, default=str)
-    return _BAR.sub(lambda m: json.dumps(json.loads(m.group(0)), ensure_ascii=False), text)
+    one = lambda m: json.dumps(json.loads(m.group(0)), ensure_ascii=False)
+    return _POINT.sub(one, _BAR.sub(one, text))
 
 
 def main(argv=None) -> int:
@@ -306,7 +369,8 @@ def main(argv=None) -> int:
                   f"| giá {w['position']} | {w['regime']}")
         except Exception as e:  # keep going with the other symbols
             combined["symbols"][s] = {"error": str(e), "ohlc": {"error": f"no data: {e}"},
-                                      "ohlc_h4": {"error": f"no data: {e}"}}
+                                      "ohlc_h4": {"error": f"no data: {e}"},
+                                      "mfi_h4": empty_block(None, f"no data: {e}", timeframe="H4")}
             print(f"{s:5s} LỖI: {e}", file=sys.stderr)
             if not isinstance(e, RuntimeError):
                 traceback.print_exc(limit=2)
@@ -319,7 +383,12 @@ def main(argv=None) -> int:
         mfi = run_mfi(s, data_dir, out)
         combined["symbols"][s]["mfi"] = mfi
         print(f"{'':5s} MFI {mfi['value']} ({mfi['zone']}, {mfi['last_date']}) {mfi['source']}"
+              + (f"  phân kỳ {mfi['divergence']}" if mfi.get("divergence") else "")
               + (f"  LỖI: {mfi['error']}" if mfi["error"] else ""))
+        m4 = combined["symbols"][s].get("mfi_h4") or {}
+        print(f"{'':5s} MFI H4 {m4.get('value')} ({m4.get('zone')}, {m4.get('last_time')}) {m4.get('source')}"
+              + (f"  phân kỳ {m4['divergence']}" if m4.get("divergence") else "")
+              + (f"  LỖI: {m4['error']}" if m4.get("error") else ""))
     (out / "levels_latest.json").write_text(dump_levels(combined), encoding="utf-8")
     print(f"\nĐã ghi {out.resolve()}/levels_latest.json ({ok}/{len(a.symbols)} mã thành công)")
     return 0 if ok else 1

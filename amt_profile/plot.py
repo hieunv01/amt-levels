@@ -91,17 +91,11 @@ def plot_mfi(block: dict, title: str = "", path: Optional[str] = None):
     ax1.annotate(f"{c[-1]:,.2f}", xy=(d[-1], c[-1]), xytext=(6, 0), textcoords="offset points",
                  fontsize=8.5, va="center")
     ax1.set_ylabel("close", fontsize=8.5)
-    ax2.axhspan(80, 100, color=ZONE_COLOR, alpha=0.25, lw=0)
-    ax2.axhspan(0, 20, color=ZONE_COLOR, alpha=0.25, lw=0)
-    for lv, ls in ((20, "--"), (50, ":"), (80, "--")):
-        ax2.axhline(lv, color="#555", lw=0.8, ls=ls)
-    ax2.plot(d, m, color=MFI_COLOR, lw=1.4)
-    if not np.isnan(m[-1]):
-        ax2.annotate(f"{m[-1]:.1f}", xy=(d[-1], m[-1]), xytext=(6, 0), textcoords="offset points",
-                     fontsize=8.5, va="center")
-    ax2.set_ylim(0, 100)
-    ax2.set_yticks([0, 20, 50, 80, 100])
-    ax2.set_ylabel(f"MFI({block.get('period', 14)})", fontsize=8.5)
+    _mfi_axes(ax2, d, m, block)
+    dp = block.get("divergence_points") or []
+    if block.get("divergence") and len(dp) == 2:
+        xs = pd.to_datetime([p["d"] for p in dp])
+        _divergence_lines(ax1, ax2, xs, [p["c"] for p in dp], [p["mfi"] for p in dp], block["divergence"])
     for ax in (ax1, ax2):
         ax.spines[["top", "right"]].set_visible(False)
         ax.tick_params(labelsize=8)
@@ -117,16 +111,45 @@ def plot_mfi(block: dict, title: str = "", path: Optional[str] = None):
 
 UP_COLOR = "#2f9e6e"
 DOWN_COLOR = PRICE_COLOR
+DIV_COLOR = {"bearish": DOWN_COLOR, "bullish": UP_COLOR}
 
 
-def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None, title: str = "",
-            path: Optional[str] = None):
+def _mfi_axes(ax, x, m, block: dict):
+    """MFI panel: 20/50/80 lines, shaded extremes, last value."""
+    ax.axhspan(80, 100, color=ZONE_COLOR, alpha=0.25, lw=0)
+    ax.axhspan(0, 20, color=ZONE_COLOR, alpha=0.25, lw=0)
+    for lv, ls in ((20, "--"), (50, ":"), (80, "--")):
+        ax.axhline(lv, color="#555", lw=0.8, ls=ls)
+    ax.plot(x, m, color=MFI_COLOR, lw=1.4)
+    ok = np.flatnonzero(~np.isnan(m))
+    if len(ok):
+        ax.annotate(f"{m[ok[-1]]:.1f}", xy=(x[ok[-1]], m[ok[-1]]), xytext=(6, 0), textcoords="offset points",
+                    fontsize=8.5, va="center")
+    ax.set_ylim(0, 100)
+    ax.set_yticks([0, 20, 50, 80, 100])
+    ax.set_ylabel(f"MFI({block.get('period', 14)}) {block.get('timeframe', '')}", fontsize=8.5)
+
+
+def _divergence_lines(ax_price, ax_mfi, xs, cs, ms, kind: str):
+    """Line between the two swing points on the price panel and on the MFI panel, labelled."""
+    col = DIV_COLOR.get(kind, "#555")
+    ax_price.plot(xs, cs, color=col, lw=1.6, marker="o", ms=4, zorder=5)
+    ax_mfi.plot(xs, ms, color=col, lw=1.6, marker="o", ms=4, zorder=5)
+    ax_mfi.annotate(f"phân kỳ {'giảm' if kind == 'bearish' else 'tăng'}", xy=(xs[-1], ms[-1]),
+                    xytext=(0, 9 if kind == "bearish" else -12), textcoords="offset points",
+                    fontsize=8, ha="center", color=col)
+
+
+def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None, mfi: Optional[dict] = None,
+            title: str = "", path: Optional[str] = None):
     """H4 candles from an ``ohlc_h4`` block, with each week's value area shaded over its own sessions.
 
     ``weeks``: dicts with ``start``/``end`` (trading dates), ``poc``/``vah``/``val``, ``complete``; a
     developing week is drawn hatched. ``ref``: the reference (last completed) week, whose POC/VAH/VAL are
-    extended to the right edge and labelled. Candles are placed by index (no gaps for nights / weekends);
-    vertical lines separate weeks. Same canvas (16 x 6.5 in, dpi 130) as the other images.
+    extended to the right edge and labelled. ``mfi``: an ``mfi_h4`` block, drawn in a panel below and
+    matched to the candles by ``t``; its divergence (if any) is drawn on both panels. Candles are placed
+    by index (no gaps for nights / weekends); vertical lines separate weeks. Canvas 16 x 6.5 in
+    (16 x 8.5 with the MFI panel), dpi 130.
     """
     import matplotlib
     matplotlib.use("Agg")
@@ -137,8 +160,14 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
         raise ValueError("no H4 bars to plot")
     o, h, l, c = (np.array([b[k] for b in bars], float) for k in "ohlc")
     days = pd.to_datetime([b["d"] for b in bars])
+    pos = {b["t"]: i for i, b in enumerate(bars)}
     x = np.arange(len(bars))
-    fig, ax = plt.subplots(figsize=(16, 6.5))
+    has_mfi = bool(mfi and mfi.get("series"))
+    if has_mfi:
+        fig, (ax, ax2) = plt.subplots(2, 1, figsize=(16, 8.5), sharex=True, gridspec_kw={"height_ratios": [3, 1.3]})
+    else:
+        fig, ax = plt.subplots(figsize=(16, 6.5))
+        ax2 = None
 
     for w in weeks:
         if w.get("start") is None or w.get("vah") is None:
@@ -161,9 +190,10 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     # week separators and one date label per trading week
     wk = days.to_period("W-SUN")
     first = np.r_[0, np.flatnonzero(wk[1:] != wk[:-1]) + 1]
-    for i in first[1:]:
-        ax.axvline(i - 0.5, color="#d3d1c7", lw=0.8)
-    ax.set_xticks(first, [f"{days[i]:%d/%m}" for i in first])
+    for a in (ax, ax2) if has_mfi else (ax,):
+        for i in first[1:]:
+            a.axvline(i - 0.5, color="#d3d1c7", lw=0.8)
+    (ax2 if has_mfi else ax).set_xticks(first, [f"{days[i]:%d/%m}" for i in first])
 
     lo, hi = np.nanmin(l), np.nanmax(h)
     if ref and ref.get("vah") is not None:
@@ -186,9 +216,26 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     pad = (hi - lo) * 0.04
     ax.set_ylim(lo - pad, hi + pad)
     ax.set_xlim(-1, len(bars) + 0.5)
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.tick_params(labelsize=8)
-    ax.grid(axis="y", color="#e6e4dd", lw=0.6)
+
+    if has_mfi:
+        m = np.full(len(bars), np.nan)
+        for pt in mfi["series"]:
+            if pt["t"] in pos and pt["mfi"] is not None:
+                m[pos[pt["t"]]] = pt["mfi"]
+        _mfi_axes(ax2, x, m, mfi)
+        dp = mfi.get("divergence_points") or []
+        if mfi.get("divergence") and len(dp) == 2 and all(p["t"] in pos for p in dp):
+            xs = [pos[p["t"]] for p in dp]
+            # price panel: the candles' own closes (for an ETF proxy the swing is on the ETF's closes)
+            _divergence_lines(ax, ax2, xs, [c[i] for i in xs], [p["mfi"] for p in dp], mfi["divergence"])
+        src = mfi.get("source") or ""
+        ax2.set_title(f"MFI({mfi.get('period', 14)}) H4: {src}" + (f"  |  {mfi['error']}" if mfi.get("error") else ""),
+                      fontsize=8.5, loc="left")
+
+    for a in (ax, ax2) if has_mfi else (ax,):
+        a.spines[["top", "right"]].set_visible(False)
+        a.tick_params(labelsize=8)
+        a.grid(axis="y", color="#e6e4dd", lw=0.6)
     if title:
         fig.suptitle(title, fontsize=11)
     fig.tight_layout()
