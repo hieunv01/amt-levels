@@ -95,7 +95,13 @@ def plot_mfi(block: dict, title: str = "", path: Optional[str] = None):
     dp = block.get("divergence_points") or []
     if block.get("divergence") and len(dp) == 2:
         xs = pd.to_datetime([p["d"] for p in dp])
-        _divergence_lines(ax1, ax2, xs, [p["c"] for p in dp], [p["mfi"] for p in dp], block["divergence"])
+        # price panel: the swing's wick (low for bullish, high for bearish), older blocks only carry "c"
+        ys = [p.get("p", p["c"]) for p in dp]
+        at = {x: i for i, x in enumerate(d)}
+        conf = [pd.Timestamp(p["confirm_d"]) for p in dp if p.get("confirm_d")]
+        cx = [x for x in conf if x in at]
+        _divergence_lines(ax1, ax2, xs, ys, [p["mfi"] for p in dp], block["divergence"],
+                          confirm=(cx, [c[at[x]] for x in cx]))
     for ax in (ax1, ax2):
         ax.spines[["top", "right"]].set_visible(False)
         ax.tick_params(labelsize=8)
@@ -130,10 +136,19 @@ def _mfi_axes(ax, x, m, block: dict):
     ax.set_ylabel(f"MFI({block.get('period', 14)}) {block.get('timeframe', '')}", fontsize=8.5)
 
 
-def _divergence_lines(ax_price, ax_mfi, xs, cs, ms, kind: str):
-    """Line between the two swing points on the price panel and on the MFI panel, labelled."""
+def _divergence_lines(ax_price, ax_mfi, xs, ps, ms, kind: str, confirm=None):
+    """Line between the two swing points on the price panel (at the swing wicks ``ps``) and on the MFI
+    panel, labelled. ``confirm`` = (xs, ys): a small mark just beyond the wick of each confirmation bar
+    (a triangle pointing up under the low for bullish, down over the high for bearish)."""
+    from matplotlib.transforms import offset_copy
+
     col = DIV_COLOR.get(kind, "#555")
-    ax_price.plot(xs, cs, color=col, lw=1.6, marker="o", ms=4, zorder=5)
+    ax_price.plot(xs, ps, color=col, lw=1.6, marker="o", ms=4, zorder=5)
+    if confirm and len(confirm[0]):
+        bull = kind == "bullish"
+        tr = offset_copy(ax_price.transData, fig=ax_price.figure, y=-6 if bull else 6, units="points")
+        ax_price.plot(confirm[0], confirm[1], ls="none", color=col, marker="^" if bull else "v", ms=5,
+                      transform=tr, zorder=5)
     ax_mfi.plot(xs, ms, color=col, lw=1.6, marker="o", ms=4, zorder=5)
     ax_mfi.annotate(f"phân kỳ {'giảm' if kind == 'bearish' else 'tăng'}", xy=(xs[-1], ms[-1]),
                     xytext=(0, 9 if kind == "bearish" else -12), textcoords="offset points",
@@ -249,8 +264,12 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
         dp = mfi.get("divergence_points") or []
         if mfi.get("divergence") and len(dp) == 2 and all(p["t"] in pos for p in dp):
             xs = [pos[p["t"]] for p in dp]
-            # price panel: the candles' own closes (for an ETF proxy the swing is on the ETF's closes)
-            _divergence_lines(ax, ax2, xs, [c[i] for i in xs], [p["mfi"] for p in dp], mfi["divergence"])
+            # price panel: the wick of the drawn candle with the same t (low for bullish, high for bearish).
+            # Same ticker: equals the swing's own "p"; ETF proxy: the index candle at the ETF swing time.
+            wick = l if mfi["divergence"] == "bullish" else h
+            cx = [pos[p["confirm_t"]] for p in dp if p.get("confirm_t") in pos]
+            _divergence_lines(ax, ax2, xs, [wick[i] for i in xs], [p["mfi"] for p in dp], mfi["divergence"],
+                              confirm=(cx, [wick[i] for i in cx]))
         src = mfi.get("source") or ""
         ax2.set_title(f"MFI({mfi.get('period', 14)}) H4: {src}" + (f"  |  {mfi['error']}" if mfi.get("error") else ""),
                       fontsize=8.5, loc="left")
