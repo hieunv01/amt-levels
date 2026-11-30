@@ -147,17 +147,18 @@ Khối `mfi_h4` có cùng cấu trúc với khối `mfi` D1 (xem mục dưới),
   "last_date": "2026-11-27", "last_time": "2026-11-27 16:00",
   "value": 40.6, "prev": 39.3, "zone": "neutral", "cross": null,
   "divergence": "bullish",
-  "divergence_points": [{"t": "2026-11-20 16:00", "d": "2026-11-20", "mfi": 4.4, "c": 204.65},
-                        {"t": "2026-11-25 16:00", "d": "2026-11-25", "mfi": 21.0, "c": 203.95}],
+  "divergence_method": "confirmed_swing",
+  "divergence_points": [{"t": "2026-11-20 16:00", "d": "2026-11-20", "mfi": 0.2, "c": 60.12, "v": 87311, "p": 60.05, "confirm_d": "2026-11-23", "confirm_t": "2026-11-23 12:00"},
+                        {"t": "2026-11-25 16:00", "d": "2026-11-25", "mfi": 4.1, "c": 59.74, "v": 551974, "p": 59.66, "confirm_d": "2026-11-26", "confirm_t": "2026-11-26 08:00"}],
   "series": [{"t": "2026-11-27 16:00", "d": "2026-11-27", "mfi": 40.6, "c": 209.6, "v": 10814}, ...],   // 120 nến H4
   "error": null
 }
 ```
 
 - Cùng nguồn volume với MFI D1 (bảng bên dưới): futures/cash có volume dùng chính mã đó, chỉ số cash không có volume dùng ETF proxy. Nến H4 gộp từ nến 1h của mã nguồn, theo múi giờ và giờ chuyển phiên của mã chính, nên `t` trùng với `ohlc_h4.bars[].t` (khác nhau nếu ETF proxy thiếu nến, hoặc với `FEZ` niêm yết ở New York).
-- Với mã proxy, `c` là giá ETF, không phải giá chỉ số; phân kỳ cũng xét trên giá ETF. Trên ảnh, đường phân kỳ ở panel giá được vẽ qua giá đóng cửa của nến chỉ số cùng thời điểm.
+- Với mã proxy, `c` và `p` là giá ETF, không phải giá chỉ số; đỉnh/đáy và phân kỳ cũng xét trên nến OHLC của ETF. Trên ảnh, đường phân kỳ ở panel giá được vẽ qua râu của nến chỉ số có cùng `t` (râu dưới với phân kỳ tăng, râu trên với phân kỳ giảm), và một tam giác nhỏ đánh dấu nến xác nhận (`confirm_t`).
 - Bỏ nến H4 chưa xong (như `ohlc_h4`). Mã bị loại (thử mã kế tiếp) nếu còn dưới 134 nến H4 đã xong, hoặc hơn 20% trong 120 nến H4 gần nhất có volume 0/NaN.
-- Phân kỳ, vùng, cắt mốc: cùng quy tắc với MFI D1, áp lên 20 nến H4 gần nhất.
+- Phân kỳ, vùng, cắt mốc: cùng quy tắc với MFI D1; phân kỳ xét trên 40 nến H4 gần nhất (`DIV_WINDOW_H4`). Mỗi điểm phân kỳ có thêm `confirm_t` (giờ của nến xác nhận).
 
 ## MFI(14) khung D1
 
@@ -171,8 +172,9 @@ Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `mfi` (cá
   "value": 32.4, "prev": 31.6,
   "zone": "neutral",                   // overbought > 80, oversold < 20, còn lại neutral
   "cross": null,                       // above_80/below_80/above_20/below_20/above_50/below_50 ở phiên cuối
-  "divergence": null,                  // bearish / bullish trong 20 phiên gần nhất
-  "divergence_points": null,           // [P1, P2]: hai điểm swing của phân kỳ (cùng dạng phần tử series), null nếu không có
+  "divergence": null,                  // bearish / bullish trong 30 phiên gần nhất (đỉnh/đáy xác nhận bằng nến)
+  "divergence_points": null,           // [P1, P2]: phần tử series của hai nến swing + "p" (giá râu) + "confirm_d" (ngày nến xác nhận); null nếu không có
+  "divergence_method": "confirmed_swing",
   "series": [{"d": "2026-11-27", "mfi": 32.4, "c": 22.84, "v": 562930083}, ...],   // 60 phiên, c / v = giá đóng cửa / volume của mã tính MFI
   "error": null
 }
@@ -208,14 +210,16 @@ Một mã bị loại (thử mã kế tiếp, hết mã thì `value = null` kèm
 
 Với mã proxy, MFI phản ánh dòng tiền vào ETF chứ không phải futures; `series[].c` là giá ETF, không phải giá chỉ số. MFI của futures (ES=F) và của chỉ số cash/ETF (^GSPC, SPY) có thể khác nhau đáng kể vì trọng số volume khác nhau.
 
-**Divergence** (20 phiên cuối của `series`):
-- Đỉnh swing: giá đóng cửa lớn hơn hẳn 2 phiên trước và không nhỏ hơn tối đa 2 phiên sau (phía sau bị cắt ở phiên cuối, nên 1–2 phiên gần nhất vẫn có thể là đỉnh chưa xác nhận). Đáy swing ngược lại.
-- Lấy đỉnh gần nhất P2 và đỉnh gần nhất trước nó cách P2 ≥ 3 phiên là P1. **bearish** nếu close(P2) > close(P1) nhưng MFI(P2) < MFI(P1).
-- **bullish**: tương tự với hai đáy, close(P2) < close(P1) nhưng MFI(P2) > MFI(P1).
-- Có cả hai thì lấy cái có P2 gần hơn; không có thì `null`.
-- `divergence_points` = [P1, P2], mỗi điểm là phần tử tương ứng của `series` (ngày/giờ, `mfi`, `c`). P2 có thể là 1–2 phiên cuối, tức đỉnh/đáy chưa xác nhận.
+**Divergence** (`divergence_method: "confirmed_swing"`): tính trên N nến cuối của `series`, N = 30 với D1 (`DIV_WINDOW_D1`), 40 với H4 (`DIV_WINDOW_H4`). Đỉnh/đáy lấy trên nến OHLC của chính mã tính MFI (futures, cash, ETF hoặc ETF proxy).
+- **Đáy xác nhận**: nến ứng viên là nến có low thấp nhất kể từ đỉnh xác nhận gần nhất (hoặc từ đầu cửa sổ). Đáy được xác nhận khi một nến sau đó **đóng cửa trên high** của nến tạo đáy. Giá của đáy là low (râu dưới).
+- **Đỉnh xác nhận**: đối xứng, nến có high cao nhất kể từ đáy xác nhận gần nhất, được xác nhận khi một nến sau đó **đóng cửa dưới low** của nến tạo đỉnh. Giá của đỉnh là high (râu trên).
+- Đỉnh và đáy luân phiên: sau một đáy chỉ tìm đỉnh (trong các nến sau đáy), sau một đỉnh chỉ tìm đáy. Đầu cửa sổ theo dõi cả hai, cái nào xác nhận trước thì lấy. Low/high bằng nhau thì giữ nến trước. Ứng viên chưa có nến xác nhận thì không được dùng, nên một nến hồi đóng cửa dưới high của nến đáy không tạo đáy và nhịp giảm vẫn tiếp tục.
+- **bullish**: hai đáy xác nhận gần nhất có MFI (không null) tại nến tạo đáy, low(P2) < low(P1) và MFI(P2) > MFI(P1). **bearish**: hai đỉnh xác nhận gần nhất, high(P2) > high(P1) và MFI(P2) < MFI(P1).
+- Có cả hai thì lấy loại có nến xác nhận của P2 gần hiện tại hơn; không có thì `null`.
+- `divergence_points` = [P1, P2]: mỗi điểm là bản sao phần tử `series` của nến tạo swing (`d`, `t` với H4, `mfi`, `c`, `v`), thêm `p` (giá râu của swing, 2 chữ số), `confirm_d` và với H4 thêm `confirm_t` (thời điểm nến xác nhận). `series` không chứa high/low để file gọn.
+- Hàm Python: `divergence_points(o, h, l, c, mfi, window)` trả `(kind, p1, p2, c1, c2)` (chỉ số nến swing và nến xác nhận, tính trên toàn bộ input); `divergence(...)` trả `kind`; `confirmed_swings(h, l, c)` trả danh sách `(kind, p, conf)`.
 
-Ảnh `levels/<MÃ>_mfi.png`: panel trên là giá đóng cửa 60 phiên của mã tính MFI, panel dưới là MFI với đường 20/50/80, vùng trên 80 và dưới 20 tô nhạt. Nếu có phân kỳ, P1–P2 được nối trên cả hai panel (đỏ: phân kỳ giảm, xanh: phân kỳ tăng).
+Ảnh `levels/<MÃ>_mfi.png`: panel trên là giá đóng cửa 60 phiên của mã tính MFI, panel dưới là MFI với đường 20/50/80, vùng trên 80 và dưới 20 tô nhạt. Nếu có phân kỳ, P1–P2 được nối trên cả hai panel (đỏ: phân kỳ giảm, xanh: phân kỳ tăng); ở panel giá điểm nằm ở giá râu `p`, tam giác nhỏ đánh dấu nến xác nhận.
 
 ## Dùng trong code
 

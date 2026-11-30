@@ -1,4 +1,4 @@
-"""Money Flow Index (MFI) on daily (D1) bars, with zone / cross / divergence reads.
+"""Money Flow Index (MFI) on D1 / H4 bars, with zone / cross / divergence reads.
 
 MFI needs real volume. Yahoo reports zero volume for most cash indices, so for
 ``yf_kind="tpo"`` presets the MFI is computed on a futures/ETF proxy, taking OHLC
@@ -14,8 +14,9 @@ import pandas as pd
 
 PERIOD = 14
 N_SERIES = 60
-DIV_WINDOW = 20
-DIV_MIN_GAP = 3
+DIV_WINDOW_D1 = 30           # bars searched for confirmed swings (divergence), D1
+DIV_WINDOW_H4 = 40           # same, H4
+DIV_METHOD = "confirmed_swing"
 MAX_BAD_VOLUME = 0.20       # share of sessions with 0/NaN volume above which a ticker is rejected
 UNCLOSED_GRACE = timedelta(minutes=20)
 
@@ -93,51 +94,79 @@ def cross(prev: Optional[float], cur: Optional[float]) -> Optional[str]:
     return None
 
 
-def _pivots(x: np.ndarray, high: bool, k: int = 2) -> list[int]:
-    """Swing points: strictly beyond the k bars before, at least equal to the (up to) k bars after.
-    The right side is truncated at the end, so the latest bars can qualify."""
-    out = []
-    for i in range(k, len(x)):
-        left, right = x[i - k:i], x[i + 1:i + 1 + k]
-        if high and x[i] > left.max() and (not len(right) or x[i] >= right.max()):
-            out.append(i)
-        if not high and x[i] < left.min() and (not len(right) or x[i] <= right.min()):
-            out.append(i)
+def confirmed_swings(h: Sequence[float], l: Sequence[float], c: Sequence[float]) -> list[tuple[str, int, int]]:
+    """Alternating swing lows / highs confirmed by a later close, as ``(kind, p, conf)``.
+
+    ``kind`` is "low" or "high", ``p`` the bar that makes the swing, ``conf`` the bar that confirms it.
+    Low candidate = lowest low since the last confirmed high (or the start); it is confirmed by the first
+    later bar that closes above the candidate bar's HIGH. High candidate = highest high since the last
+    confirmed low; confirmed by the first later bar that closes below the candidate bar's LOW. After a
+    low only a high is searched for (among bars after the low), and vice versa. At the start both are
+    tracked and the first to confirm wins (the earlier swing bar if both confirm on the same bar).
+    Equal lows / highs keep the earlier bar. Unconfirmed candidates are not returned.
+    """
+    h, l, c = (np.asarray(x, float) for x in (h, l, c))
+    out: list[tuple[str, int, int]] = []
+    want = None                     # None: both, "low" / "high": only that one
+    lo = hi = None
+    for i in range(len(c)):
+        if want in (None, "low") and not np.isnan(l[i]) and (lo is None or l[i] < l[lo]):
+            lo = i
+        if want in (None, "high") and not np.isnan(h[i]) and (hi is None or h[i] > h[hi]):
+            hi = i
+        ok_lo = want in (None, "low") and lo is not None and lo < i and c[i] > h[lo]
+        ok_hi = want in (None, "high") and hi is not None and hi < i and c[i] < l[hi]
+        if ok_lo and ok_hi:
+            ok_lo, ok_hi = lo < hi, hi < lo
+        if ok_lo:
+            out.append(("low", lo, i))
+            want, p = "high", lo
+        elif ok_hi:
+            out.append(("high", hi, i))
+            want, p = "low", hi
+        else:
+            continue
+        # new candidate: extreme of the bars after the swing just confirmed, up to and including this one
+        lo = hi = None
+        for j in range(p + 1, i + 1):
+            if want == "high" and not np.isnan(h[j]) and (hi is None or h[j] > h[hi]):
+                hi = j
+            if want == "low" and not np.isnan(l[j]) and (lo is None or l[j] < l[lo]):
+                lo = j
     return out
 
 
-def divergence_points(close: Sequence[float], mfi: Sequence[float], window: int = DIV_WINDOW,
-                      min_gap: int = DIV_MIN_GAP) -> Optional[tuple[str, int, int]]:
-    """(kind, p1, p2) of the divergence found by ``divergence``; p1/p2 index into the full input."""
-    c_all = np.asarray(close, float)
-    off = max(len(c_all) - window, 0)
-    c = c_all[off:]
-    m = np.asarray(mfi, float)[off:]
+def divergence_points(o: Sequence[float], h: Sequence[float], l: Sequence[float], c: Sequence[float],
+                      mfi: Sequence[float], window: int = DIV_WINDOW_D1) -> Optional[tuple[str, int, int, int, int]]:
+    """``(kind, p1, p2, c1, c2)`` of the divergence found by ``divergence``: p = swing bars, c = their
+    confirmation bars, all indexing the full input. ``o`` is accepted for a complete OHLC signature."""
+    n = len(c)
+    off = max(n - window, 0)
+    h, l, c, m = (np.asarray(x, float)[off:] for x in (h, l, c, mfi))
+    sw = confirmed_swings(h, l, c)
     found = []
-    for high, name in ((True, "bearish"), (False, "bullish")):
-        piv = [i for i in _pivots(c, high) if not np.isnan(m[i])]
-        if not piv:
+    for kind, name in (("low", "bullish"), ("high", "bearish")):
+        pts = [(p, k) for t, p, k in sw if t == kind and not np.isnan(m[p])][-2:]
+        if len(pts) < 2:
             continue
-        p2 = piv[-1]
-        p1 = next((i for i in reversed(piv) if p2 - i >= min_gap), None)
-        if p1 is None:
-            continue
-        if high and c[p2] > c[p1] and m[p2] < m[p1]:
-            found.append((p2, name, p1))
-        if not high and c[p2] < c[p1] and m[p2] > m[p1]:
-            found.append((p2, name, p1))
+        (p1, c1), (p2, c2) = pts
+        bull = kind == "low" and l[p2] < l[p1] and m[p2] > m[p1]
+        bear = kind == "high" and h[p2] > h[p1] and m[p2] < m[p1]
+        if bull or bear:
+            found.append((c2, name, p1, p2, c1))
     if not found:
         return None
-    p2, name, p1 = max(found)
-    return name, p1 + off, p2 + off
+    c2, name, p1, p2, c1 = max(found)
+    return name, p1 + off, p2 + off, c1 + off, c2 + off
 
 
-def divergence(close: Sequence[float], mfi: Sequence[float], window: int = DIV_WINDOW,
-               min_gap: int = DIV_MIN_GAP) -> Optional[str]:
-    """Bearish: last two swing highs of close (>= min_gap bars apart, inside the last ``window``
-    bars) make a higher high while MFI at the later one is lower. Bullish: mirror on swing lows.
-    If both appear, the one whose later swing is more recent wins."""
-    r = divergence_points(close, mfi, window, min_gap)
+def divergence(o: Sequence[float], h: Sequence[float], l: Sequence[float], c: Sequence[float],
+               mfi: Sequence[float], window: int = DIV_WINDOW_D1) -> Optional[str]:
+    """Divergence on candle-confirmed swings (``confirmed_swings``) of the last ``window`` bars.
+    Bullish: the last two confirmed lows with a valid MFI make a lower low (by the low wick) while MFI at
+    the later one is higher. Bearish: mirror on confirmed highs (high wick, lower MFI). If both appear,
+    the one whose later swing was confirmed more recently wins."""
+    r = divergence_points(o, h, l, c, mfi, window)
     return r[0] if r else None
 
 
@@ -206,27 +235,35 @@ def _r(x, nd=1):
 def empty_block(source: Optional[str] = None, error: Optional[str] = None, timeframe: str = "D1") -> dict:
     out = {"period": PERIOD, "timeframe": timeframe, "source": source, "last_date": None, "value": None,
            "prev": None, "zone": None, "cross": None, "divergence": None, "divergence_points": None,
-           "series": [], "error": error}
+           "divergence_method": DIV_METHOD, "series": [], "error": error}
     if timeframe == "H4":
         out["last_time"] = None
     return out
 
 
-def _block(bars: pd.DataFrame, source: str, n: int, n_series: int, timeframe: str, label) -> dict:
+def _block(bars: pd.DataFrame, source: str, n: int, n_series: int, timeframe: str, label, div_window: int) -> dict:
     m = mfi_series(bars, n)
     first = m.first_valid_index()
     if first is None:
         return empty_block(source, f"not enough data for MFI({n}): {len(bars)} bars", timeframe)
-    tail = pd.DataFrame({"mfi": m, "c": bars["close"], "v": bars["volume"]}).loc[first:].tail(n_series)
+    tail = pd.DataFrame({"mfi": m, "o": bars["open"], "h": bars["high"], "l": bars["low"], "c": bars["close"],
+                         "v": bars["volume"]}).loc[first:].tail(n_series)
     keys = [label(ts) for ts in tail.index]
     series = [{**k, "mfi": _r(r.mfi), "c": _r(r.c, 2), "v": _v(r.v)} for k, (_, r) in zip(keys, tail.iterrows())]
     value = series[-1]["mfi"]
     prev = series[-2]["mfi"] if len(series) > 1 else None
     out = empty_block(source, timeframe=timeframe)
-    dv = divergence_points(tail["c"].to_numpy(), tail["mfi"].to_numpy())
+    # swings on the OHLC of the MFI ticker itself (futures, cash, ETF or ETF proxy)
+    dv = divergence_points(*(tail[k].to_numpy(float) for k in ("o", "h", "l", "c", "mfi")), window=div_window)
+    points = None
+    if dv:
+        wick = tail["l" if dv[0] == "bullish" else "h"].to_numpy(float)
+        points = []
+        for p, k in ((dv[1], dv[3]), (dv[2], dv[4])):
+            conf = {f"confirm_{key}": keys[k][key] for key in ("d", "t") if key in keys[k]}
+            points.append({**series[p], "p": _r(wick[p], 2), **conf})
     out.update(last_date=series[-1]["d"], value=value, prev=prev, zone=zone(value), cross=cross(prev, value),
-               divergence=dv[0] if dv else None,
-               divergence_points=[series[i] for i in dv[1:]] if dv else None, series=series)
+               divergence=dv[0] if dv else None, divergence_points=points, series=series)
     if timeframe == "H4":
         out["last_time"] = series[-1]["t"]
     if len(series) < n_series:
@@ -236,7 +273,7 @@ def _block(bars: pd.DataFrame, source: str, n: int, n_series: int, timeframe: st
 
 def mfi_block(daily: pd.DataFrame, source: str, n: int = PERIOD, n_series: int = N_SERIES) -> dict:
     """The ``mfi`` JSON block from closed daily bars of ONE ticker."""
-    return _block(daily, source, n, n_series, "D1", lambda ts: {"d": str(pd.Timestamp(ts).date())})
+    return _block(daily, source, n, n_series, "D1", lambda ts: {"d": str(pd.Timestamp(ts).date())}, DIV_WINDOW_D1)
 
 
 # --------------------------------------------------------------------------- #
@@ -263,4 +300,5 @@ def mfi_h4_block(h4: pd.DataFrame, source: str, n: int = PERIOD, n_series: int =
     index = bucket start in exchange time, column ``date`` = trading date)."""
     dates = h4["date"]
     return _block(h4, source, n, n_series, "H4",
-                  lambda ts: {"t": f"{pd.Timestamp(ts):%Y-%m-%d %H:%M}", "d": str(pd.Timestamp(dates[ts]).date())})
+                  lambda ts: {"t": f"{pd.Timestamp(ts):%Y-%m-%d %H:%M}", "d": str(pd.Timestamp(dates[ts]).date())},
+                  DIV_WINDOW_H4)

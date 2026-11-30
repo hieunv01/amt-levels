@@ -335,7 +335,7 @@ def run_mfi(symbol: str, data_dir: Path, out: Path) -> dict:
 _BAR = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"o": [^\n]*\n(?:\s+"[hlcv]": [^\n]*\n){4}\s+\}')
 
 
-_POINT = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"mfi": [^\n]*\n\s+"c": [^\n]*\n(?:\s+"v": [^\n]*\n)?\s+\}')
+_POINT = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"mfi": [^\n]*\n\s+"c": [^\n]*\n(?:\s+"v": [^\n]*\n)?(?:\s+"(?:p|confirm_d|confirm_t)": [^\n]*\n)*\s+\}')
 
 
 def dump_levels(combined: dict) -> str:
@@ -343,6 +343,16 @@ def dump_levels(combined: dict) -> str:
     text = json.dumps(combined, ensure_ascii=False, indent=2, default=str)
     one = lambda m: json.dumps(json.loads(m.group(0)), ensure_ascii=False)
     return _POINT.sub(one, _BAR.sub(one, text))
+
+
+def _div_text(block: dict) -> str:
+    """'  phân kỳ bullish 20/11 16:00 (xác nhận 21/11 08:00) -> ...' for the console, '' if none."""
+    dp = block.get("divergence_points") or []
+    if not block.get("divergence") or len(dp) != 2:
+        return ""
+    when = lambda p, k="": p.get(f"{k}t") or p.get(f"{k}d")
+    pts = " -> ".join(f"{when(p)} @ {p.get('p')} (xác nhận {when(p, 'confirm_')})" for p in dp)
+    return f"  phân kỳ {block['divergence']}: {pts}"
 
 
 def main(argv=None) -> int:
@@ -383,11 +393,11 @@ def main(argv=None) -> int:
         mfi = run_mfi(s, data_dir, out)
         combined["symbols"][s]["mfi"] = mfi
         print(f"{'':5s} MFI {mfi['value']} ({mfi['zone']}, {mfi['last_date']}) {mfi['source']}"
-              + (f"  phân kỳ {mfi['divergence']}" if mfi.get("divergence") else "")
+              + _div_text(mfi)
               + (f"  LỖI: {mfi['error']}" if mfi["error"] else ""))
         m4 = combined["symbols"][s].get("mfi_h4") or {}
         print(f"{'':5s} MFI H4 {m4.get('value')} ({m4.get('zone')}, {m4.get('last_time')}) {m4.get('source')}"
-              + (f"  phân kỳ {m4['divergence']}" if m4.get("divergence") else "")
+              + _div_text(m4)
               + (f"  LỖI: {m4['error']}" if m4.get("error") else ""))
     (out / "levels_latest.json").write_text(dump_levels(combined), encoding="utf-8")
     print(f"\nĐã ghi {out.resolve()}/levels_latest.json ({ok}/{len(a.symbols)} mã thành công)")

@@ -152,3 +152,25 @@ def test_plot_h4_volume_panel_falls_back_to_mfi_source(tmp_path):
     fig = plot_h4(no_vol, mfi=m)
     assert fig.axes[1].get_title(loc="left") == "Volume H4: proxy"
     assert max(p.get_height() for p in fig.axes[1].patches) == max(x["v"] for x in m["series"])
+
+
+def test_plot_h4_divergence_on_index_wicks_and_dump():
+    from amt_profile.plot import plot_h4
+    b = cme_hourly(days=10)
+    blk = ohlc_h4_block(b, "x", "futures", "America/Chicago", 17, "America/Chicago", "16:00", now=SUN)
+    x = blk["bars"]
+    pt = lambda i, k: {"t": x[i]["t"], "d": x[i]["d"], "mfi": 20.0 + i % 7, "c": 50.0, "v": 10,
+                       "p": 49.0, "confirm_d": x[k]["d"], "confirm_t": x[k]["t"]}
+    mfi = {"period": 14, "timeframe": "H4", "source": "proxy", "divergence": "bullish",
+           "divergence_method": "confirmed_swing", "divergence_points": [pt(5, 7), pt(12, 14)],
+           "series": [{"t": b_["t"], "d": b_["d"], "mfi": 40.0, "c": 50.0, "v": 10} for b_ in x], "error": None}
+    fig = plot_h4(blk, mfi=mfi)
+    ax = fig.axes[0]
+    # swing segment on the index candles' low wicks (the ETF price 49 is not used), ticks on confirm candles
+    seg, ticks = ax.lines[-2], ax.lines[-1]
+    assert list(seg.get_xdata()) == [5, 12] and list(seg.get_ydata()) == [x[5]["l"], x[12]["l"]]
+    assert list(ticks.get_xdata()) == [7, 14] and list(ticks.get_ydata()) == [x[7]["l"], x[14]["l"]]
+    # divergence points with the new fields are still written one per line
+    text = run_levels.dump_levels({"mfi_h4": mfi})
+    lines = [ln for ln in text.splitlines() if '"confirm_t"' in ln]
+    assert len(lines) == 2 and all(ln.strip().startswith('{"t":') for ln in lines)
