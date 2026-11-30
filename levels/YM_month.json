@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-11-29T15:34:21+00:00",
+  "generated_utc": "2026-11-30T03:23:38+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -41,7 +41,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-11-02 00:00:00",
-      "end": "2026-11-27 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "row_size": 25.0,
       "poc": 52387.5,
       "vah": 52800.0,
@@ -49,8 +49,8 @@
       "high": 53913.0,
       "low": 48054.0,
       "va_width": 3025.0,
-      "va_share": 0.7055,
-      "total": 1927828.0,
+      "va_share": 0.7061,
+      "total": 1931905.0,
       "shape": "B",
       "hvn": [
         49287.5,
@@ -64,24 +64,24 @@
       "tpo_poc": 52412.5,
       "migration": "overlap_lower"
     },
-    "last_date": "2026-11-27",
-    "last_close": 50851.0,
+    "last_date": "2026-11-30",
+    "last_close": 50957.0,
     "position": {
       "pos": "below",
-      "d_poc": -1661.5,
-      "d_vah": -2124.0,
-      "d_val": -899.0,
-      "d_poc_atr": -1.7351,
-      "d_vah_atr": -2.2181,
-      "d_val_atr": -0.9388
+      "d_poc": -1555.5,
+      "d_vah": -2018.0,
+      "d_val": -793.0,
+      "d_poc_atr": -1.6867,
+      "d_vah_atr": -2.1882,
+      "d_val_atr": -0.8599
     },
     "acceptance": {
       "side": "below",
-      "count": 10,
+      "count": 11,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 957.5714
+    "atr": 922.2143
   },
   "profiles": [
     {
@@ -226,7 +226,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-11-02 00:00:00",
-      "end": "2026-11-27 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "row_size": 25.0,
       "poc": 52387.5,
       "vah": 52800.0,
@@ -234,8 +234,8 @@
       "high": 53913.0,
       "low": 48054.0,
       "va_width": 3025.0,
-      "va_share": 0.7055,
-      "total": 1927828.0,
+      "va_share": 0.7061,
+      "total": 1931905.0,
       "shape": "B",
       "hvn": [
         49287.5,

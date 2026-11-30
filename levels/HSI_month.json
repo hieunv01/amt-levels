@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-11-29T15:34:47+00:00",
+  "generated_utc": "2026-11-30T03:23:57+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -40,7 +40,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-11-02 00:00:00",
-      "end": "2026-11-27 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "row_size": 19.54,
       "poc": 22383.07,
       "vah": 24034.2,
@@ -48,8 +48,8 @@
       "high": 24871.919922,
       "low": 21915.880859,
       "va_width": 2129.86,
-      "va_share": 0.7003,
-      "total": 881.0,
+      "va_share": 0.705,
+      "total": 895.0,
       "shape": "B",
       "hvn": [
         22363.53,
@@ -64,24 +64,24 @@
       "low_quality": "excess",
       "migration": "overlap_lower"
     },
-    "last_date": "2026-11-27",
-    "last_close": 22694.77,
+    "last_date": "2026-11-30",
+    "last_close": 22731.27,
     "position": {
       "pos": "below",
-      "d_poc": -1271.0405,
-      "d_vah": -1847.4705,
-      "d_val": -518.7505,
-      "d_poc_atr": -3.0033,
-      "d_vah_atr": -4.3653,
-      "d_val_atr": -1.2257
+      "d_poc": -1234.5405,
+      "d_vah": -1810.9705,
+      "d_val": -482.2505,
+      "d_poc_atr": -2.9354,
+      "d_vah_atr": -4.306,
+      "d_val_atr": -1.1467
     },
     "acceptance": {
       "side": "below",
-      "count": 7,
+      "count": 8,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 423.2174
+    "atr": 420.5674
   },
   "profiles": [
     {
@@ -234,7 +234,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-11-02 00:00:00",
-      "end": "2026-11-27 00:00:00",
+      "end": "2026-11-30 00:00:00",
       "row_size": 19.54,
       "poc": 22383.07,
       "vah": 24034.2,
@@ -242,8 +242,8 @@
       "high": 24871.919922,
       "low": 21915.880859,
       "va_width": 2129.86,
-      "va_share": 0.7003,
-      "total": 881.0,
+      "va_share": 0.705,
+      "total": 895.0,
       "shape": "B",
       "hvn": [
         22363.53,
