@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-11-30T11:00:22+00:00",
+  "generated_utc": "2026-11-30T20:11:37+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -42,33 +42,33 @@
       "start": "2026-11-30 00:00:00",
       "end": "2026-11-30 00:00:00",
       "row_size": 2.0,
-      "poc": 6117.0,
-      "vah": 6134.0,
-      "val": 6104.0,
+      "poc": 6113.0,
+      "vah": 6122.0,
+      "val": 6100.0,
       "high": 6152.930176,
-      "low": 6100.259766,
-      "va_width": 30.0,
-      "va_share": 0.75,
-      "total": 52.0,
+      "low": 6093.609863,
+      "va_width": 22.0,
+      "va_share": 0.7541,
+      "total": 122.0,
       "shape": "b",
       "hvn": [
-        6115.0
+        6111.0
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "higher"
     },
     "last_date": "2026-11-30",
-    "last_close": 6112.86,
+    "last_close": 6093.61,
     "position": {
       "pos": "above",
-      "d_poc": 109.8599,
-      "d_vah": 32.8599,
-      "d_val": 126.8599,
-      "d_poc_atr": 1.1435,
-      "d_vah_atr": 0.342,
-      "d_val_atr": 1.3205
+      "d_poc": 90.6099,
+      "d_vah": 13.6099,
+      "d_val": 107.6099,
+      "d_poc_atr": 0.9432,
+      "d_vah_atr": 0.1417,
+      "d_val_atr": 1.1201
     },
     "acceptance": {
       "side": "above",
@@ -223,21 +223,21 @@
       "start": "2026-11-30 00:00:00",
       "end": "2026-11-30 00:00:00",
       "row_size": 2.0,
-      "poc": 6117.0,
-      "vah": 6134.0,
-      "val": 6104.0,
+      "poc": 6113.0,
+      "vah": 6122.0,
+      "val": 6100.0,
       "high": 6152.930176,
-      "low": 6100.259766,
-      "va_width": 30.0,
-      "va_share": 0.75,
-      "total": 52.0,
+      "low": 6093.609863,
+      "va_width": 22.0,
+      "va_share": 0.7541,
+      "total": 122.0,
       "shape": "b",
       "hvn": [
-        6115.0
+        6111.0
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "higher"
     }
   ]

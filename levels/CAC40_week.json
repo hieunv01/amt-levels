@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-11-30T11:00:25+00:00",
+  "generated_utc": "2026-11-30T20:11:40+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,33 +44,33 @@
       "start": "2026-11-30 00:00:00",
       "end": "2026-11-30 00:00:00",
       "row_size": 2.0,
-      "poc": 8179.0,
-      "vah": 8192.0,
-      "val": 8162.0,
+      "poc": 8177.0,
+      "vah": 8186.0,
+      "val": 8164.0,
       "high": 8205.959961,
       "low": 8154.850098,
-      "va_width": 30.0,
-      "va_share": 0.7143,
-      "total": 56.0,
+      "va_width": 22.0,
+      "va_share": 0.7197,
+      "total": 132.0,
       "shape": "D",
       "hvn": [
-        8181.0
+        8177.0
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "excess",
+      "low_quality": "normal",
       "migration": "overlap_higher"
     },
     "last_date": "2026-11-30",
-    "last_close": 8168.91,
+    "last_close": 8156.1,
     "position": {
       "pos": "inside",
-      "d_poc": 47.9102,
-      "d_vah": -5.0898,
-      "d_val": 128.9102,
-      "d_poc_atr": 0.5058,
-      "d_vah_atr": -0.0537,
-      "d_val_atr": 1.3608
+      "d_poc": 35.1001,
+      "d_vah": -17.8999,
+      "d_val": 116.1001,
+      "d_poc_atr": 0.3705,
+      "d_vah_atr": -0.189,
+      "d_val_atr": 1.2256
     },
     "acceptance": {
       "side": null,
@@ -237,21 +237,21 @@
       "start": "2026-11-30 00:00:00",
       "end": "2026-11-30 00:00:00",
       "row_size": 2.0,
-      "poc": 8179.0,
-      "vah": 8192.0,
-      "val": 8162.0,
+      "poc": 8177.0,
+      "vah": 8186.0,
+      "val": 8164.0,
       "high": 8205.959961,
       "low": 8154.850098,
-      "va_width": 30.0,
-      "va_share": 0.7143,
-      "total": 56.0,
+      "va_width": 22.0,
+      "va_share": 0.7197,
+      "total": 132.0,
       "shape": "D",
       "hvn": [
-        8181.0
+        8177.0
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "excess",
+      "low_quality": "normal",
       "migration": "overlap_higher"
     }
   ]
