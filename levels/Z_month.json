@@ -4,41 +4,14 @@
   "by": "month",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-01T00:03:42+00:00",
+  "generated_utc": "2026-12-01T10:50:15+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
     "reference": {
-      "period": "2026-10",
-      "kind": "tpo",
-      "complete": true,
-      "start": "2026-10-01 00:00:00",
-      "end": "2026-10-30 00:00:00",
-      "row_size": 5.0,
-      "poc": 10737.5,
-      "vah": 10870.0,
-      "val": 10525.0,
-      "high": 10892.379883,
-      "low": 10367.360352,
-      "va_width": 345.0,
-      "va_share": 0.7051,
-      "total": 1519.0,
-      "shape": "B",
-      "hvn": [
-        10482.5,
-        10737.5
-      ],
-      "lvn": [
-        10617.5
-      ],
-      "high_quality": "poor",
-      "low_quality": "excess",
-      "migration": "outside"
-    },
-    "developing": {
       "period": "2026-11",
       "kind": "tpo",
-      "complete": false,
+      "complete": true,
       "start": "2026-11-02 00:00:00",
       "end": "2026-11-30 00:00:00",
       "row_size": 5.0,
@@ -62,16 +35,40 @@
       "low_quality": "excess",
       "migration": "overlap_higher"
     },
-    "last_date": "2026-11-30",
-    "last_close": 10691.14,
+    "developing": {
+      "period": "2026-12",
+      "kind": "tpo",
+      "complete": false,
+      "start": "2026-12-01 00:00:00",
+      "end": "2026-12-01 00:00:00",
+      "row_size": 5.0,
+      "poc": 10742.5,
+      "vah": 10775.0,
+      "val": 10720.0,
+      "high": 10771.80957,
+      "low": 10694.900391,
+      "va_width": 55.0,
+      "va_share": 0.7391,
+      "total": 23.0,
+      "shape": "D",
+      "hvn": [
+        10747.5
+      ],
+      "lvn": [],
+      "high_quality": "excess",
+      "low_quality": "excess",
+      "migration": "inside"
+    },
+    "last_date": "2026-12-01",
+    "last_close": 10735.49,
     "position": {
       "pos": "inside",
-      "d_poc": -46.3604,
-      "d_vah": -178.8604,
-      "d_val": 166.1396,
-      "d_poc_atr": -0.3984,
-      "d_vah_atr": -1.537,
-      "d_val_atr": 1.4277
+      "d_poc": 17.9902,
+      "d_vah": -184.5098,
+      "d_val": 200.4902,
+      "d_poc_atr": 0.1555,
+      "d_vah_atr": -1.5951,
+      "d_val_atr": 1.7333
     },
     "acceptance": {
       "side": null,
@@ -79,36 +76,9 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 116.3685
+    "atr": 115.6714
   },
   "profiles": [
-    {
-      "period": "2026-06",
-      "kind": "tpo",
-      "complete": true,
-      "start": "2026-06-01 00:00:00",
-      "end": "2026-06-30 00:00:00",
-      "row_size": 5.0,
-      "poc": 10347.5,
-      "vah": 10500.0,
-      "val": 10315.0,
-      "high": 10613.179688,
-      "low": 10127.620117,
-      "va_width": 185.0,
-      "va_share": 0.7437,
-      "total": 1459.0,
-      "shape": "B",
-      "hvn": [
-        10347.5,
-        10492.5
-      ],
-      "lvn": [
-        10457.5
-      ],
-      "high_quality": "poor",
-      "low_quality": "excess",
-      "migration": "overlap_higher"
-    },
     {
       "period": "2026-07",
       "kind": "tpo",
@@ -219,7 +189,7 @@
     {
       "period": "2026-11",
       "kind": "tpo",
-      "complete": false,
+      "complete": true,
       "start": "2026-11-02 00:00:00",
       "end": "2026-11-30 00:00:00",
       "row_size": 5.0,
@@ -242,6 +212,30 @@
       "high_quality": "excess",
       "low_quality": "excess",
       "migration": "overlap_higher"
+    },
+    {
+      "period": "2026-12",
+      "kind": "tpo",
+      "complete": false,
+      "start": "2026-12-01 00:00:00",
+      "end": "2026-12-01 00:00:00",
+      "row_size": 5.0,
+      "poc": 10742.5,
+      "vah": 10775.0,
+      "val": 10720.0,
+      "high": 10771.80957,
+      "low": 10694.900391,
+      "va_width": 55.0,
+      "va_share": 0.7391,
+      "total": 23.0,
+      "shape": "D",
+      "hvn": [
+        10747.5
+      ],
+      "lvn": [],
+      "high_quality": "excess",
+      "low_quality": "excess",
+      "migration": "inside"
     }
   ]
 }

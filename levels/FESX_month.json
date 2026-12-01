@@ -4,38 +4,14 @@
   "by": "month",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-01T00:03:30+00:00",
+  "generated_utc": "2026-12-01T10:50:02+00:00",
   "cfd_shift": 0.0,
   "summary": {
-    "regime": "balance",
+    "regime": "imbalance_down",
     "reference": {
-      "period": "2026-10",
-      "kind": "tpo",
-      "complete": true,
-      "start": "2026-10-01 00:00:00",
-      "end": "2026-10-30 00:00:00",
-      "row_size": 2.0,
-      "poc": 6203.0,
-      "vah": 6232.0,
-      "val": 6118.0,
-      "high": 6310.740234,
-      "low": 6021.089844,
-      "va_width": 114.0,
-      "va_share": 0.7042,
-      "total": 2414.0,
-      "shape": "D",
-      "hvn": [
-        6207.0
-      ],
-      "lvn": [],
-      "high_quality": "excess",
-      "low_quality": "excess",
-      "migration": "lower"
-    },
-    "developing": {
       "period": "2026-11",
       "kind": "tpo",
-      "complete": false,
+      "complete": true,
       "start": "2026-11-02 00:00:00",
       "end": "2026-11-30 00:00:00",
       "row_size": 2.0,
@@ -61,53 +37,50 @@
       "low_quality": "excess",
       "migration": "outside"
     },
-    "last_date": "2026-11-30",
-    "last_close": 6093.61,
+    "developing": {
+      "period": "2026-12",
+      "kind": "tpo",
+      "complete": false,
+      "start": "2026-12-01 00:00:00",
+      "end": "2026-12-01 00:00:00",
+      "row_size": 2.0,
+      "poc": 6117.0,
+      "vah": 6126.0,
+      "val": 6108.0,
+      "high": 6129.850098,
+      "low": 6104.029785,
+      "va_width": 18.0,
+      "va_share": 0.7941,
+      "total": 34.0,
+      "shape": "elongated",
+      "hvn": [
+        6123.0
+      ],
+      "lvn": [],
+      "high_quality": "normal",
+      "low_quality": "normal",
+      "migration": "inside"
+    },
+    "last_date": "2026-12-01",
+    "last_close": 6122.19,
     "position": {
-      "pos": "below",
-      "d_poc": -109.3901,
-      "d_vah": -138.3901,
-      "d_val": -24.3901,
-      "d_poc_atr": -1.1386,
-      "d_vah_atr": -1.4405,
-      "d_val_atr": -0.2539
+      "pos": "inside",
+      "d_poc": -26.8101,
+      "d_vah": -195.8101,
+      "d_val": 130.1899,
+      "d_poc_atr": -0.2846,
+      "d_vah_atr": -2.0785,
+      "d_val_atr": 1.3819
     },
     "acceptance": {
-      "side": "below",
-      "count": 7,
-      "accepted": true
+      "side": null,
+      "count": 0,
+      "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 96.0707
+    "atr": 94.2086
   },
   "profiles": [
-    {
-      "period": "2026-06",
-      "kind": "tpo",
-      "complete": true,
-      "start": "2026-06-01 00:00:00",
-      "end": "2026-06-30 00:00:00",
-      "row_size": 2.0,
-      "poc": 6061.0,
-      "vah": 6254.0,
-      "val": 6004.0,
-      "high": 6337.220215,
-      "low": 5972.120117,
-      "va_width": 250.0,
-      "va_share": 0.7136,
-      "total": 2444.0,
-      "shape": "B",
-      "hvn": [
-        6067.0,
-        6219.0
-      ],
-      "lvn": [
-        6143.0
-      ],
-      "high_quality": "normal",
-      "low_quality": "excess",
-      "migration": "overlap_higher"
-    },
     {
       "period": "2026-07",
       "kind": "tpo",
@@ -210,7 +183,7 @@
     {
       "period": "2026-11",
       "kind": "tpo",
-      "complete": false,
+      "complete": true,
       "start": "2026-11-02 00:00:00",
       "end": "2026-11-30 00:00:00",
       "row_size": 2.0,
@@ -235,6 +208,30 @@
       "high_quality": "excess",
       "low_quality": "excess",
       "migration": "outside"
+    },
+    {
+      "period": "2026-12",
+      "kind": "tpo",
+      "complete": false,
+      "start": "2026-12-01 00:00:00",
+      "end": "2026-12-01 00:00:00",
+      "row_size": 2.0,
+      "poc": 6117.0,
+      "vah": 6126.0,
+      "val": 6108.0,
+      "high": 6129.850098,
+      "low": 6104.029785,
+      "va_width": 18.0,
+      "va_share": 0.7941,
+      "total": 34.0,
+      "shape": "elongated",
+      "hvn": [
+        6123.0
+      ],
+      "lvn": [],
+      "high_quality": "normal",
+      "low_quality": "normal",
+      "migration": "inside"
     }
   ]
 }
