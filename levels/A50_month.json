@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:2823.HK",
   "kind": "volume",
-  "generated_utc": "2026-12-02T04:22:39+00:00",
+  "generated_utc": "2026-12-02T08:57:29+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -46,17 +46,17 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-02 00:00:00",
       "row_size": 0.01,
-      "poc": 14.725,
-      "vah": 14.77,
-      "val": 14.66,
+      "poc": 14.675,
+      "vah": 14.72,
+      "val": 14.61,
       "high": 14.76,
       "low": 14.59,
       "va_width": 0.11,
-      "va_share": 0.7361,
-      "total": 5040998.0,
-      "shape": "P",
+      "va_share": 0.7452,
+      "total": 7609914.0,
+      "shape": "D",
       "hvn": [
-        14.725
+        14.675
       ],
       "lvn": [],
       "high_quality": "poor",
@@ -65,15 +65,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-02",
-    "last_close": 14.63,
+    "last_close": 14.74,
     "position": {
       "pos": "inside",
-      "d_poc": 0.485,
-      "d_vah": -0.2,
-      "d_val": 0.74,
-      "d_poc_atr": 1.9181,
-      "d_vah_atr": -0.791,
-      "d_val_atr": 2.9266
+      "d_poc": 0.595,
+      "d_vah": -0.09,
+      "d_val": 0.85,
+      "d_poc_atr": 2.3465,
+      "d_vah_atr": -0.3549,
+      "d_val_atr": 3.3521
     },
     "acceptance": {
       "side": null,
@@ -81,7 +81,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 0.2529
+    "atr": 0.2536
   },
   "profiles": [
     {
@@ -235,17 +235,17 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-02 00:00:00",
       "row_size": 0.01,
-      "poc": 14.725,
-      "vah": 14.77,
-      "val": 14.66,
+      "poc": 14.675,
+      "vah": 14.72,
+      "val": 14.61,
       "high": 14.76,
       "low": 14.59,
       "va_width": 0.11,
-      "va_share": 0.7361,
-      "total": 5040998.0,
-      "shape": "P",
+      "va_share": 0.7452,
+      "total": 7609914.0,
+      "shape": "D",
       "hvn": [
-        14.725
+        14.675
       ],
       "lvn": [],
       "high_quality": "poor",

@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-02T04:22:33+00:00",
+  "generated_utc": "2026-12-02T08:57:24+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -50,13 +50,13 @@
       "end": "2026-12-02 00:00:00",
       "row_size": 3.984,
       "poc": 9049.656,
-      "vah": 9075.552,
-      "val": 8975.952,
+      "vah": 9083.52,
+      "val": 8991.888,
       "high": 9080.400391,
       "low": 8925.700195,
-      "va_width": 99.6,
-      "va_share": 0.7767,
-      "total": 103.0,
+      "va_width": 91.632,
+      "va_share": 0.7117,
+      "total": 111.0,
       "shape": "B",
       "hvn": [
         8977.944,
@@ -66,20 +66,20 @@
       "lvn": [
         8989.896
       ],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "excess",
       "migration": "inside"
     },
     "last_date": "2026-12-02",
-    "last_close": 9050.6,
+    "last_close": 9066.1,
     "position": {
       "pos": "inside",
-      "d_poc": 192.1756,
-      "d_vah": -104.6324,
-      "d_val": 281.8156,
-      "d_poc_atr": 1.9431,
-      "d_vah_atr": -1.058,
-      "d_val_atr": 2.8495
+      "d_poc": 207.6756,
+      "d_vah": -89.1324,
+      "d_val": 297.3156,
+      "d_poc_atr": 2.0999,
+      "d_vah_atr": -0.9012,
+      "d_val_atr": 3.0062
     },
     "acceptance": {
       "side": null,
@@ -241,13 +241,13 @@
       "end": "2026-12-02 00:00:00",
       "row_size": 3.984,
       "poc": 9049.656,
-      "vah": 9075.552,
-      "val": 8975.952,
+      "vah": 9083.52,
+      "val": 8991.888,
       "high": 9080.400391,
       "low": 8925.700195,
-      "va_width": 99.6,
-      "va_share": 0.7767,
-      "total": 103.0,
+      "va_width": 91.632,
+      "va_share": 0.7117,
+      "total": 111.0,
       "shape": "B",
       "hvn": [
         8977.944,
@@ -257,7 +257,7 @@
       "lvn": [
         8989.896
       ],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "excess",
       "migration": "inside"
     }

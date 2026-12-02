@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-02T04:22:46+00:00",
+  "generated_utc": "2026-12-02T08:57:33+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -47,32 +47,35 @@
       "end": "2026-12-02 00:00:00",
       "row_size": 4.885,
       "poc": 3578.2625,
-      "vah": 3619.785,
-      "val": 3556.28,
+      "vah": 3610.015,
+      "val": 3526.97,
       "high": 3617.320068,
       "low": 3493.379883,
-      "va_width": 63.505,
-      "va_share": 0.7077,
-      "total": 65.0,
-      "shape": "P",
+      "va_width": 83.045,
+      "va_share": 0.809,
+      "total": 89.0,
+      "shape": "B",
       "hvn": [
+        3534.2975,
         3583.1475
       ],
-      "lvn": [],
+      "lvn": [
+        3558.7225
+      ],
       "high_quality": "excess",
       "low_quality": "excess",
       "migration": "inside"
     },
     "last_date": "2026-12-02",
-    "last_close": 3518.06,
+    "last_close": 3540.35,
     "position": {
       "pos": "inside",
-      "d_poc": 47.2676,
-      "d_vah": -414.3649,
-      "d_val": 118.1001,
-      "d_poc_atr": 0.3727,
-      "d_vah_atr": -3.2668,
-      "d_val_atr": 0.9311
+      "d_poc": 69.5576,
+      "d_vah": -392.0749,
+      "d_val": 140.3901,
+      "d_poc_atr": 0.5484,
+      "d_vah_atr": -3.0911,
+      "d_val_atr": 1.1068
     },
     "acceptance": {
       "side": null,
@@ -236,18 +239,21 @@
       "end": "2026-12-02 00:00:00",
       "row_size": 4.885,
       "poc": 3578.2625,
-      "vah": 3619.785,
-      "val": 3556.28,
+      "vah": 3610.015,
+      "val": 3526.97,
       "high": 3617.320068,
       "low": 3493.379883,
-      "va_width": 63.505,
-      "va_share": 0.7077,
-      "total": 65.0,
-      "shape": "P",
+      "va_width": 83.045,
+      "va_share": 0.809,
+      "total": 89.0,
+      "shape": "B",
       "hvn": [
+        3534.2975,
         3583.1475
       ],
-      "lvn": [],
+      "lvn": [
+        3558.7225
+      ],
       "high_quality": "excess",
       "low_quality": "excess",
       "migration": "inside"

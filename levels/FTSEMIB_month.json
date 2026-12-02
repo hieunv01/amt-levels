@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-02T04:22:24+00:00",
+  "generated_utc": "2026-12-02T08:57:18+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -27,7 +27,7 @@
       "hvn": [
         48310.0,
         49210.0,
-        49910.0,
+        49890.0,
         51170.0,
         51810.0
       ],
@@ -45,16 +45,16 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-01 00:00:00",
+      "end": "2026-12-02 00:00:00",
       "row_size": 20.0,
-      "poc": 49810.0,
-      "vah": 49900.0,
-      "val": 49680.0,
+      "poc": 49830.0,
+      "vah": 49920.0,
+      "val": 49700.0,
       "high": 50020.71875,
       "low": 49607.320312,
       "va_width": 220.0,
-      "va_share": 0.7284,
-      "total": 81.0,
+      "va_share": 0.7111,
+      "total": 90.0,
       "shape": "D",
       "hvn": [
         49830.0
@@ -64,16 +64,16 @@
       "low_quality": "excess",
       "migration": "inside"
     },
-    "last_date": "2026-12-01",
-    "last_close": 50001.22,
+    "last_date": "2026-12-02",
+    "last_close": 49886.27,
     "position": {
       "pos": "inside",
-      "d_poc": -1808.7812,
-      "d_vah": -2298.7812,
-      "d_val": 761.2188,
-      "d_poc_atr": -2.1915,
-      "d_vah_atr": -2.7852,
-      "d_val_atr": 0.9223
+      "d_poc": -1923.7305,
+      "d_vah": -2413.7305,
+      "d_val": 646.2695,
+      "d_poc_atr": -2.4008,
+      "d_vah_atr": -3.0123,
+      "d_val_atr": 0.8065
     },
     "acceptance": {
       "side": null,
@@ -81,7 +81,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 825.361
+    "atr": 801.2787
   },
   "profiles": [
     {
@@ -206,7 +206,7 @@
       "hvn": [
         48310.0,
         49210.0,
-        49910.0,
+        49890.0,
         51170.0,
         51810.0
       ],
@@ -224,16 +224,16 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-01 00:00:00",
+      "end": "2026-12-02 00:00:00",
       "row_size": 20.0,
-      "poc": 49810.0,
-      "vah": 49900.0,
-      "val": 49680.0,
+      "poc": 49830.0,
+      "vah": 49920.0,
+      "val": 49700.0,
       "high": 50020.71875,
       "low": 49607.320312,
       "va_width": 220.0,
-      "va_share": 0.7284,
-      "total": 81.0,
+      "va_share": 0.7111,
+      "total": 90.0,
       "shape": "D",
       "hvn": [
         49830.0
