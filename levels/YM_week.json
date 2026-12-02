@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-12-01T10:49:51+00:00",
+  "generated_utc": "2026-12-02T04:22:03+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -21,8 +21,8 @@
       "high": 50879.0,
       "low": 48433.0,
       "va_width": 940.0,
-      "va_share": 0.7137,
-      "total": 346456.0,
+      "va_share": 0.7136,
+      "total": 346531.0,
       "shape": "D",
       "hvn": [
         49730.0
@@ -38,44 +38,44 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-11-30 00:00:00",
-      "end": "2026-12-01 00:00:00",
+      "end": "2026-12-02 00:00:00",
       "row_size": 20.0,
-      "poc": 50930.0,
-      "vah": 51020.0,
-      "val": 50840.0,
-      "high": 51103.0,
-      "low": 50774.0,
+      "poc": 50970.0,
+      "vah": 51060.0,
+      "val": 50880.0,
+      "high": 51111.0,
+      "low": 50730.0,
       "va_width": 180.0,
-      "va_share": 0.7895,
-      "total": 72105.0,
+      "va_share": 0.7608,
+      "total": 128025.0,
       "shape": "D",
       "hvn": [
-        50930.0
+        50970.0
       ],
       "lvn": [],
-      "high_quality": "excess",
-      "low_quality": "poor",
-      "tpo_poc": 50930.0,
+      "high_quality": "poor",
+      "low_quality": "excess",
+      "tpo_poc": 50970.0,
       "migration": "higher"
     },
-    "last_date": "2026-12-01",
-    "last_close": 50934.0,
+    "last_date": "2026-12-02",
+    "last_close": 50964.0,
     "position": {
       "pos": "above",
-      "d_poc": 1184.0,
-      "d_vah": 854.0,
-      "d_val": 1794.0,
-      "d_poc_atr": 1.3032,
-      "d_vah_atr": 0.94,
-      "d_val_atr": 1.9747
+      "d_poc": 1214.0,
+      "d_vah": 884.0,
+      "d_val": 1824.0,
+      "d_poc_atr": 1.3676,
+      "d_vah_atr": 0.9958,
+      "d_val_atr": 2.0547
     },
     "acceptance": {
       "side": "above",
-      "count": 2,
+      "count": 3,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 908.5
+    "atr": 887.7143
   },
   "profiles": [
     {
@@ -92,7 +92,7 @@
       "low": 51701.0,
       "va_width": 340.0,
       "va_share": 0.7014,
-      "total": 450669.0,
+      "total": 450471.0,
       "shape": "D",
       "hvn": [
         52550.0
@@ -117,7 +117,7 @@
       "low": 50891.0,
       "va_width": 1620.0,
       "va_share": 0.7024,
-      "total": 648720.0,
+      "total": 648721.0,
       "shape": "B",
       "hvn": [
         51870.0,
@@ -146,8 +146,8 @@
       "high": 52850.0,
       "low": 51385.0,
       "va_width": 500.0,
-      "va_share": 0.737,
-      "total": 411004.0,
+      "va_share": 0.7367,
+      "total": 410516.0,
       "shape": "P",
       "hvn": [
         52390.0
@@ -171,8 +171,8 @@
       "high": 52559.0,
       "low": 48054.0,
       "va_width": 2540.0,
-      "va_share": 0.7042,
-      "total": 534486.0,
+      "va_share": 0.7034,
+      "total": 535065.0,
       "shape": "B",
       "hvn": [
         49170.0,
@@ -205,8 +205,8 @@
       "high": 50879.0,
       "low": 48433.0,
       "va_width": 940.0,
-      "va_share": 0.7137,
-      "total": 346456.0,
+      "va_share": 0.7136,
+      "total": 346531.0,
       "shape": "D",
       "hvn": [
         49730.0
@@ -222,24 +222,24 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-11-30 00:00:00",
-      "end": "2026-12-01 00:00:00",
+      "end": "2026-12-02 00:00:00",
       "row_size": 20.0,
-      "poc": 50930.0,
-      "vah": 51020.0,
-      "val": 50840.0,
-      "high": 51103.0,
-      "low": 50774.0,
+      "poc": 50970.0,
+      "vah": 51060.0,
+      "val": 50880.0,
+      "high": 51111.0,
+      "low": 50730.0,
       "va_width": 180.0,
-      "va_share": 0.7895,
-      "total": 72105.0,
+      "va_share": 0.7608,
+      "total": 128025.0,
       "shape": "D",
       "hvn": [
-        50930.0
+        50970.0
       ],
       "lvn": [],
-      "high_quality": "excess",
-      "low_quality": "poor",
-      "tpo_poc": 50930.0,
+      "high_quality": "poor",
+      "low_quality": "excess",
+      "tpo_poc": 50970.0,
       "migration": "higher"
     }
   ]
