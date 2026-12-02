@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-02T08:57:10+00:00",
+  "generated_utc": "2026-12-02T17:26:40+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,32 +43,32 @@
       "end": "2026-12-02 00:00:00",
       "row_size": 2.0,
       "poc": 6113.0,
-      "vah": 6130.0,
-      "val": 6104.0,
-      "high": 6168.430176,
+      "vah": 6162.0,
+      "val": 6096.0,
+      "high": 6223.290039,
       "low": 6093.609863,
-      "va_width": 26.0,
-      "va_share": 0.7509,
-      "total": 273.0,
+      "va_width": 66.0,
+      "va_share": 0.7158,
+      "total": 373.0,
       "shape": "b",
       "hvn": [
         6115.0
       ],
       "lvn": [],
-      "high_quality": "normal",
+      "high_quality": "excess",
       "low_quality": "excess",
       "migration": "higher"
     },
     "last_date": "2026-12-02",
-    "last_close": 6162.37,
+    "last_close": 6214.09,
     "position": {
       "pos": "above",
-      "d_poc": 159.3701,
-      "d_vah": 82.3701,
-      "d_val": 176.3701,
-      "d_poc_atr": 1.7167,
-      "d_vah_atr": 0.8873,
-      "d_val_atr": 1.8998
+      "d_poc": 211.0898,
+      "d_vah": 134.0898,
+      "d_val": 228.0898,
+      "d_poc_atr": 2.1817,
+      "d_vah_atr": 1.3859,
+      "d_val_atr": 2.3574
     },
     "acceptance": {
       "side": "above",
@@ -76,7 +76,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 92.835
+    "atr": 96.7536
   },
   "profiles": [
     {
@@ -224,19 +224,19 @@
       "end": "2026-12-02 00:00:00",
       "row_size": 2.0,
       "poc": 6113.0,
-      "vah": 6130.0,
-      "val": 6104.0,
-      "high": 6168.430176,
+      "vah": 6162.0,
+      "val": 6096.0,
+      "high": 6223.290039,
       "low": 6093.609863,
-      "va_width": 26.0,
-      "va_share": 0.7509,
-      "total": 273.0,
+      "va_width": 66.0,
+      "va_share": 0.7158,
+      "total": 373.0,
       "shape": "b",
       "hvn": [
         6115.0
       ],
       "lvn": [],
-      "high_quality": "normal",
+      "high_quality": "excess",
       "low_quality": "excess",
       "migration": "higher"
     }

@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-02T08:57:17+00:00",
+  "generated_utc": "2026-12-02T17:26:50+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,12 +46,12 @@
       "row_size": 20.0,
       "poc": 49810.0,
       "vah": 50020.0,
-      "val": 49400.0,
-      "high": 50020.71875,
+      "val": 49280.0,
+      "high": 50509.28125,
       "low": 49235.738281,
-      "va_width": 620.0,
-      "va_share": 0.7052,
-      "total": 251.0,
+      "va_width": 740.0,
+      "va_share": 0.7522,
+      "total": 343.0,
       "shape": "B",
       "hvn": [
         49330.0,
@@ -60,20 +60,20 @@
       "lvn": [
         49590.0
       ],
-      "high_quality": "excess",
+      "high_quality": "poor",
       "low_quality": "poor",
       "migration": "higher"
     },
     "last_date": "2026-12-02",
-    "last_close": 49886.27,
+    "last_close": 50412.97,
     "position": {
       "pos": "above",
-      "d_poc": 1556.2695,
-      "d_vah": 866.2695,
-      "d_val": 1926.2695,
-      "d_poc_atr": 1.9422,
-      "d_vah_atr": 1.0811,
-      "d_val_atr": 2.404
+      "d_poc": 2082.9688,
+      "d_vah": 1392.9688,
+      "d_val": 2452.9688,
+      "d_poc_atr": 2.4869,
+      "d_vah_atr": 1.6631,
+      "d_val_atr": 2.9287
     },
     "acceptance": {
       "side": "above",
@@ -81,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 801.2787
+    "atr": 837.5689
   },
   "profiles": [
     {
@@ -231,12 +231,12 @@
       "row_size": 20.0,
       "poc": 49810.0,
       "vah": 50020.0,
-      "val": 49400.0,
-      "high": 50020.71875,
+      "val": 49280.0,
+      "high": 50509.28125,
       "low": 49235.738281,
-      "va_width": 620.0,
-      "va_share": 0.7052,
-      "total": 251.0,
+      "va_width": 740.0,
+      "va_share": 0.7522,
+      "total": 343.0,
       "shape": "B",
       "hvn": [
         49330.0,
@@ -245,7 +245,7 @@
       "lvn": [
         49590.0
       ],
-      "high_quality": "excess",
+      "high_quality": "poor",
       "low_quality": "poor",
       "migration": "higher"
     }
