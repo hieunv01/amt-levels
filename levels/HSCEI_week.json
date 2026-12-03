@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-03T08:59:13+00:00",
+  "generated_utc": "2026-12-03T13:20:30+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -21,8 +21,8 @@
       "high": 7682.72998,
       "low": 7366.649902,
       "va_width": 129.4525,
-      "va_share": 0.712,
-      "total": 809.0,
+      "va_share": 0.7123,
+      "total": 810.0,
       "shape": "B",
       "hvn": [
         7526.56375,
@@ -213,8 +213,8 @@
       "high": 7682.72998,
       "low": 7366.649902,
       "va_width": 129.4525,
-      "va_share": 0.712,
-      "total": 809.0,
+      "va_share": 0.7123,
+      "total": 810.0,
       "shape": "B",
       "hvn": [
         7526.56375,

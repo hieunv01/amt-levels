@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-03T08:58:54+00:00",
+  "generated_utc": "2026-12-03T13:20:01+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -48,13 +48,13 @@
       "end": "2026-12-03 00:00:00",
       "row_size": 10.0,
       "poc": 25575.0,
-      "vah": 25720.0,
+      "vah": 25780.0,
       "val": 25430.0,
       "high": 25940.449219,
       "low": 25429.849609,
-      "va_width": 290.0,
-      "va_share": 0.7161,
-      "total": 155.0,
+      "va_width": 350.0,
+      "va_share": 0.724,
+      "total": 192.0,
       "shape": "B",
       "hvn": [
         25535.0,
@@ -65,20 +65,20 @@
       "lvn": [
         25645.0
       ],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "normal",
       "migration": "inside"
     },
     "last_date": "2026-12-03",
-    "last_close": 25917.97,
+    "last_close": 25756.11,
     "position": {
       "pos": "inside",
-      "d_poc": 12.9707,
-      "d_vah": -1072.0293,
-      "d_val": 517.9707,
-      "d_poc_atr": 0.0334,
-      "d_vah_atr": -2.7576,
-      "d_val_atr": 1.3324
+      "d_poc": -148.8906,
+      "d_vah": -1233.8906,
+      "d_val": 356.1094,
+      "d_poc_atr": -0.3762,
+      "d_vah_atr": -3.1173,
+      "d_val_atr": 0.8997
     },
     "acceptance": {
       "side": null,
@@ -86,7 +86,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 388.752
+    "atr": 395.814
   },
   "profiles": [
     {
@@ -96,14 +96,14 @@
       "start": "2026-07-01 00:00:00",
       "end": "2026-07-31 00:00:00",
       "row_size": 10.0,
-      "poc": 24985.0,
-      "vah": 25470.0,
-      "val": 24680.0,
+      "poc": 24995.0,
+      "vah": 25440.0,
+      "val": 24690.0,
       "high": 25900.099609,
       "low": 24651.339844,
-      "va_width": 790.0,
-      "va_share": 0.7155,
-      "total": 1870.0,
+      "va_width": 750.0,
+      "va_share": 0.7127,
+      "total": 2099.0,
       "shape": "B",
       "hvn": [
         24975.0,
@@ -231,13 +231,13 @@
       "end": "2026-12-03 00:00:00",
       "row_size": 10.0,
       "poc": 25575.0,
-      "vah": 25720.0,
+      "vah": 25780.0,
       "val": 25430.0,
       "high": 25940.449219,
       "low": 25429.849609,
-      "va_width": 290.0,
-      "va_share": 0.7161,
-      "total": 155.0,
+      "va_width": 350.0,
+      "va_share": 0.724,
+      "total": 192.0,
       "shape": "B",
       "hvn": [
         25535.0,
@@ -248,7 +248,7 @@
       "lvn": [
         25645.0
       ],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "normal",
       "migration": "inside"
     }

@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-03T08:59:04+00:00",
+  "generated_utc": "2026-12-03T13:20:16+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,18 +45,18 @@
       "end": "2026-12-03 00:00:00",
       "row_size": 2.5,
       "poc": 10726.25,
-      "vah": 10817.5,
-      "val": 10695.0,
-      "high": 10965.80957,
+      "vah": 10867.5,
+      "val": 10690.0,
+      "high": 10974.599609,
       "low": 10689.839844,
-      "va_width": 122.5,
-      "va_share": 0.7039,
-      "total": 456.0,
+      "va_width": 177.5,
+      "va_share": 0.7113,
+      "total": 523.0,
       "shape": "B",
       "hvn": [
         10726.25,
         10856.25,
-        10931.25
+        10951.25
       ],
       "lvn": [
         10826.25,
@@ -67,15 +67,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-03",
-    "last_close": 10952.13,
+    "last_close": 10937.39,
     "position": {
       "pos": "above",
-      "d_poc": 483.3799,
-      "d_vah": 377.1299,
-      "d_val": 584.6299,
-      "d_poc_atr": 3.9501,
-      "d_vah_atr": 3.0818,
-      "d_val_atr": 4.7775
+      "d_poc": 468.6396,
+      "d_vah": 362.3896,
+      "d_val": 569.8896,
+      "d_poc_atr": 3.8101,
+      "d_vah_atr": 2.9463,
+      "d_val_atr": 4.6333
     },
     "acceptance": {
       "side": "above",
@@ -83,7 +83,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 122.3714
+    "atr": 122.9993
   },
   "profiles": [
     {
@@ -241,18 +241,18 @@
       "end": "2026-12-03 00:00:00",
       "row_size": 2.5,
       "poc": 10726.25,
-      "vah": 10817.5,
-      "val": 10695.0,
-      "high": 10965.80957,
+      "vah": 10867.5,
+      "val": 10690.0,
+      "high": 10974.599609,
       "low": 10689.839844,
-      "va_width": 122.5,
-      "va_share": 0.7039,
-      "total": 456.0,
+      "va_width": 177.5,
+      "va_share": 0.7113,
+      "total": 523.0,
       "shape": "B",
       "hvn": [
         10726.25,
         10856.25,
-        10931.25
+        10951.25
       ],
       "lvn": [
         10826.25,
