@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-04T15:53:27+00:00",
+  "generated_utc": "2026-12-04T19:43:00+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -53,8 +53,8 @@
       "high": 50535.210938,
       "low": 49607.320312,
       "va_width": 420.0,
-      "va_share": 0.7184,
-      "total": 316.0,
+      "va_share": 0.7227,
+      "total": 321.0,
       "shape": "b",
       "hvn": [
         49930.0
@@ -65,15 +65,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-04",
-    "last_close": 49944.87,
+    "last_close": 49896.86,
     "position": {
       "pos": "inside",
-      "d_poc": -1865.1289,
-      "d_vah": -2355.1289,
-      "d_val": 704.8711,
-      "d_poc_atr": -2.1338,
-      "d_vah_atr": -2.6943,
-      "d_val_atr": 0.8064
+      "d_poc": -1913.1406,
+      "d_vah": -2403.1406,
+      "d_val": 656.8594,
+      "d_poc_atr": -2.1887,
+      "d_vah_atr": -2.7493,
+      "d_val_atr": 0.7515
     },
     "acceptance": {
       "side": null,
@@ -91,17 +91,17 @@
       "start": "2026-07-01 00:00:00",
       "end": "2026-07-31 00:00:00",
       "row_size": 20.0,
-      "poc": 52110.0,
-      "vah": 52360.0,
-      "val": 51380.0,
+      "poc": 52190.0,
+      "vah": 52560.0,
+      "val": 51420.0,
       "high": 53219.828125,
       "low": 51182.429688,
-      "va_width": 980.0,
+      "va_width": 1140.0,
       "va_share": 0.7048,
-      "total": 1877.0,
+      "total": 2083.0,
       "shape": "B",
       "hvn": [
-        52110.0,
+        52150.0,
         52630.0
       ],
       "lvn": [
@@ -136,7 +136,7 @@
       ],
       "high_quality": "normal",
       "low_quality": "excess",
-      "migration": "higher"
+      "migration": "overlap_higher"
     },
     {
       "period": "2026-09",
@@ -232,8 +232,8 @@
       "high": 50535.210938,
       "low": 49607.320312,
       "va_width": 420.0,
-      "va_share": 0.7184,
-      "total": 316.0,
+      "va_share": 0.7227,
+      "total": 321.0,
       "shape": "b",
       "hvn": [
         49930.0

@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-04T15:53:26+00:00",
+  "generated_utc": "2026-12-04T19:42:59+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -50,8 +50,8 @@
       "high": 50535.210938,
       "low": 49235.738281,
       "va_width": 620.0,
-      "va_share": 0.7106,
-      "total": 577.0,
+      "va_share": 0.7136,
+      "total": 583.0,
       "shape": "B",
       "hvn": [
         49330.0,
@@ -65,15 +65,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-04",
-    "last_close": 49944.87,
+    "last_close": 49896.86,
     "position": {
       "pos": "above",
-      "d_poc": 1614.8711,
-      "d_vah": 924.8711,
-      "d_val": 1984.8711,
-      "d_poc_atr": 1.8475,
-      "d_vah_atr": 1.0581,
-      "d_val_atr": 2.2707
+      "d_poc": 1566.8594,
+      "d_vah": 876.8594,
+      "d_val": 1936.8594,
+      "d_poc_atr": 1.7925,
+      "d_vah_atr": 1.0031,
+      "d_val_atr": 2.2158
     },
     "acceptance": {
       "side": "above",
@@ -235,8 +235,8 @@
       "high": 50535.210938,
       "low": 49235.738281,
       "va_width": 620.0,
-      "va_share": 0.7106,
-      "total": 577.0,
+      "va_share": 0.7136,
+      "total": 583.0,
       "shape": "B",
       "hvn": [
         49330.0,
