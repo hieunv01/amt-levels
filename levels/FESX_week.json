@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-03T21:32:10+00:00",
+  "generated_utc": "2026-12-04T11:02:26+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -40,7 +40,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-11-30 00:00:00",
-      "end": "2026-12-03 00:00:00",
+      "end": "2026-12-04 00:00:00",
       "row_size": 2.0,
       "poc": 6113.0,
       "vah": 6202.0,
@@ -48,8 +48,8 @@
       "high": 6233.799805,
       "low": 6093.609863,
       "va_width": 106.0,
-      "va_share": 0.7341,
-      "total": 519.0,
+      "va_share": 0.715,
+      "total": 565.0,
       "shape": "B",
       "hvn": [
         6115.0,
@@ -62,24 +62,24 @@
       "low_quality": "excess",
       "migration": "higher"
     },
-    "last_date": "2026-12-03",
-    "last_close": 6224.82,
+    "last_date": "2026-12-04",
+    "last_close": 6213.83,
     "position": {
       "pos": "above",
-      "d_poc": 221.8198,
-      "d_vah": 144.8198,
-      "d_val": 238.8198,
-      "d_poc_atr": 2.2718,
-      "d_vah_atr": 1.4832,
-      "d_val_atr": 2.4459
+      "d_poc": 210.8301,
+      "d_vah": 133.8301,
+      "d_val": 227.8301,
+      "d_poc_atr": 2.1446,
+      "d_vah_atr": 1.3613,
+      "d_val_atr": 2.3175
     },
     "acceptance": {
       "side": "above",
-      "count": 4,
+      "count": 5,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 97.6393
+    "atr": 98.3086
   },
   "profiles": [
     {
@@ -224,7 +224,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-11-30 00:00:00",
-      "end": "2026-12-03 00:00:00",
+      "end": "2026-12-04 00:00:00",
       "row_size": 2.0,
       "poc": 6113.0,
       "vah": 6202.0,
@@ -232,8 +232,8 @@
       "high": 6233.799805,
       "low": 6093.609863,
       "va_width": 106.0,
-      "va_share": 0.7341,
-      "total": 519.0,
+      "va_share": 0.715,
+      "total": 565.0,
       "shape": "B",
       "hvn": [
         6115.0,
