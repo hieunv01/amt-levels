@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-04T11:02:38+00:00",
+  "generated_utc": "2026-12-04T15:53:28+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,13 +45,13 @@
       "end": "2026-12-04 00:00:00",
       "row_size": 2.5,
       "poc": 10726.25,
-      "vah": 10927.5,
+      "vah": 10937.5,
       "val": 10690.0,
-      "high": 10988.839844,
+      "high": 11021.580078,
       "low": 10689.839844,
-      "va_width": 237.5,
-      "va_share": 0.7076,
-      "total": 643.0,
+      "va_width": 247.5,
+      "va_share": 0.7115,
+      "total": 714.0,
       "shape": "B",
       "hvn": [
         10726.25,
@@ -62,20 +62,20 @@
         10833.75,
         10888.75
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "excess",
       "migration": "higher"
     },
     "last_date": "2026-12-04",
-    "last_close": 10976.88,
+    "last_close": 11010.17,
     "position": {
       "pos": "above",
-      "d_poc": 508.1299,
-      "d_vah": 401.8799,
-      "d_val": 609.3799,
-      "d_poc_atr": 4.0958,
-      "d_vah_atr": 3.2394,
-      "d_val_atr": 4.9119
+      "d_poc": 541.4199,
+      "d_vah": 435.1699,
+      "d_val": 642.6699,
+      "d_poc_atr": 4.2834,
+      "d_vah_atr": 3.4428,
+      "d_val_atr": 5.0844
     },
     "acceptance": {
       "side": "above",
@@ -83,7 +83,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 124.0614
+    "atr": 126.4
   },
   "profiles": [
     {
@@ -241,13 +241,13 @@
       "end": "2026-12-04 00:00:00",
       "row_size": 2.5,
       "poc": 10726.25,
-      "vah": 10927.5,
+      "vah": 10937.5,
       "val": 10690.0,
-      "high": 10988.839844,
+      "high": 11021.580078,
       "low": 10689.839844,
-      "va_width": 237.5,
-      "va_share": 0.7076,
-      "total": 643.0,
+      "va_width": 247.5,
+      "va_share": 0.7115,
+      "total": 714.0,
       "shape": "B",
       "hvn": [
         10726.25,
@@ -258,7 +258,7 @@
         10833.75,
         10888.75
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "excess",
       "migration": "higher"
     }

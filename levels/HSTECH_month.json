@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-04T11:02:58+00:00",
+  "generated_utc": "2026-12-04T15:53:40+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",

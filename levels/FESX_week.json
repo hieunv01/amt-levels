@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-04T11:02:26+00:00",
+  "generated_utc": "2026-12-04T15:53:20+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,17 +43,17 @@
       "end": "2026-12-04 00:00:00",
       "row_size": 2.0,
       "poc": 6113.0,
-      "vah": 6202.0,
+      "vah": 6210.0,
       "val": 6096.0,
-      "high": 6233.799805,
+      "high": 6240.97998,
       "low": 6093.609863,
-      "va_width": 106.0,
-      "va_share": 0.715,
-      "total": 565.0,
+      "va_width": 114.0,
+      "va_share": 0.7476,
+      "total": 630.0,
       "shape": "B",
       "hvn": [
         6115.0,
-        6203.0
+        6215.0
       ],
       "lvn": [
         6155.0
@@ -63,15 +63,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-04",
-    "last_close": 6213.83,
+    "last_close": 6210.35,
     "position": {
       "pos": "above",
-      "d_poc": 210.8301,
-      "d_vah": 133.8301,
-      "d_val": 227.8301,
-      "d_poc_atr": 2.1446,
-      "d_vah_atr": 1.3613,
-      "d_val_atr": 2.3175
+      "d_poc": 207.3501,
+      "d_vah": 130.3501,
+      "d_val": 224.3501,
+      "d_poc_atr": 2.0847,
+      "d_vah_atr": 1.3105,
+      "d_val_atr": 2.2556
     },
     "acceptance": {
       "side": "above",
@@ -79,7 +79,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 98.3086
+    "atr": 99.4629
   },
   "profiles": [
     {
@@ -227,17 +227,17 @@
       "end": "2026-12-04 00:00:00",
       "row_size": 2.0,
       "poc": 6113.0,
-      "vah": 6202.0,
+      "vah": 6210.0,
       "val": 6096.0,
-      "high": 6233.799805,
+      "high": 6240.97998,
       "low": 6093.609863,
-      "va_width": 106.0,
-      "va_share": 0.715,
-      "total": 565.0,
+      "va_width": 114.0,
+      "va_share": 0.7476,
+      "total": 630.0,
       "shape": "B",
       "hvn": [
         6115.0,
-        6203.0
+        6215.0
       ],
       "lvn": [
         6155.0
