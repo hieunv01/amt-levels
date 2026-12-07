@@ -4,43 +4,14 @@
   "by": "week",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-07T03:25:45+00:00",
+  "generated_utc": "2026-12-07T20:44:25+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
     "reference": {
-      "period": "2026-11-23/2026-11-29",
-      "kind": "tpo",
-      "complete": true,
-      "start": "2026-11-23 00:00:00",
-      "end": "2026-11-27 00:00:00",
-      "row_size": 2.0,
-      "poc": 8121.0,
-      "vah": 8174.0,
-      "val": 8040.0,
-      "high": 8172.459961,
-      "low": 7949.509766,
-      "va_width": 134.0,
-      "va_share": 0.7178,
-      "total": 900.0,
-      "shape": "B",
-      "hvn": [
-        7983.0,
-        8049.0,
-        8123.0
-      ],
-      "lvn": [
-        7997.0,
-        8087.0
-      ],
-      "high_quality": "normal",
-      "low_quality": "excess",
-      "migration": "overlap_lower"
-    },
-    "developing": {
       "period": "2026-11-30/2026-12-06",
       "kind": "tpo",
-      "complete": false,
+      "complete": true,
       "start": "2026-11-30 00:00:00",
       "end": "2026-12-04 00:00:00",
       "row_size": 2.0,
@@ -64,55 +35,50 @@
       "low_quality": "normal",
       "migration": "higher"
     },
-    "last_date": "2026-12-04",
-    "last_close": 8349.45,
+    "developing": {
+      "period": "2026-12-07/2026-12-13",
+      "kind": "tpo",
+      "complete": false,
+      "start": "2026-12-07 00:00:00",
+      "end": "2026-12-07 00:00:00",
+      "row_size": 2.0,
+      "poc": 8361.0,
+      "vah": 8386.0,
+      "val": 8356.0,
+      "high": 8388.870117,
+      "low": 8333.889648,
+      "va_width": 30.0,
+      "va_share": 0.7481,
+      "total": 135.0,
+      "shape": "D",
+      "hvn": [
+        8377.0
+      ],
+      "lvn": [],
+      "high_quality": "poor",
+      "low_quality": "excess",
+      "migration": "inside"
+    },
+    "last_date": "2026-12-07",
+    "last_close": 8343.76,
     "position": {
-      "pos": "above",
-      "d_poc": 228.4502,
-      "d_vah": 175.4502,
-      "d_val": 309.4502,
-      "d_poc_atr": 2.2343,
-      "d_vah_atr": 1.716,
-      "d_val_atr": 3.0266
+      "pos": "inside",
+      "d_poc": -25.2402,
+      "d_vah": -60.2402,
+      "d_val": 155.7598,
+      "d_poc_atr": -0.2644,
+      "d_vah_atr": -0.6309,
+      "d_val_atr": 1.6314
     },
     "acceptance": {
-      "side": "above",
-      "count": 4,
-      "accepted": true
+      "side": null,
+      "count": 0,
+      "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 102.2451
+    "atr": 95.4772
   },
   "profiles": [
-    {
-      "period": "2026-10-26/2026-11-01",
-      "kind": "tpo",
-      "complete": true,
-      "start": "2026-10-26 00:00:00",
-      "end": "2026-10-30 00:00:00",
-      "row_size": 2.0,
-      "poc": 7975.0,
-      "vah": 8000.0,
-      "val": 7874.0,
-      "high": 7998.120117,
-      "low": 7810.919922,
-      "va_width": 126.0,
-      "va_share": 0.7115,
-      "total": 773.0,
-      "shape": "B",
-      "hvn": [
-        7849.0,
-        7881.0,
-        7975.0
-      ],
-      "lvn": [
-        7865.0,
-        7917.0
-      ],
-      "high_quality": "excess",
-      "low_quality": "excess",
-      "migration": "overlap_higher"
-    },
     {
       "period": "2026-11-02/2026-11-08",
       "kind": "tpo",
@@ -236,7 +202,7 @@
     {
       "period": "2026-11-30/2026-12-06",
       "kind": "tpo",
-      "complete": false,
+      "complete": true,
       "start": "2026-11-30 00:00:00",
       "end": "2026-12-04 00:00:00",
       "row_size": 2.0,
@@ -259,6 +225,30 @@
       "high_quality": "excess",
       "low_quality": "normal",
       "migration": "higher"
+    },
+    {
+      "period": "2026-12-07/2026-12-13",
+      "kind": "tpo",
+      "complete": false,
+      "start": "2026-12-07 00:00:00",
+      "end": "2026-12-07 00:00:00",
+      "row_size": 2.0,
+      "poc": 8361.0,
+      "vah": 8386.0,
+      "val": 8356.0,
+      "high": 8388.870117,
+      "low": 8333.889648,
+      "va_width": 30.0,
+      "va_share": 0.7481,
+      "total": 135.0,
+      "shape": "D",
+      "hvn": [
+        8377.0
+      ],
+      "lvn": [],
+      "high_quality": "poor",
+      "low_quality": "excess",
+      "migration": "inside"
     }
   ]
 }

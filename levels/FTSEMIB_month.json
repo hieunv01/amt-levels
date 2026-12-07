@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-07T03:25:58+00:00",
+  "generated_utc": "2026-12-07T20:44:31+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,35 +45,35 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-04 00:00:00",
+      "end": "2026-12-07 00:00:00",
       "row_size": 20.0,
       "poc": 49910.0,
-      "vah": 50160.0,
+      "vah": 50120.0,
       "val": 49740.0,
       "high": 50535.210938,
       "low": 49607.320312,
-      "va_width": 420.0,
-      "va_share": 0.7227,
-      "total": 321.0,
+      "va_width": 380.0,
+      "va_share": 0.7337,
+      "total": 398.0,
       "shape": "b",
       "hvn": [
-        49930.0
+        49910.0
       ],
       "lvn": [],
       "high_quality": "normal",
       "low_quality": "excess",
       "migration": "inside"
     },
-    "last_date": "2026-12-04",
-    "last_close": 49896.86,
+    "last_date": "2026-12-07",
+    "last_close": 49798.79,
     "position": {
       "pos": "inside",
-      "d_poc": -1913.1406,
-      "d_vah": -2403.1406,
-      "d_val": 656.8594,
-      "d_poc_atr": -2.1887,
-      "d_vah_atr": -2.7493,
-      "d_val_atr": 0.7515
+      "d_poc": -2011.2109,
+      "d_vah": -2501.2109,
+      "d_val": 558.7891,
+      "d_poc_atr": -2.4072,
+      "d_vah_atr": -2.9936,
+      "d_val_atr": 0.6688
     },
     "acceptance": {
       "side": null,
@@ -81,7 +81,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 874.1063
+    "atr": 835.5114
   },
   "profiles": [
     {
@@ -91,17 +91,17 @@
       "start": "2026-07-01 00:00:00",
       "end": "2026-07-31 00:00:00",
       "row_size": 20.0,
-      "poc": 52190.0,
-      "vah": 52560.0,
-      "val": 51420.0,
+      "poc": 52110.0,
+      "vah": 52360.0,
+      "val": 51380.0,
       "high": 53219.828125,
       "low": 51182.429688,
-      "va_width": 1140.0,
+      "va_width": 980.0,
       "va_share": 0.7048,
-      "total": 2083.0,
+      "total": 1877.0,
       "shape": "B",
       "hvn": [
-        52150.0,
+        52110.0,
         52630.0
       ],
       "lvn": [
@@ -136,7 +136,7 @@
       ],
       "high_quality": "normal",
       "low_quality": "excess",
-      "migration": "overlap_higher"
+      "migration": "higher"
     },
     {
       "period": "2026-09",
@@ -224,19 +224,19 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-04 00:00:00",
+      "end": "2026-12-07 00:00:00",
       "row_size": 20.0,
       "poc": 49910.0,
-      "vah": 50160.0,
+      "vah": 50120.0,
       "val": 49740.0,
       "high": 50535.210938,
       "low": 49607.320312,
-      "va_width": 420.0,
-      "va_share": 0.7227,
-      "total": 321.0,
+      "va_width": 380.0,
+      "va_share": 0.7337,
+      "total": 398.0,
       "shape": "b",
       "hvn": [
-        49930.0
+        49910.0
       ],
       "lvn": [],
       "high_quality": "normal",
