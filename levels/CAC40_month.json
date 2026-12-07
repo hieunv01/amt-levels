@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-04T19:42:55+00:00",
+  "generated_utc": "2026-12-07T03:25:46+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
