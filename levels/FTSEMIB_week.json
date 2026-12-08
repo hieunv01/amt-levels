@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-08T19:30:02+00:00",
+  "generated_utc": "2026-12-08T22:22:02+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
