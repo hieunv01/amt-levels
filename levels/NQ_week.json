@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:NQ=F",
   "kind": "volume",
-  "generated_utc": "2026-12-08T22:21:41+00:00",
+  "generated_utc": "2026-12-09T06:42:49+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -39,7 +39,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-07 00:00:00",
-      "end": "2026-12-08 00:00:00",
+      "end": "2026-12-09 00:00:00",
       "row_size": 25.0,
       "poc": 26637.5,
       "vah": 26700.0,
@@ -47,8 +47,8 @@
       "high": 27120.0,
       "low": 26373.5,
       "va_width": 275.0,
-      "va_share": 0.7182,
-      "total": 1290403.0,
+      "va_share": 0.7273,
+      "total": 1366440.0,
       "shape": "D",
       "hvn": [
         26612.5
@@ -59,24 +59,24 @@
       "tpo_poc": 26637.5,
       "migration": "lower"
     },
-    "last_date": "2026-12-08",
-    "last_close": 26685.25,
+    "last_date": "2026-12-09",
+    "last_close": 26433.25,
     "position": {
       "pos": "below",
-      "d_poc": -352.25,
-      "d_vah": -814.75,
-      "d_val": -239.75,
-      "d_poc_atr": -0.3897,
-      "d_vah_atr": -0.9014,
-      "d_val_atr": -0.2652
+      "d_poc": -604.25,
+      "d_vah": -1066.75,
+      "d_val": -491.75,
+      "d_poc_atr": -0.7318,
+      "d_vah_atr": -1.292,
+      "d_val_atr": -0.5956
     },
     "acceptance": {
       "side": "below",
-      "count": 2,
+      "count": 3,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 903.8929
+    "atr": 825.6786
   },
   "profiles": [
     {
@@ -221,7 +221,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-07 00:00:00",
-      "end": "2026-12-08 00:00:00",
+      "end": "2026-12-09 00:00:00",
       "row_size": 25.0,
       "poc": 26637.5,
       "vah": 26700.0,
@@ -229,8 +229,8 @@
       "high": 27120.0,
       "low": 26373.5,
       "va_width": 275.0,
-      "va_share": 0.7182,
-      "total": 1290403.0,
+      "va_share": 0.7273,
+      "total": 1366440.0,
       "shape": "D",
       "hvn": [
         26612.5
