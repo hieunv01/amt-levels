@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-09T22:23:12+00:00",
+  "generated_utc": "2026-12-10T01:28:59+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -92,16 +92,16 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 2.0,
       "poc": 6271.0,
-      "vah": 6320.0,
-      "val": 6210.0,
+      "vah": 6316.0,
+      "val": 6214.0,
       "high": 6431.419922,
       "low": 6180.939941,
-      "va_width": 110.0,
-      "va_share": 0.701,
-      "total": 2194.0,
+      "va_width": 102.0,
+      "va_share": 0.7073,
+      "total": 2443.0,
       "shape": "D",
       "hvn": [
-        6269.0
+        6271.0
       ],
       "lvn": [],
       "high_quality": "poor",
@@ -172,8 +172,8 @@
       "high": 6310.740234,
       "low": 6021.089844,
       "va_width": 114.0,
-      "va_share": 0.7039,
-      "total": 2415.0,
+      "va_share": 0.7042,
+      "total": 2414.0,
       "shape": "D",
       "hvn": [
         6207.0
