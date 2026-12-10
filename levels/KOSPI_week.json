@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-10T01:29:17+00:00",
+  "generated_utc": "2026-12-10T10:22:34+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,33 +44,36 @@
       "end": "2026-12-10 00:00:00",
       "row_size": 5.15,
       "poc": 5276.175,
-      "vah": 5309.65,
-      "val": 5211.8,
+      "vah": 5319.95,
+      "val": 5160.3,
       "high": 5445.970215,
       "low": 5105.97998,
-      "va_width": 97.85,
-      "va_share": 0.7027,
-      "total": 580553.0,
-      "shape": "D",
+      "va_width": 159.65,
+      "va_share": 0.7102,
+      "total": 697506.0,
+      "shape": "B",
       "hvn": [
-        5271.025
+        5271.025,
+        5374.025
       ],
-      "lvn": [],
+      "lvn": [
+        5322.525
+      ],
       "high_quality": "excess",
       "low_quality": "excess",
       "tpo_poc": 5276.175,
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-10",
-    "last_close": 5361.65,
+    "last_close": 5370.67,
     "position": {
       "pos": "inside",
-      "d_poc": -48.4251,
-      "d_vah": -164.3001,
-      "d_val": 129.2499,
-      "d_poc_atr": -0.2043,
-      "d_vah_atr": -0.6932,
-      "d_val_atr": 0.5453
+      "d_poc": -39.4051,
+      "d_vah": -155.2801,
+      "d_val": 138.2699,
+      "d_poc_atr": -0.1663,
+      "d_vah_atr": -0.6552,
+      "d_val_atr": 0.5834
     },
     "acceptance": {
       "side": null,
@@ -232,18 +235,21 @@
       "end": "2026-12-10 00:00:00",
       "row_size": 5.15,
       "poc": 5276.175,
-      "vah": 5309.65,
-      "val": 5211.8,
+      "vah": 5319.95,
+      "val": 5160.3,
       "high": 5445.970215,
       "low": 5105.97998,
-      "va_width": 97.85,
-      "va_share": 0.7027,
-      "total": 580553.0,
-      "shape": "D",
+      "va_width": 159.65,
+      "va_share": 0.7102,
+      "total": 697506.0,
+      "shape": "B",
       "hvn": [
-        5271.025
+        5271.025,
+        5374.025
       ],
-      "lvn": [],
+      "lvn": [
+        5322.525
+      ],
       "high_quality": "excess",
       "low_quality": "excess",
       "tpo_poc": 5276.175,
