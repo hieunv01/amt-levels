@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-11T04:23:03+00:00",
+  "generated_utc": "2026-12-11T11:33:54+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -55,8 +55,8 @@
       "high": 9200.099609,
       "low": 8874.099609,
       "va_width": 147.408,
-      "va_share": 0.7113,
-      "total": 426.0,
+      "va_share": 0.703,
+      "total": 431.0,
       "shape": "P",
       "hvn": [
         9113.4,
@@ -64,19 +64,19 @@
       ],
       "lvn": [],
       "high_quality": "poor",
-      "low_quality": "excess",
+      "low_quality": "poor",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-11",
-    "last_close": 8884.8,
+    "last_close": 8874.8,
     "position": {
       "pos": "inside",
-      "d_poc": 26.3758,
-      "d_vah": -270.4322,
-      "d_val": 116.0158,
-      "d_poc_atr": 0.2831,
-      "d_vah_atr": -2.9027,
-      "d_val_atr": 1.2453
+      "d_poc": 16.3758,
+      "d_vah": -280.4322,
+      "d_val": 106.0158,
+      "d_poc_atr": 0.1758,
+      "d_vah_atr": -3.0101,
+      "d_val_atr": 1.1379
     },
     "acceptance": {
       "side": null,
@@ -243,8 +243,8 @@
       "high": 9200.099609,
       "low": 8874.099609,
       "va_width": 147.408,
-      "va_share": 0.7113,
-      "total": 426.0,
+      "va_share": 0.703,
+      "total": 431.0,
       "shape": "P",
       "hvn": [
         9113.4,
@@ -252,7 +252,7 @@
       ],
       "lvn": [],
       "high_quality": "poor",
-      "low_quality": "excess",
+      "low_quality": "poor",
       "migration": "overlap_higher"
     }
   ]

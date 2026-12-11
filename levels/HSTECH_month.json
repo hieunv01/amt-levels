@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-11T04:23:14+00:00",
+  "generated_utc": "2026-12-11T11:34:05+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -52,8 +52,8 @@
       "high": 3617.320068,
       "low": 3435.139893,
       "va_width": 83.045,
-      "va_share": 0.7245,
-      "total": 421.0,
+      "va_share": 0.7376,
+      "total": 442.0,
       "shape": "D",
       "hvn": [
         3514.7575
@@ -64,15 +64,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-11",
-    "last_close": 3539.5,
+    "last_close": 3560.25,
     "position": {
       "pos": "inside",
-      "d_poc": 68.7075,
-      "d_vah": -392.925,
-      "d_val": 139.54,
-      "d_poc_atr": 0.5606,
-      "d_vah_atr": -3.2062,
-      "d_val_atr": 1.1386
+      "d_poc": 89.4575,
+      "d_vah": -372.175,
+      "d_val": 160.29,
+      "d_poc_atr": 0.7222,
+      "d_vah_atr": -3.0044,
+      "d_val_atr": 1.294
     },
     "acceptance": {
       "side": null,
@@ -80,7 +80,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 122.5507
+    "atr": 123.8757
   },
   "profiles": [
     {
@@ -241,8 +241,8 @@
       "high": 3617.320068,
       "low": 3435.139893,
       "va_width": 83.045,
-      "va_share": 0.7245,
-      "total": 421.0,
+      "va_share": 0.7376,
+      "total": 442.0,
       "shape": "D",
       "hvn": [
         3514.7575

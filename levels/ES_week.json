@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:ES=F",
   "kind": "volume",
-  "generated_utc": "2026-12-11T04:22:32+00:00",
+  "generated_utc": "2026-12-11T11:33:21+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,32 +45,32 @@
       "row_size": 2.5,
       "poc": 7251.25,
       "vah": 7282.5,
-      "val": 7200.0,
+      "val": 7195.0,
       "high": 7331.0,
-      "low": 7015.5,
-      "va_width": 82.5,
-      "va_share": 0.704,
-      "total": 6761465.0,
+      "low": 6990.5,
+      "va_width": 87.5,
+      "va_share": 0.703,
+      "total": 6907261.0,
       "shape": "P",
       "hvn": [
         7248.75
       ],
       "lvn": [],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 7221.25,
       "migration": "lower"
     },
     "last_date": "2026-12-11",
-    "last_close": 7034.5,
+    "last_close": 7056.0,
     "position": {
       "pos": "below",
-      "d_poc": -379.25,
-      "d_vah": -395.5,
-      "d_val": -308.0,
-      "d_poc_atr": -3.1417,
-      "d_vah_atr": -3.2763,
-      "d_val_atr": -2.5515
+      "d_poc": -357.75,
+      "d_vah": -374.0,
+      "d_val": -286.5,
+      "d_poc_atr": -2.9102,
+      "d_vah_atr": -3.0424,
+      "d_val_atr": -2.3306
     },
     "acceptance": {
       "side": "below",
@@ -78,7 +78,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 120.7143
+    "atr": 122.9286
   },
   "profiles": [
     {
@@ -233,19 +233,19 @@
       "row_size": 2.5,
       "poc": 7251.25,
       "vah": 7282.5,
-      "val": 7200.0,
+      "val": 7195.0,
       "high": 7331.0,
-      "low": 7015.5,
-      "va_width": 82.5,
-      "va_share": 0.704,
-      "total": 6761465.0,
+      "low": 6990.5,
+      "va_width": 87.5,
+      "va_share": 0.703,
+      "total": 6907261.0,
       "shape": "P",
       "hvn": [
         7248.75
       ],
       "lvn": [],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 7221.25,
       "migration": "lower"
     }
