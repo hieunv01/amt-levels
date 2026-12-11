@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-10T10:22:19+00:00",
+  "generated_utc": "2026-12-11T00:01:35+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,31 +46,31 @@
       "row_size": 10.0,
       "poc": 19525.0,
       "vah": 19610.0,
-      "val": 19440.0,
+      "val": 19400.0,
       "high": 19767.599609,
-      "low": 19352.099609,
-      "va_width": 170.0,
-      "va_share": 0.7112,
-      "total": 457.0,
+      "low": 19236.699219,
+      "va_width": 210.0,
+      "va_share": 0.7251,
+      "total": 513.0,
       "shape": "D",
       "hvn": [
         19515.0
       ],
       "lvn": [],
       "high_quality": "normal",
-      "low_quality": "poor",
+      "low_quality": "excess",
       "migration": "inside"
     },
     "last_date": "2026-12-10",
-    "last_close": 19410.2,
+    "last_close": 19239.6,
     "position": {
       "pos": "inside",
-      "d_poc": -584.8008,
-      "d_vah": -669.8008,
-      "d_val": 380.1992,
-      "d_poc_atr": -2.1921,
-      "d_vah_atr": -2.5108,
-      "d_val_atr": 1.4252
+      "d_poc": -755.4004,
+      "d_vah": -840.4004,
+      "d_val": 209.5996,
+      "d_poc_atr": -2.7468,
+      "d_vah_atr": -3.0558,
+      "d_val_atr": 0.7621
     },
     "acceptance": {
       "side": null,
@@ -78,7 +78,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 266.7712
+    "atr": 275.0141
   },
   "profiles": [
     {
@@ -219,19 +219,19 @@
       "row_size": 10.0,
       "poc": 19525.0,
       "vah": 19610.0,
-      "val": 19440.0,
+      "val": 19400.0,
       "high": 19767.599609,
-      "low": 19352.099609,
-      "va_width": 170.0,
-      "va_share": 0.7112,
-      "total": 457.0,
+      "low": 19236.699219,
+      "va_width": 210.0,
+      "va_share": 0.7251,
+      "total": 513.0,
       "shape": "D",
       "hvn": [
         19515.0
       ],
       "lvn": [],
       "high_quality": "normal",
-      "low_quality": "poor",
+      "low_quality": "excess",
       "migration": "inside"
     }
   ]
