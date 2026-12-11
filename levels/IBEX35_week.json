@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-11T00:01:34+00:00",
+  "generated_utc": "2026-12-11T04:22:51+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -150,7 +150,7 @@
       "total": 949.0,
       "shape": "B",
       "hvn": [
-        18917.5,
+        18912.5,
         19387.5,
         19842.5,
         20007.5
