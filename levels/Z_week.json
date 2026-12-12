@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-11T11:33:47+00:00",
+  "generated_utc": "2026-12-12T00:27:04+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,32 +45,35 @@
       "end": "2026-12-11 00:00:00",
       "row_size": 5.0,
       "poc": 10967.5,
-      "vah": 11020.0,
-      "val": 10935.0,
+      "vah": 11030.0,
+      "val": 10895.0,
       "high": 11025.530273,
       "low": 10665.620117,
-      "va_width": 85.0,
-      "va_share": 0.7297,
-      "total": 418.0,
-      "shape": "P",
+      "va_width": 135.0,
+      "va_share": 0.7074,
+      "total": 475.0,
+      "shape": "B",
       "hvn": [
+        10757.5,
         10972.5
       ],
-      "lvn": [],
+      "lvn": [
+        10797.5
+      ],
       "high_quality": "normal",
       "low_quality": "excess",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-11",
-    "last_close": 10761.7,
+    "last_close": 10780.24,
     "position": {
       "pos": "inside",
-      "d_poc": 34.2002,
-      "d_vah": -178.2998,
-      "d_val": 76.7002,
-      "d_poc_atr": 0.306,
-      "d_vah_atr": -1.5951,
-      "d_val_atr": 0.6862
+      "d_poc": 52.7402,
+      "d_vah": -159.7598,
+      "d_val": 95.2402,
+      "d_poc_atr": 0.4718,
+      "d_vah_atr": -1.4292,
+      "d_val_atr": 0.852
     },
     "acceptance": {
       "side": null,
@@ -240,18 +243,21 @@
       "end": "2026-12-11 00:00:00",
       "row_size": 5.0,
       "poc": 10967.5,
-      "vah": 11020.0,
-      "val": 10935.0,
+      "vah": 11030.0,
+      "val": 10895.0,
       "high": 11025.530273,
       "low": 10665.620117,
-      "va_width": 85.0,
-      "va_share": 0.7297,
-      "total": 418.0,
-      "shape": "P",
+      "va_width": 135.0,
+      "va_share": 0.7074,
+      "total": 475.0,
+      "shape": "B",
       "hvn": [
+        10757.5,
         10972.5
       ],
-      "lvn": [],
+      "lvn": [
+        10797.5
+      ],
       "high_quality": "normal",
       "low_quality": "excess",
       "migration": "overlap_higher"

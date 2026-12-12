@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-11T11:33:33+00:00",
+  "generated_utc": "2026-12-12T00:26:54+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,32 +44,35 @@
       "end": "2026-12-11 00:00:00",
       "row_size": 10.0,
       "poc": 25815.0,
-      "vah": 25960.0,
-      "val": 25750.0,
+      "vah": 26060.0,
+      "val": 25710.0,
       "high": 26072.25,
       "low": 24890.769531,
-      "va_width": 210.0,
-      "va_share": 0.7094,
-      "total": 530.0,
-      "shape": "P",
+      "va_width": 350.0,
+      "va_share": 0.702,
+      "total": 614.0,
+      "shape": "B",
       "hvn": [
+        25165.0,
         25825.0
       ],
-      "lvn": [],
+      "lvn": [
+        25305.0
+      ],
       "high_quality": "normal",
       "low_quality": "poor",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-11",
-    "last_close": 25147.99,
+    "last_close": 25271.3,
     "position": {
       "pos": "below",
-      "d_poc": -357.0098,
-      "d_vah": -662.0098,
-      "d_val": -232.0098,
-      "d_poc_atr": -1.0289,
-      "d_vah_atr": -1.9078,
-      "d_val_atr": -0.6686
+      "d_poc": -233.6992,
+      "d_vah": -538.6992,
+      "d_val": -108.6992,
+      "d_poc_atr": -0.6735,
+      "d_vah_atr": -1.5525,
+      "d_val_atr": -0.3133
     },
     "acceptance": {
       "side": "below",
@@ -232,18 +235,21 @@
       "end": "2026-12-11 00:00:00",
       "row_size": 10.0,
       "poc": 25815.0,
-      "vah": 25960.0,
-      "val": 25750.0,
+      "vah": 26060.0,
+      "val": 25710.0,
       "high": 26072.25,
       "low": 24890.769531,
-      "va_width": 210.0,
-      "va_share": 0.7094,
-      "total": 530.0,
-      "shape": "P",
+      "va_width": 350.0,
+      "va_share": 0.702,
+      "total": 614.0,
+      "shape": "B",
       "hvn": [
+        25165.0,
         25825.0
       ],
-      "lvn": [],
+      "lvn": [
+        25305.0
+      ],
       "high_quality": "normal",
       "low_quality": "poor",
       "migration": "overlap_higher"

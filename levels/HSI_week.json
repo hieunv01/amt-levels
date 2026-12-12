@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-11T11:33:50+00:00",
+  "generated_utc": "2026-12-12T00:27:06+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -184,8 +184,8 @@
       "high": 22781.029297,
       "low": 21915.880859,
       "va_width": 381.03,
-      "va_share": 0.7111,
-      "total": 578.0,
+      "va_share": 0.7116,
+      "total": 579.0,
       "shape": "B",
       "hvn": [
         22378.185,

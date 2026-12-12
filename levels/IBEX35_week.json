@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-11T11:33:42+00:00",
+  "generated_utc": "2026-12-12T00:27:00+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -40,33 +40,36 @@
       "end": "2026-12-11 00:00:00",
       "row_size": 10.0,
       "poc": 19415.0,
-      "vah": 19600.0,
-      "val": 19370.0,
+      "vah": 19640.0,
+      "val": 19350.0,
       "high": 19658.300781,
       "low": 18810.099609,
-      "va_width": 230.0,
-      "va_share": 0.7215,
-      "total": 413.0,
-      "shape": "P",
+      "va_width": 290.0,
+      "va_share": 0.7055,
+      "total": 472.0,
+      "shape": "B",
       "hvn": [
+        18975.0,
         19405.0,
         19525.0
       ],
-      "lvn": [],
+      "lvn": [
+        19105.0
+      ],
       "high_quality": "poor",
       "low_quality": "normal",
-      "migration": "overlap_lower"
+      "migration": "outside"
     },
     "last_date": "2026-12-11",
-    "last_close": 19004.9,
+    "last_close": 19019.5,
     "position": {
       "pos": "below",
-      "d_poc": -560.0996,
-      "d_vah": -605.0996,
-      "d_val": -395.0996,
-      "d_poc_atr": -1.9959,
-      "d_vah_atr": -2.1562,
-      "d_val_atr": -1.4079
+      "d_poc": -545.5,
+      "d_vah": -590.5,
+      "d_val": -380.5,
+      "d_poc_atr": -1.9439,
+      "d_vah_atr": -2.1042,
+      "d_val_atr": -1.3559
     },
     "acceptance": {
       "side": "below",
@@ -221,22 +224,25 @@
       "end": "2026-12-11 00:00:00",
       "row_size": 10.0,
       "poc": 19415.0,
-      "vah": 19600.0,
-      "val": 19370.0,
+      "vah": 19640.0,
+      "val": 19350.0,
       "high": 19658.300781,
       "low": 18810.099609,
-      "va_width": 230.0,
-      "va_share": 0.7215,
-      "total": 413.0,
-      "shape": "P",
+      "va_width": 290.0,
+      "va_share": 0.7055,
+      "total": 472.0,
+      "shape": "B",
       "hvn": [
+        18975.0,
         19405.0,
         19525.0
       ],
-      "lvn": [],
+      "lvn": [
+        19105.0
+      ],
       "high_quality": "poor",
       "low_quality": "normal",
-      "migration": "overlap_lower"
+      "migration": "outside"
     }
   ]
 }

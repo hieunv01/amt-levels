@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-11T11:33:36+00:00",
+  "generated_utc": "2026-12-12T00:26:56+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,32 +44,35 @@
       "end": "2026-12-11 00:00:00",
       "row_size": 2.0,
       "poc": 6185.0,
-      "vah": 6226.0,
-      "val": 6164.0,
+      "vah": 6246.0,
+      "val": 6128.0,
       "high": 6246.339844,
       "low": 5956.319824,
-      "va_width": 62.0,
-      "va_share": 0.7016,
-      "total": 640.0,
-      "shape": "P",
+      "va_width": 118.0,
+      "va_share": 0.7015,
+      "total": 737.0,
+      "shape": "B",
       "hvn": [
+        6023.0,
         6183.0
       ],
-      "lvn": [],
+      "lvn": [
+        6085.0
+      ],
       "high_quality": "normal",
       "low_quality": "poor",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-11",
-    "last_close": 6015.72,
+    "last_close": 6064.64,
     "position": {
       "pos": "below",
-      "d_poc": -97.2798,
-      "d_vah": -194.2798,
-      "d_val": -80.2798,
-      "d_poc_atr": -1.1465,
-      "d_vah_atr": -2.2897,
-      "d_val_atr": -0.9461
+      "d_poc": -48.3599,
+      "d_vah": -145.3599,
+      "d_val": -31.3599,
+      "d_poc_atr": -0.5699,
+      "d_vah_atr": -1.7132,
+      "d_val_atr": -0.3696
     },
     "acceptance": {
       "side": "below",
@@ -226,18 +229,21 @@
       "end": "2026-12-11 00:00:00",
       "row_size": 2.0,
       "poc": 6185.0,
-      "vah": 6226.0,
-      "val": 6164.0,
+      "vah": 6246.0,
+      "val": 6128.0,
       "high": 6246.339844,
       "low": 5956.319824,
-      "va_width": 62.0,
-      "va_share": 0.7016,
-      "total": 640.0,
-      "shape": "P",
+      "va_width": 118.0,
+      "va_share": 0.7015,
+      "total": 737.0,
+      "shape": "B",
       "hvn": [
+        6023.0,
         6183.0
       ],
-      "lvn": [],
+      "lvn": [
+        6085.0
+      ],
       "high_quality": "normal",
       "low_quality": "poor",
       "migration": "overlap_higher"
