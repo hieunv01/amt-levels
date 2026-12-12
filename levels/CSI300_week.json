@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:000300.SS",
   "kind": "volume",
-  "generated_utc": "2026-12-12T00:27:17+00:00",
+  "generated_utc": "2026-12-12T04:10:07+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
