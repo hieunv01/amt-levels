@@ -165,6 +165,8 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     matched to the candles by ``t``; its divergence (if any) is drawn on both panels. Candles are placed
     by index (no gaps for nights / weekends); vertical lines separate weeks. A volume panel shows the
     candles' own volume, or, when they have none (cash indices), the MFI source's volume (ETF proxy).
+    ``block["forming"]`` (the H4 candle still in progress), if any, is drawn hollow with a dashed outline
+    right of the last closed candle and labelled; it has no MFI point.
     Canvas 16 x 6.5 in, +1.6 in with volume, +2 in with MFI, dpi 130.
     """
     import matplotlib
@@ -176,9 +178,11 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     if not bars:
         raise ValueError("no H4 bars to plot")
     o, h, l, c = (np.array([b[k] for b in bars], float) for k in "ohlc")
-    days = pd.to_datetime([b["d"] for b in bars])
+    fm = block.get("forming")
+    days = pd.to_datetime([b["d"] for b in bars] + ([fm["d"]] if fm else []))
     pos = {b["t"]: i for i, b in enumerate(bars)}
     x = np.arange(len(bars))
+    edge = len(bars) + (1 if fm else 0) + 0.5   # right edge of the candle area
     has_mfi = bool(mfi and mfi.get("series"))
     # volume: the candles' own, else the MFI source's (ETF proxy for cash indices without volume)
     vol = np.array([np.nan if b.get("v") is None else b["v"] for b in bars], float)
@@ -215,6 +219,13 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     ax.vlines(x, l, h, color=col, lw=0.8)
     body = np.maximum(np.abs(c - o), (np.nanmax(h) - np.nanmin(l)) * 0.0015)
     ax.bar(x, body, bottom=np.minimum(o, c), width=0.65, color=col, lw=0)
+    if fm:  # candle still in progress: hollow, dashed outline, labelled
+        xf, fcol = len(bars), UP_COLOR if fm["c"] >= fm["o"] else DOWN_COLOR
+        ax.vlines(xf, fm["l"], fm["h"], color=fcol, lw=0.8, ls=(0, (2, 1.5)))
+        ax.bar(xf, max(abs(fm["c"] - fm["o"]), body.min()), bottom=min(fm["o"], fm["c"]), width=0.65,
+               facecolor=fcol, alpha=0.4, edgecolor=fcol, lw=1.0, ls="--")
+        ax.annotate(f"đang chạy\n(1h cuối {fm['last'][-5:]})", xy=(xf, fm["h"]), xytext=(0, 6),
+                    textcoords="offset points", fontsize=7.5, ha="center", va="bottom", color="#666")
 
     # week separators and one date label per trading week
     wk = days.to_period("W-SUN")
@@ -226,7 +237,10 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
 
     if has_vol:
         axv.bar(x, np.nan_to_num(vol), width=0.65, color=col, alpha=0.6, lw=0)
-        vmax = np.nanmax(vol)
+        fv = fm.get("v") if fm and vol_src == block.get("source", "") else None
+        if fv is not None:
+            axv.bar(len(bars), fv, width=0.65, facecolor=fcol, alpha=0.4, edgecolor=fcol, lw=1.0, ls="--")
+        vmax = max(np.nanmax(vol), fv or 0)
         axv.set_ylim(0, vmax * 1.1)
         div, unit = next(((d, u) for d, u in ((1e9, "B"), (1e6, "M"), (1e3, "K")) if vmax >= d), (1, ""))
         axv.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda y, _: f"{y / div:g}{unit}" if y else "0"))
@@ -234,6 +248,8 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
         axv.set_title(f"Volume H4: {vol_src}", fontsize=8.5, loc="left")
 
     lo, hi = np.nanmin(l), np.nanmax(h)
+    if fm:
+        lo, hi = min(lo, fm["l"]), max(hi, fm["h"])
     if ref and ref.get("vah") is not None:
         lo, hi = min(lo, ref["val"]), max(hi, ref["vah"])
         x0 = len(bars) - 0.5
@@ -244,16 +260,17 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
         labels = sorted(((ref["val"], "VAL", "#555"), (ref["poc"], "POC", POC_COLOR), (ref["vah"], "VAH", "#555")))
         last_y = -np.inf
         for y, t, cc in labels:
-            ax.hlines(y, x0, len(bars) + 0.5, color=cc, lw=1.1 if t == "POC" else 0.9, ls="-" if t == "POC" else "--")
+            ax.hlines(y, x0, edge, color=cc, lw=1.1 if t == "POC" else 0.9, ls="-" if t == "POC" else "--")
             last_y = max(y, last_y + gap)
-            ax.annotate(f"{t} {y:,.2f}", xy=(len(bars) + 0.5, y), xytext=(len(bars) + 1.5, last_y), fontsize=8,
+            ax.annotate(f"{t} {y:,.2f}", xy=(edge, y), xytext=(edge + 1, last_y), fontsize=8,
                         va="center", ha="left", annotation_clip=False,
                         arrowprops=dict(arrowstyle="-", lw=0.5, color="#888"))
-    ax.annotate(f"{c[-1]:,.2f}", xy=(x[-1], c[-1]), xytext=(8, 0), textcoords="offset points", fontsize=8.5,
-                va="center", color=UP_COLOR if up[-1] else DOWN_COLOR)
+    lx, lc, lup = (len(bars), fm["c"], fm["c"] >= fm["o"]) if fm else (x[-1], c[-1], up[-1])
+    ax.annotate(f"{lc:,.2f}", xy=(lx, lc), xytext=(8, 0), textcoords="offset points", fontsize=8.5,
+                va="center", color=UP_COLOR if lup else DOWN_COLOR)
     pad = (hi - lo) * 0.04
     ax.set_ylim(lo - pad, hi + pad)
-    ax.set_xlim(-1, len(bars) + 0.5)
+    ax.set_xlim(-1, edge)
 
     if has_mfi:
         m = np.full(len(bars), np.nan)

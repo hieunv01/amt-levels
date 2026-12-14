@@ -126,14 +126,16 @@ Mỗi mục trong `levels_latest.json` → `symbols` có thêm khối `ohlc_h4` 
   "timeframe": "H4", "tz": "America/Chicago",
   "source": "yfinance:ES=F H4 from 1h",
   "levels_in": "futures",
-  "bars": [{"t": "2026-11-26 17:00", "d": "2026-11-27", "o": 7290.0, "h": 7310.25, "l": 7285.5, "c": 7301.0, "v": 51234}, ...]
+  "bars": [{"t": "2026-11-26 17:00", "d": "2026-11-27", "o": 7290.0, "h": 7310.25, "l": 7285.5, "c": 7301.0, "v": 51234}, ...],
+  "forming": {"t": "2026-11-27 09:00", "d": "2026-11-27", "o": 7301.0, "h": 7315.0, "l": 7298.25, "c": 7312.5, "v": 20345, "last": "2026-11-27 10:00"}
 }
 ```
 
 - Dựng từ đúng nến 1h của profile tháng và khối `ohlc` D1 (cùng mã, cùng `cfd_scale` / `cfd_shift`), nên gộp các nến H4 cùng `d` sẽ ra đúng nến D1.
 - `t` là giờ bắt đầu nến theo giờ sàn (`tz`), `d` là ngày giao dịch (cùng quy ước với `ohlc.bars[].d` và `week.start`/`end`). Nến 4 giờ được neo theo giờ chuyển phiên `roll_hour`: CME 17:00, 21:00, 01:00, 05:00, 09:00, 13:00 CT; chỉ số châu Âu (roll 0) 08:00, 12:00, 16:00.
-- 120 nến gần nhất (khoảng 4 tuần với futures CME, 8 tuần với chỉ số cash châu Âu). Nến chưa xong bị bỏ: đủ 4 giờ, hoặc với nến chứa giờ đóng cửa thì sau giờ đóng cửa + 20 phút.
-- Ảnh `<MÃ>_h4.png`: nến H4, vùng giá trị (VAL–VAH) và POC của từng tuần tô trên đúng các nến của tuần đó (tuần đang hình thành tô gạch chéo, POC chấm), POC/VAH/VAL của tuần tham chiếu (`week`) kéo sang mép phải có nhãn. Panel giữa là volume H4: volume của chính nến H4 (futures, KOSPI, CSI300, A50); với chỉ số cash không có volume (FDAX, HSI…) là volume của ETF proxy dùng cho MFI, tiêu đề panel ghi rõ nguồn. Panel dưới là MFI(14) H4 (khối `mfi_h4`), có đường nối hai điểm swing nếu có phân kỳ.
+- 120 nến gần nhất (khoảng 4 tuần với futures CME, 8 tuần với chỉ số cash châu Âu). Nến chưa xong không nằm trong `bars`: nến xong khi đủ 4 giờ, hoặc với nến chứa giờ đóng cửa thì sau giờ đóng cửa + 20 phút.
+- `forming`: nến H4 đang chạy (nếu có), tính tới nến 1h mới nhất mà Yahoo trả về lúc workflow chạy; `last` là giờ bắt đầu nến 1h đó (giờ sàn). `null` khi mọi nến đã xong (cuối tuần, sau giờ đóng cửa). Chỉ để vẽ: MFI H4 và phân kỳ vẫn chỉ tính trên nến đã xong nên không bị vẽ lại.
+- Ảnh `<MÃ>_h4.png`: nến H4, vùng giá trị (VAL–VAH) và POC của từng tuần tô trên đúng các nến của tuần đó (tuần đang hình thành tô gạch chéo, POC chấm), POC/VAH/VAL của tuần tham chiếu (`week`) kéo sang mép phải có nhãn. Panel giữa là volume H4: volume của chính nến H4 (futures, KOSPI, CSI300, A50); với chỉ số cash không có volume (FDAX, HSI…) là volume của ETF proxy dùng cho MFI, tiêu đề panel ghi rõ nguồn. Panel dưới là MFI(14) H4 (khối `mfi_h4`), có đường nối hai điểm swing nếu có phân kỳ. Nến đang chạy (`forming`) vẽ ở mép phải, thân nhạt viền nét đứt, nhãn "đang chạy (1h cuối HH:MM)"; giá ở mép phải là giá đóng tạm của nến này. Nến này không có điểm MFI.
 - Lỗi của một mã chỉ ghi `"ohlc_h4": {"error": "..."}`; lỗi vẽ ảnh ghi vào `ohlc_h4.error` nhưng vẫn giữ nến.
 
 ### MFI(14) khung H4

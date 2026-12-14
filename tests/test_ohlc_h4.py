@@ -59,6 +59,42 @@ def test_unclosed_h4_dropped():
     assert ohlc_h4_block(bars, *args, now=ct("16:25"))["bars"][-1]["t"][-5:] == "13:00"   # close + 20 min
 
 
+def test_forming_h4_kept_apart():
+    bars = cme_hourly()
+    last = daily_bars(bars, "America/Chicago", 17).index[-1]
+    now = pd.Timestamp(f"{last.date()} 11:00", tz="America/Chicago").to_pydatetime()
+    b = ohlc_h4_block(bars[bars.index <= pd.Timestamp(now)], "x", "futures", "America/Chicago", 17,
+                      "America/Chicago", "16:00", now=now)
+    f = b["forming"]
+    assert b["bars"][-1]["t"][-5:] == "05:00" and f["t"][-5:] == "09:00"   # in progress, not in bars
+    assert f["last"][-5:] == "11:00" and f["d"] == str(last.date())
+    assert ohlc_h4_problems(b) == []
+    assert ohlc_h4_problems(dict(b, forming=dict(f, t=b["bars"][-1]["t"]))) == ["forming: not after the last closed bar"]
+    # everything closed (weekend): no forming candle
+    assert ohlc_h4_block(cme_hourly(), "x", "futures", "America/Chicago", 17, "America/Chicago", "16:00",
+                         now=SUN)["forming"] is None
+    # written on one line like the closed bars
+    text = run_levels.dump_levels({"ohlc_h4": b})
+    assert sum('"last"' in ln and '"o"' in ln for ln in text.splitlines()) == 1
+
+
+def test_plot_h4_draws_forming_candle():
+    from amt_profile.plot import plot_h4
+    bars = cme_hourly(days=10)
+    last = daily_bars(bars, "America/Chicago", 17).index[-1]
+    now = pd.Timestamp(f"{last.date()} 11:00", tz="America/Chicago").to_pydatetime()
+    b = ohlc_h4_block(bars[bars.index <= pd.Timestamp(now)], "x", "futures", "America/Chicago", 17,
+                      "America/Chicago", "16:00", now=now)
+    n = len(b["bars"])
+    fig = plot_h4(b)
+    ax, axv = fig.axes[0], fig.axes[1]
+    assert ax.get_xlim()[1] == n + 1.5                      # room for the forming candle at x = n
+    assert len(ax.patches) == n + 1 and len(axv.patches) == n + 1
+    assert any(t.get_text().startswith("đang chạy") for t in ax.texts)
+    assert any(t.get_text() == f"{b['forming']['c']:,.2f}" for t in ax.texts)   # last price = forming close
+    assert len(plot_h4(dict(b, forming=None)).axes[0].patches) == n
+
+
 def test_problems_detected():
     b = ohlc_h4_block(cme_hourly(days=3), "x", "futures", "America/Chicago", 17, "America/Chicago", "16:00", now=SUN)
     x = b["bars"]
