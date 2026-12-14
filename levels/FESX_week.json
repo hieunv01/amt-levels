@@ -4,42 +4,14 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-12T04:09:33+00:00",
+  "generated_utc": "2026-12-14T09:43:59+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
     "reference": {
-      "period": "2026-11-30/2026-12-06",
-      "kind": "tpo",
-      "complete": true,
-      "start": "2026-11-30 00:00:00",
-      "end": "2026-12-04 00:00:00",
-      "row_size": 2.0,
-      "poc": 6113.0,
-      "vah": 6210.0,
-      "val": 6096.0,
-      "high": 6240.97998,
-      "low": 6093.609863,
-      "va_width": 114.0,
-      "va_share": 0.7496,
-      "total": 639.0,
-      "shape": "B",
-      "hvn": [
-        6115.0,
-        6207.0,
-        6215.0
-      ],
-      "lvn": [
-        6155.0
-      ],
-      "high_quality": "normal",
-      "low_quality": "excess",
-      "migration": "higher"
-    },
-    "developing": {
       "period": "2026-12-07/2026-12-13",
       "kind": "tpo",
-      "complete": false,
+      "complete": true,
       "start": "2026-12-07 00:00:00",
       "end": "2026-12-11 00:00:00",
       "row_size": 2.0,
@@ -63,16 +35,40 @@
       "low_quality": "poor",
       "migration": "overlap_higher"
     },
-    "last_date": "2026-12-11",
-    "last_close": 6064.64,
+    "developing": {
+      "period": "2026-12-14/2026-12-20",
+      "kind": "tpo",
+      "complete": false,
+      "start": "2026-12-14 00:00:00",
+      "end": "2026-12-14 00:00:00",
+      "row_size": 2.0,
+      "poc": 6091.0,
+      "vah": 6100.0,
+      "val": 6078.0,
+      "high": 6109.0,
+      "low": 6075.700195,
+      "va_width": 22.0,
+      "va_share": 0.7895,
+      "total": 38.0,
+      "shape": "D",
+      "hvn": [
+        6095.0
+      ],
+      "lvn": [],
+      "high_quality": "excess",
+      "low_quality": "normal",
+      "migration": "lower"
+    },
+    "last_date": "2026-12-14",
+    "last_close": 6103.35,
     "position": {
       "pos": "below",
-      "d_poc": -48.3599,
-      "d_vah": -145.3599,
-      "d_val": -31.3599,
-      "d_poc_atr": -0.5699,
-      "d_vah_atr": -1.7132,
-      "d_val_atr": -0.3696
+      "d_poc": -81.6499,
+      "d_vah": -142.6499,
+      "d_val": -24.6499,
+      "d_poc_atr": -0.9982,
+      "d_vah_atr": -1.744,
+      "d_val_atr": -0.3014
     },
     "acceptance": {
       "side": "below",
@@ -80,36 +76,9 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 84.8493
+    "atr": 81.7965
   },
   "profiles": [
-    {
-      "period": "2026-11-02/2026-11-08",
-      "kind": "tpo",
-      "complete": true,
-      "start": "2026-11-02 00:00:00",
-      "end": "2026-11-06 00:00:00",
-      "row_size": 2.0,
-      "poc": 6145.0,
-      "vah": 6246.0,
-      "val": 6120.0,
-      "high": 6318.589844,
-      "low": 6102.569824,
-      "va_width": 126.0,
-      "va_share": 0.7132,
-      "total": 882.0,
-      "shape": "B",
-      "hvn": [
-        6147.0,
-        6303.0
-      ],
-      "lvn": [
-        6217.0
-      ],
-      "high_quality": "poor",
-      "low_quality": "normal",
-      "migration": "overlap_higher"
-    },
     {
       "period": "2026-11-09/2026-11-15",
       "kind": "tpo",
@@ -224,7 +193,7 @@
     {
       "period": "2026-12-07/2026-12-13",
       "kind": "tpo",
-      "complete": false,
+      "complete": true,
       "start": "2026-12-07 00:00:00",
       "end": "2026-12-11 00:00:00",
       "row_size": 2.0,
@@ -247,6 +216,30 @@
       "high_quality": "normal",
       "low_quality": "poor",
       "migration": "overlap_higher"
+    },
+    {
+      "period": "2026-12-14/2026-12-20",
+      "kind": "tpo",
+      "complete": false,
+      "start": "2026-12-14 00:00:00",
+      "end": "2026-12-14 00:00:00",
+      "row_size": 2.0,
+      "poc": 6091.0,
+      "vah": 6100.0,
+      "val": 6078.0,
+      "high": 6109.0,
+      "low": 6075.700195,
+      "va_width": 22.0,
+      "va_share": 0.7895,
+      "total": 38.0,
+      "shape": "D",
+      "hvn": [
+        6095.0
+      ],
+      "lvn": [],
+      "high_quality": "excess",
+      "low_quality": "normal",
+      "migration": "lower"
     }
   ]
 }
