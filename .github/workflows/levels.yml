@@ -1,12 +1,19 @@
 # Tính POC/VAH/VAL tuần + tháng cho các mã mặc định trong run_levels.py và commit vào thư mục levels/.
-# Giờ cron là UTC: 22:10 UTC (CN-T5) = 05:10 VN (T2-T6); 07:10 UTC = 14:10 VN; 11:10 UTC = 18:10 VN.
+# Giờ cron là UTC (VN = UTC+7). GitHub hay chạy trễ hoặc bỏ lần chạy theo lịch, nên mỗi mốc chính
+# có thêm một lần chạy dự phòng ~45 phút sau; lần nào không có dữ liệu mới thì không commit.
+# Nến H4 châu Âu (Berlin, mùa đông) đóng lúc 07:00, 11:00, 15:00 UTC; phiên cash đóng 16:30 UTC.
 name: AMT levels
 
 on:
   schedule:
-    - cron: "10 22 * * 0-4"
-    - cron: "10 7 * * 1-5"
-    - cron: "10 11 * * 1-5"
+    - cron: "10 22 * * 0-4"   # 05:10 VN T2-T6: sau phiên Mỹ
+    - cron: "55 22 * * 0-4"   # 05:55 VN, dự phòng
+    - cron: "10 7 * * 1-5"    # 14:10 VN: sau phiên châu Á
+    - cron: "50 7 * * 1-5"    # 14:50 VN, dự phòng
+    - cron: "10 11 * * 1-5"   # 18:10 VN: nến H4 châu Âu 08-12h Berlin đã đóng
+    - cron: "50 11 * * 1-5"   # 18:50 VN, dự phòng
+    - cron: "10 15 * * 1-5"   # 22:10 VN: nến H4 châu Âu 12-16h Berlin đã đóng
+    - cron: "55 16 * * 1-5"   # 23:55 VN: sau khi phiên cash châu Âu đóng (+20 phút chờ)
   workflow_dispatch: {}
 
 permissions:
