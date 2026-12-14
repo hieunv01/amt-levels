@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:RTY=F",
   "kind": "volume",
-  "generated_utc": "2026-12-14T09:43:52+00:00",
+  "generated_utc": "2026-12-14T09:59:27+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,33 +44,36 @@
       "end": "2026-12-14 00:00:00",
       "row_size": 1.0,
       "poc": 2660.5,
-      "vah": 2669.0,
+      "vah": 2671.0,
       "val": 2654.0,
       "high": 2685.399902,
       "low": 2653.800049,
-      "va_width": 15.0,
-      "va_share": 0.7157,
-      "total": 8329.0,
-      "shape": "b",
+      "va_width": 17.0,
+      "va_share": 0.7179,
+      "total": 8594.0,
+      "shape": "B",
       "hvn": [
-        2659.5
+        2659.5,
+        2683.5
       ],
-      "lvn": [],
+      "lvn": [
+        2668.5
+      ],
       "high_quality": "normal",
       "low_quality": "poor",
       "tpo_poc": 2658.5,
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-14",
-    "last_close": 2682.6,
+    "last_close": 2683.4,
     "position": {
       "pos": "inside",
-      "d_poc": -34.8999,
-      "d_vah": -65.3999,
-      "d_val": 21.6001,
-      "d_poc_atr": -0.7482,
-      "d_vah_atr": -1.4021,
-      "d_val_atr": 0.4631
+      "d_poc": -34.1001,
+      "d_vah": -64.6001,
+      "d_val": 22.3999,
+      "d_poc_atr": -0.7311,
+      "d_vah_atr": -1.385,
+      "d_val_atr": 0.4802
     },
     "acceptance": {
       "side": null,
@@ -225,18 +228,21 @@
       "end": "2026-12-14 00:00:00",
       "row_size": 1.0,
       "poc": 2660.5,
-      "vah": 2669.0,
+      "vah": 2671.0,
       "val": 2654.0,
       "high": 2685.399902,
       "low": 2653.800049,
-      "va_width": 15.0,
-      "va_share": 0.7157,
-      "total": 8329.0,
-      "shape": "b",
+      "va_width": 17.0,
+      "va_share": 0.7179,
+      "total": 8594.0,
+      "shape": "B",
       "hvn": [
-        2659.5
+        2659.5,
+        2683.5
       ],
-      "lvn": [],
+      "lvn": [
+        2668.5
+      ],
       "high_quality": "normal",
       "low_quality": "poor",
       "tpo_poc": 2658.5,

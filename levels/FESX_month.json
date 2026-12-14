@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-14T09:44:00+00:00",
+  "generated_utc": "2026-12-14T09:59:35+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -67,15 +67,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-14",
-    "last_close": 6103.35,
+    "last_close": 6104.01,
     "position": {
       "pos": "inside",
-      "d_poc": -45.6499,
-      "d_vah": -214.6499,
-      "d_val": 111.3501,
-      "d_poc_atr": -0.5581,
-      "d_vah_atr": -2.6242,
-      "d_val_atr": 1.3613
+      "d_poc": -44.9902,
+      "d_vah": -213.9902,
+      "d_val": 112.0098,
+      "d_poc_atr": -0.55,
+      "d_vah_atr": -2.6161,
+      "d_val_atr": 1.3694
     },
     "acceptance": {
       "side": null,

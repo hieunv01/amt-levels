@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-14T09:44:06+00:00",
+  "generated_utc": "2026-12-14T09:59:41+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -65,15 +65,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-14",
-    "last_close": 19114.7,
+    "last_close": 19122.9,
     "position": {
       "pos": "inside",
-      "d_poc": -880.3008,
-      "d_vah": -965.3008,
-      "d_val": 84.6992,
-      "d_poc_atr": -3.2336,
-      "d_vah_atr": -3.5458,
-      "d_val_atr": 0.3111
+      "d_poc": -872.0996,
+      "d_vah": -957.0996,
+      "d_val": 92.9004,
+      "d_poc_atr": -3.2035,
+      "d_vah_atr": -3.5157,
+      "d_val_atr": 0.3413
     },
     "acceptance": {
       "side": null,

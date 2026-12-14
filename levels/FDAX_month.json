@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-14T09:43:56+00:00",
+  "generated_utc": "2026-12-14T09:59:31+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -68,15 +68,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-14",
-    "last_close": 25438.89,
+    "last_close": 25425.59,
     "position": {
       "pos": "inside",
-      "d_poc": -466.1094,
-      "d_vah": -1551.1094,
-      "d_val": 38.8906,
-      "d_poc_atr": -1.4085,
-      "d_vah_atr": -4.6872,
-      "d_val_atr": 0.1175
+      "d_poc": -479.4102,
+      "d_vah": -1564.4102,
+      "d_val": 25.5898,
+      "d_poc_atr": -1.4487,
+      "d_vah_atr": -4.7274,
+      "d_val_atr": 0.0773
     },
     "acceptance": {
       "side": null,
