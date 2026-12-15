@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:ES=F",
   "kind": "volume",
-  "generated_utc": "2026-12-15T21:30:51+00:00",
+  "generated_utc": "2026-12-15T23:20:43+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,7 +44,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-15 00:00:00",
+      "end": "2026-12-16 00:00:00",
       "row_size": 5.0,
       "poc": 7412.5,
       "vah": 7435.0,
@@ -52,8 +52,8 @@
       "high": 7438.25,
       "low": 6957.5,
       "va_width": 335.0,
-      "va_share": 0.7206,
-      "total": 19319379.0,
+      "va_share": 0.7198,
+      "total": 19342629.0,
       "shape": "B",
       "hvn": [
         7092.5,
@@ -69,24 +69,24 @@
       "tpo_poc": 7222.5,
       "migration": "overlap_lower"
     },
-    "last_date": "2026-12-15",
-    "last_close": 6966.75,
+    "last_date": "2026-12-16",
+    "last_close": 6971.5,
     "position": {
       "pos": "below",
-      "d_poc": -385.75,
-      "d_vah": -708.25,
-      "d_val": -293.25,
-      "d_poc_atr": -3.1462,
-      "d_vah_atr": -5.7766,
-      "d_val_atr": -2.3918
+      "d_poc": -381.0,
+      "d_vah": -703.5,
+      "d_val": -288.5,
+      "d_poc_atr": -3.2002,
+      "d_vah_atr": -5.9091,
+      "d_val_atr": -2.4233
     },
     "acceptance": {
       "side": "below",
-      "count": 4,
+      "count": 5,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 122.6071
+    "atr": 119.0536
   },
   "profiles": [
     {
@@ -233,7 +233,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-15 00:00:00",
+      "end": "2026-12-16 00:00:00",
       "row_size": 5.0,
       "poc": 7412.5,
       "vah": 7435.0,
@@ -241,8 +241,8 @@
       "high": 7438.25,
       "low": 6957.5,
       "va_width": 335.0,
-      "va_share": 0.7206,
-      "total": 19319379.0,
+      "va_share": 0.7198,
+      "total": 19342629.0,
       "shape": "B",
       "hvn": [
         7092.5,
