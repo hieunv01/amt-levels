@@ -156,6 +156,28 @@ def _divergence_lines(ax_price, ax_mfi, xs, ps, ms, kind: str, confirm=None):
                     fontsize=8, ha="center", color=col)
 
 
+LABEL_GAP = 0.035   # min vertical distance between right-margin labels, as a share of the price range
+
+
+def _stack_labels(rows, gap: float):
+    """Text y for labels sorted by price: each at its own price, pushed apart to at least ``gap``,
+    spread evenly around the cluster so a label moves as little as possible."""
+    ys = [r[0] for r in rows]
+    out = list(ys)
+    for _ in range(50):   # relax: push neighbours apart symmetrically until no pair is closer than gap
+        moved = False
+        for i in range(1, len(out)):
+            d = out[i] - out[i - 1]
+            if d < gap - 1e-9:
+                shift = (gap - d) / 2
+                out[i - 1] -= shift
+                out[i] += shift
+                moved = True
+        if not moved:
+            break
+    return rows, out
+
+
 def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None, mfi: Optional[dict] = None,
             title: str = "", path: Optional[str] = None):
     """H4 candles from an ``ohlc_h4`` block, with each week's value area shaded over its own sessions.
@@ -261,24 +283,22 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     lo, hi = np.nanmin(l), np.nanmax(h)
     if fm:  # room for the "đang chạy" label (one line of text beyond label_y)
         lo, hi = min(lo, fm["l"], label_y - span * 0.05), max(hi, fm["h"], label_y + span * 0.05)
+    # right margin labels: last price + reference POC/VAH/VAL, stacked so none overlap
+    lx, lc, lup = (len(bars), fm["c"], fm["c"] >= fm["o"]) if fm else (x[-1], c[-1], up[-1])
+    labels = [(lc, f"{lc:,.2f}", UP_COLOR if lup else DOWN_COLOR, lx)]
     if ref and ref.get("vah") is not None:
         lo, hi = min(lo, ref["val"]), max(hi, ref["vah"])
         x0 = len(bars) - 0.5
         if ref.get("start") is not None:
             ri = np.flatnonzero(days >= pd.Timestamp(ref["start"]))
             x0 = ri[0] - 0.5 if len(ri) else x0
-        gap = (hi - lo) * 0.03
-        labels = sorted(((ref["val"], "VAL", "#555"), (ref["poc"], "POC", POC_COLOR), (ref["vah"], "VAH", "#555")))
-        last_y = -np.inf
-        for y, t, cc in labels:
+        for y, t, cc in ((ref["val"], "VAL", "#555"), (ref["poc"], "POC", POC_COLOR), (ref["vah"], "VAH", "#555")):
             ax.hlines(y, x0, edge, color=cc, lw=1.1 if t == "POC" else 0.9, ls="-" if t == "POC" else "--")
-            last_y = max(y, last_y + gap)
-            ax.annotate(f"{t} {y:,.2f}", xy=(edge, y), xytext=(edge + 1, last_y), fontsize=8,
-                        va="center", ha="left", annotation_clip=False,
-                        arrowprops=dict(arrowstyle="-", lw=0.5, color="#888"))
-    lx, lc, lup = (len(bars), fm["c"], fm["c"] >= fm["o"]) if fm else (x[-1], c[-1], up[-1])
-    ax.annotate(f"{lc:,.2f}", xy=(lx, lc), xytext=(8, 0), textcoords="offset points", fontsize=8.5,
-                va="center", color=UP_COLOR if lup else DOWN_COLOR)
+            labels.append((y, f"{t} {y:,.2f}", cc, edge))
+    for (y, text, cc, ax_x), ty in zip(*_stack_labels(sorted(labels, key=lambda r: r[0]), (hi - lo) * LABEL_GAP)):
+        ax.annotate(text, xy=(ax_x, y), xytext=(edge + 1, ty), fontsize=8.5 if ax_x != edge else 8, va="center",
+                    ha="left", color=cc if ax_x != edge else "black", annotation_clip=False,
+                    arrowprops=dict(arrowstyle="-", lw=0.5, color="#888", shrinkA=0, shrinkB=0))
     pad = (hi - lo) * 0.04
     ax.set_ylim(lo - pad, hi + pad)
     ax.set_xlim(-1, edge)
