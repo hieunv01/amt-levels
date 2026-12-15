@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T13:05:10+00:00",
+  "generated_utc": "2026-12-15T15:19:04+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,16 +43,16 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 10.0,
       "poc": 25405.0,
-      "vah": 25450.0,
-      "val": 25280.0,
+      "vah": 25470.0,
+      "val": 25220.0,
       "high": 25470.699219,
-      "low": 25147.359375,
-      "va_width": 170.0,
-      "va_share": 0.7251,
-      "total": 211.0,
+      "low": 25116.800781,
+      "va_width": 250.0,
+      "va_share": 0.7309,
+      "total": 249.0,
       "shape": "B",
       "hvn": [
-        25215.0,
+        25185.0,
         25405.0
       ],
       "lvn": [
@@ -63,15 +63,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 25200.93,
+    "last_close": 25170.83,
     "position": {
       "pos": "below",
-      "d_poc": -614.0703,
-      "d_vah": -859.0703,
-      "d_val": -509.0703,
-      "d_poc_atr": -1.9285,
-      "d_vah_atr": -2.6979,
-      "d_val_atr": -1.5987
+      "d_poc": -644.1699,
+      "d_vah": -889.1699,
+      "d_val": -539.1699,
+      "d_poc_atr": -2.0092,
+      "d_vah_atr": -2.7734,
+      "d_val_atr": -1.6817
     },
     "acceptance": {
       "side": "below",
@@ -79,7 +79,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 318.4201
+    "atr": 320.6028
   },
   "profiles": [
     {
@@ -232,16 +232,16 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 10.0,
       "poc": 25405.0,
-      "vah": 25450.0,
-      "val": 25280.0,
+      "vah": 25470.0,
+      "val": 25220.0,
       "high": 25470.699219,
-      "low": 25147.359375,
-      "va_width": 170.0,
-      "va_share": 0.7251,
-      "total": 211.0,
+      "low": 25116.800781,
+      "va_width": 250.0,
+      "va_share": 0.7309,
+      "total": 249.0,
       "shape": "B",
       "hvn": [
-        25215.0,
+        25185.0,
         25405.0
       ],
       "lvn": [

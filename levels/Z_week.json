@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T13:05:21+00:00",
+  "generated_utc": "2026-12-15T15:19:28+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,31 +44,34 @@
       "row_size": 5.0,
       "poc": 10792.5,
       "vah": 10825.0,
-      "val": 10740.0,
+      "val": 10700.0,
       "high": 10823.179688,
-      "low": 10669.419922,
-      "va_width": 85.0,
-      "va_share": 0.7252,
-      "total": 131.0,
-      "shape": "P",
+      "low": 10635.160156,
+      "va_width": 125.0,
+      "va_share": 0.7097,
+      "total": 155.0,
+      "shape": "B",
       "hvn": [
+        10677.5,
         10792.5
       ],
-      "lvn": [],
+      "lvn": [
+        10712.5
+      ],
       "high_quality": "normal",
       "low_quality": "normal",
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 10671.6,
+    "last_close": 10654.86,
     "position": {
       "pos": "below",
-      "d_poc": -295.9004,
-      "d_vah": -358.4004,
-      "d_val": -223.4004,
-      "d_poc_atr": -2.7031,
-      "d_vah_atr": -3.274,
-      "d_val_atr": -2.0408
+      "d_poc": -312.6396,
+      "d_vah": -375.1396,
+      "d_val": -240.1396,
+      "d_poc_atr": -2.7936,
+      "d_vah_atr": -3.352,
+      "d_val_atr": -2.1457
     },
     "acceptance": {
       "side": "below",
@@ -76,7 +79,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 109.4671
+    "atr": 111.9142
   },
   "profiles": [
     {
@@ -235,17 +238,20 @@
       "row_size": 5.0,
       "poc": 10792.5,
       "vah": 10825.0,
-      "val": 10740.0,
+      "val": 10700.0,
       "high": 10823.179688,
-      "low": 10669.419922,
-      "va_width": 85.0,
-      "va_share": 0.7252,
-      "total": 131.0,
-      "shape": "P",
+      "low": 10635.160156,
+      "va_width": 125.0,
+      "va_share": 0.7097,
+      "total": 155.0,
+      "shape": "B",
       "hvn": [
+        10677.5,
         10792.5
       ],
-      "lvn": [],
+      "lvn": [
+        10712.5
+      ],
       "high_quality": "normal",
       "low_quality": "normal",
       "migration": "lower"
