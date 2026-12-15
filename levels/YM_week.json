@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-12-15T11:58:52+00:00",
+  "generated_utc": "2026-12-15T13:05:06+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,21 +43,21 @@
       "start": "2026-12-14 00:00:00",
       "end": "2026-12-15 00:00:00",
       "row_size": 20.0,
-      "poc": 49410.0,
-      "vah": 49620.0,
-      "val": 49120.0,
+      "poc": 49110.0,
+      "vah": 49480.0,
+      "val": 48980.0,
       "high": 49795.0,
       "low": 48882.0,
       "va_width": 500.0,
-      "va_share": 0.7044,
-      "total": 126093.0,
+      "va_share": 0.7133,
+      "total": 129964.0,
       "shape": "B",
       "hvn": [
         49130.0,
         49530.0
       ],
       "lvn": [
-        49290.0
+        49310.0
       ],
       "high_quality": "normal",
       "low_quality": "normal",
@@ -65,15 +65,15 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 49137.0,
+    "last_close": 49253.0,
     "position": {
       "pos": "below",
-      "d_poc": -1393.0,
-      "d_vah": -1883.0,
-      "d_val": -303.0,
-      "d_poc_atr": -2.1047,
-      "d_vah_atr": -2.845,
-      "d_val_atr": -0.4578
+      "d_poc": -1277.0,
+      "d_vah": -1767.0,
+      "d_val": -187.0,
+      "d_poc_atr": -1.9294,
+      "d_vah_atr": -2.6698,
+      "d_val_atr": -0.2825
     },
     "acceptance": {
       "side": "below",
@@ -228,21 +228,21 @@
       "start": "2026-12-14 00:00:00",
       "end": "2026-12-15 00:00:00",
       "row_size": 20.0,
-      "poc": 49410.0,
-      "vah": 49620.0,
-      "val": 49120.0,
+      "poc": 49110.0,
+      "vah": 49480.0,
+      "val": 48980.0,
       "high": 49795.0,
       "low": 48882.0,
       "va_width": 500.0,
-      "va_share": 0.7044,
-      "total": 126093.0,
+      "va_share": 0.7133,
+      "total": 129964.0,
       "shape": "B",
       "hvn": [
         49130.0,
         49530.0
       ],
       "lvn": [
-        49290.0
+        49310.0
       ],
       "high_quality": "normal",
       "low_quality": "normal",

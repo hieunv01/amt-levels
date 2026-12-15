@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T11:58:59+00:00",
+  "generated_utc": "2026-12-15T13:05:15+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -53,11 +53,11 @@
       "high": 8406.459961,
       "low": 8086.299805,
       "va_width": 175.0,
-      "va_share": 0.7162,
-      "total": 518.0,
+      "va_share": 0.7107,
+      "total": 522.0,
       "shape": "B",
       "hvn": [
-        8187.5,
+        8182.5,
         8247.5,
         8372.5
       ],
@@ -70,15 +70,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-15",
-    "last_close": 8172.92,
+    "last_close": 8164.63,
     "position": {
       "pos": "inside",
-      "d_poc": 45.4199,
-      "d_vah": -67.0801,
-      "d_val": 207.9199,
-      "d_poc_atr": 0.5071,
-      "d_vah_atr": -0.7489,
-      "d_val_atr": 2.3212
+      "d_poc": 37.1299,
+      "d_vah": -75.3701,
+      "d_val": 199.6299,
+      "d_poc_atr": 0.4145,
+      "d_vah_atr": -0.8414,
+      "d_val_atr": 2.2287
     },
     "acceptance": {
       "side": null,
@@ -246,11 +246,11 @@
       "high": 8406.459961,
       "low": 8086.299805,
       "va_width": 175.0,
-      "va_share": 0.7162,
-      "total": 518.0,
+      "va_share": 0.7107,
+      "total": 522.0,
       "shape": "B",
       "hvn": [
-        8187.5,
+        8182.5,
         8247.5,
         8372.5
       ],
