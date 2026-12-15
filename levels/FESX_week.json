@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T11:18:39+00:00",
+  "generated_utc": "2026-12-15T11:58:57+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,12 +44,12 @@
       "row_size": 2.0,
       "poc": 6085.0,
       "vah": 6110.0,
-      "val": 6072.0,
+      "val": 6060.0,
       "high": 6109.419922,
-      "low": 6018.22998,
-      "va_width": 38.0,
-      "va_share": 0.7065,
-      "total": 201.0,
+      "low": 6017.560059,
+      "va_width": 50.0,
+      "va_share": 0.707,
+      "total": 215.0,
       "shape": "B",
       "hvn": [
         6053.0,
@@ -59,19 +59,19 @@
         6069.0
       ],
       "high_quality": "poor",
-      "low_quality": "excess",
+      "low_quality": "normal",
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 6036.1,
+    "last_close": 6030.5,
     "position": {
       "pos": "below",
-      "d_poc": -148.8999,
-      "d_vah": -209.8999,
-      "d_val": -91.8999,
-      "d_poc_atr": -1.9408,
-      "d_vah_atr": -2.7359,
-      "d_val_atr": -1.1978
+      "d_poc": -154.5,
+      "d_vah": -215.5,
+      "d_val": -97.5,
+      "d_poc_atr": -2.0125,
+      "d_vah_atr": -2.8071,
+      "d_val_atr": -1.27
     },
     "acceptance": {
       "side": "below",
@@ -79,7 +79,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 76.7214
+    "atr": 76.7693
   },
   "profiles": [
     {
@@ -229,12 +229,12 @@
       "row_size": 2.0,
       "poc": 6085.0,
       "vah": 6110.0,
-      "val": 6072.0,
+      "val": 6060.0,
       "high": 6109.419922,
-      "low": 6018.22998,
-      "va_width": 38.0,
-      "va_share": 0.7065,
-      "total": 201.0,
+      "low": 6017.560059,
+      "va_width": 50.0,
+      "va_share": 0.707,
+      "total": 215.0,
       "shape": "B",
       "hvn": [
         6053.0,
@@ -244,7 +244,7 @@
         6069.0
       ],
       "high_quality": "poor",
-      "low_quality": "excess",
+      "low_quality": "normal",
       "migration": "lower"
     }
   ]
