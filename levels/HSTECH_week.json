@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T05:18:35+00:00",
+  "generated_utc": "2026-12-15T06:13:01+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,16 +44,16 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 2.5,
       "poc": 3631.25,
-      "vah": 3657.5,
-      "val": 3595.0,
+      "vah": 3647.5,
+      "val": 3590.0,
       "high": 3661.889893,
       "low": 3572.330078,
-      "va_width": 62.5,
-      "va_share": 0.7202,
-      "total": 168.0,
+      "va_width": 57.5,
+      "va_share": 0.7065,
+      "total": 184.0,
       "shape": "B",
       "hvn": [
-        3578.75,
+        3581.25,
         3631.25
       ],
       "lvn": [
@@ -64,15 +64,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-15",
-    "last_close": 3587.85,
+    "last_close": 3606.93,
     "position": {
       "pos": "above",
-      "d_poc": 36.6001,
-      "d_vah": 25.3501,
-      "d_val": 92.8501,
-      "d_poc_atr": 0.3317,
-      "d_vah_atr": 0.2297,
-      "d_val_atr": 0.8415
+      "d_poc": 55.6799,
+      "d_vah": 44.4299,
+      "d_val": 111.9299,
+      "d_poc_atr": 0.5046,
+      "d_vah_atr": 0.4026,
+      "d_val_atr": 1.0144
     },
     "acceptance": {
       "side": "above",
@@ -236,16 +236,16 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 2.5,
       "poc": 3631.25,
-      "vah": 3657.5,
-      "val": 3595.0,
+      "vah": 3647.5,
+      "val": 3590.0,
       "high": 3661.889893,
       "low": 3572.330078,
-      "va_width": 62.5,
-      "va_share": 0.7202,
-      "total": 168.0,
+      "va_width": 57.5,
+      "va_share": 0.7065,
+      "total": 184.0,
       "shape": "B",
       "hvn": [
-        3578.75,
+        3581.25,
         3631.25
       ],
       "lvn": [
