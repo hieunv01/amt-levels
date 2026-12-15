@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T16:00:38+00:00",
+  "generated_utc": "2026-12-15T16:18:04+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,12 +44,12 @@
       "row_size": 2.0,
       "poc": 8241.0,
       "vah": 8278.0,
-      "val": 8176.0,
+      "val": 8172.0,
       "high": 8277.519531,
-      "low": 8109.029785,
-      "va_width": 102.0,
-      "va_share": 0.7121,
-      "total": 323.0,
+      "low": 8102.02002,
+      "va_width": 106.0,
+      "va_share": 0.7325,
+      "total": 329.0,
       "shape": "B",
       "hvn": [
         8167.0,
@@ -59,19 +59,19 @@
         8215.0
       ],
       "high_quality": "excess",
-      "low_quality": "excess",
+      "low_quality": "poor",
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 8116.77,
+    "last_close": 8104.73,
     "position": {
       "pos": "below",
-      "d_poc": -230.23,
-      "d_vah": -291.23,
-      "d_val": -189.23,
-      "d_poc_atr": -2.4719,
-      "d_vah_atr": -3.1268,
-      "d_val_atr": -2.0317
+      "d_poc": -242.27,
+      "d_vah": -303.27,
+      "d_val": -201.27,
+      "d_poc_atr": -2.5873,
+      "d_vah_atr": -3.2387,
+      "d_val_atr": -2.1494
     },
     "acceptance": {
       "side": "below",
@@ -79,7 +79,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 93.1393
+    "atr": 93.64
   },
   "profiles": [
     {
@@ -236,12 +236,12 @@
       "row_size": 2.0,
       "poc": 8241.0,
       "vah": 8278.0,
-      "val": 8176.0,
+      "val": 8172.0,
       "high": 8277.519531,
-      "low": 8109.029785,
-      "va_width": 102.0,
-      "va_share": 0.7121,
-      "total": 323.0,
+      "low": 8102.02002,
+      "va_width": 106.0,
+      "va_share": 0.7325,
+      "total": 329.0,
       "shape": "B",
       "hvn": [
         8167.0,
@@ -251,7 +251,7 @@
         8215.0
       ],
       "high_quality": "excess",
-      "low_quality": "excess",
+      "low_quality": "poor",
       "migration": "lower"
     }
   ]
