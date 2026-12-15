@@ -179,7 +179,8 @@ def plot_h4_image(symbol: str, result: dict, week_profs, week_shift: float, out:
         plot_h4(block, weeks, ref=done[-1] if done else None, mfi=result.get("mfi_h4"),
                 path=str(out / f"{symbol}_h4.png"),
                 title=f"{symbol} ({p.get('cfd')})  H4  |  value area tuần  |  {block['source']}  |  "
-                      f"đến {block['bars'][-1]['t']} ({block['tz']})")
+                      + (f"nến 1h cuối {block['forming']['last']} ({block['tz']}), nến H4 cuối đang chạy"
+                       if block.get("forming") else f"đến {block['bars'][-1]['t']} ({block['tz']})"))
     except Exception as e:  # a failed image must not drop the candles
         block["error"] = f"plot: {e}"
 
@@ -332,7 +333,7 @@ def run_mfi(symbol: str, data_dir: Path, out: Path) -> dict:
     return block
 
 
-_BAR = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"o": [^\n]*\n(?:\s+"[hlcv]": [^\n]*\n){4}\s+\}')
+_BAR = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"o": [^\n]*\n(?:\s+"[hlcv]": [^\n]*\n){4}(?:\s+"last": [^\n]*\n)?\s+\}')
 
 
 _POINT = re.compile(r'\{\n(?:\s+"t": "[^"\n]*",\n)?\s+"d": "[^"\n]*",\n\s+"mfi": [^\n]*\n\s+"c": [^\n]*\n(?:\s+"v": [^\n]*\n)?(?:\s+"(?:p|confirm_d|confirm_t)": [^\n]*\n)*\s+\}')

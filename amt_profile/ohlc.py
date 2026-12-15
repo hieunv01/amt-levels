@@ -134,16 +134,32 @@ def h4_closed(h4: pd.DataFrame, tz: str, close_tz: str, close: str, now: Optiona
 def ohlc_h4_block(bars: pd.DataFrame, source: str, levels_in: str, tz: str, roll_hour: float,
                   close_tz: str, close: str, shift: float = 0.0, n: int = N_H4,
                   now: Optional[datetime] = None, src_tz: str = "UTC") -> dict:
-    """``ohlc_h4`` block: last ``n`` finished H4 candles, ``t`` = bucket start in exchange time ``tz``."""
+    """``ohlc_h4`` block: last ``n`` finished H4 candles, ``t`` = bucket start in exchange time ``tz``.
+
+    ``forming``: the H4 candle still in progress (the last bucket, if not finished), same fields plus
+    ``last`` = start of the newest source bar in it (exchange time ``tz``); ``None`` when every bucket is
+    closed. It is only for drawing: ``bars`` (and MFI / divergence) never include it.
+    """
+    from .periods import to_local
+
     h4 = h4_bars(bars, tz, roll_hour, src_tz)
-    h4 = h4[h4_closed(h4, tz, close_tz, close, now=now)].tail(n)
-    out = []
-    for ts, r in h4.iterrows():
-        o, h, l, c = (float(r[k]) + shift for k in ("open", "high", "low", "close"))
-        h, l = max(h, o, c), min(l, o, c)
-        out.append({"t": f"{pd.Timestamp(ts):%Y-%m-%d %H:%M}", "d": str(pd.Timestamp(r["date"]).date()),
-                    "o": _num(o), "h": _num(h), "l": _num(l), "c": _num(c), "v": _vol(r.get("volume"))})
-    return {"timeframe": "H4", "tz": tz, "source": source, "levels_in": levels_in, "bars": out}
+    closed = h4_closed(h4, tz, close_tz, close, now=now)
+    forming = None
+    if len(h4) and not closed[-1]:
+        ts, r = h4.index[-1], h4.iloc[-1]
+        b = bars.dropna(subset=["open", "high", "low", "close"])
+        last = to_local(b.index[-1:], tz, src_tz).tz_localize(None)[0]
+        forming = dict(_h4_row(ts, r, shift), last=f"{pd.Timestamp(last):%Y-%m-%d %H:%M}")
+    out = [_h4_row(ts, r, shift) for ts, r in h4[closed].tail(n).iterrows()]
+    return {"timeframe": "H4", "tz": tz, "source": source, "levels_in": levels_in, "bars": out,
+            "forming": forming}
+
+
+def _h4_row(ts, r, shift: float) -> dict:
+    o, h, l, c = (float(r[k]) + shift for k in ("open", "high", "low", "close"))
+    h, l = max(h, o, c), min(l, o, c)
+    return {"t": f"{pd.Timestamp(ts):%Y-%m-%d %H:%M}", "d": str(pd.Timestamp(r["date"]).date()),
+            "o": _num(o), "h": _num(h), "l": _num(l), "c": _num(c), "v": _vol(r.get("volume"))}
 
 
 def ohlc_h4_problems(block: dict, n: int = N_H4) -> list[str]:
@@ -170,4 +186,15 @@ def ohlc_h4_problems(block: dict, n: int = N_H4) -> list[str]:
         if prev is not None and (b["t"] <= prev[0] or b["d"] < prev[1]):
             errs.append(f"{b['t']}: times not increasing")
         prev = (b["t"], b["d"])
+    f = block.get("forming")
+    if f:
+        miss = [k for k in H4_FIELDS + ("last",) if k not in f]
+        if miss:
+            errs.append(f"forming: missing {miss}")
+        elif any(f[k] is None or not np.isfinite(f[k]) for k in "ohlc"):
+            errs.append("forming: null price")
+        elif f["h"] < max(f["o"], f["c"]) or f["l"] > min(f["o"], f["c"]):
+            errs.append("forming: h/l outside o/c")
+        elif prev is not None and f["t"] <= prev[0]:
+            errs.append("forming: not after the last closed bar")
     return errs
