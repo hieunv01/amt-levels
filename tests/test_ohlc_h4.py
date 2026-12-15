@@ -99,6 +99,20 @@ def test_plot_h4_draws_forming_candle():
     assert len(plot_h4(dict(b, forming=None)).axes[0].patches) == n
 
 
+def test_plot_h4_price_label_does_not_overlap_val():
+    from amt_profile.plot import LABEL_GAP, plot_h4
+    b = ohlc_h4_block(cme_hourly(days=10), "x", "futures", "America/Chicago", 17, "America/Chicago", "16:00", now=SUN)
+    last = b["bars"][-1]["c"]
+    ref = {"start": b["bars"][-12]["d"], "val": last + 0.5, "poc": last + 30, "vah": last + 60}   # price right at VAL
+    fig = plot_h4(b, ref=ref)
+    ax = fig.axes[0]
+    texts = {t.get_text(): t.xyann[1] for t in ax.texts}
+    price, val = texts[f"{last:,.2f}"], texts[f"VAL {ref['val']:,.2f}"]
+    lo, hi = ax.get_ylim()
+    assert abs(price - val) >= (hi - lo) / 1.08 * LABEL_GAP * 0.99   # pushed apart (ylim adds 4% pad each side)
+    assert price < val                                               # order kept: price below VAL
+
+
 def test_problems_detected():
     b = ohlc_h4_block(cme_hourly(days=3), "x", "futures", "America/Chicago", 17, "America/Chicago", "16:00", now=SUN)
     x = b["bars"]
