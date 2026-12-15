@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-14T09:59:50+00:00",
+  "generated_utc": "2026-12-15T02:10:19+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -44,7 +44,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-14 00:00:00",
+      "end": "2026-12-15 00:00:00",
       "row_size": 19.54,
       "poc": 22441.69,
       "vah": 22607.78,
@@ -52,8 +52,8 @@
       "high": 22805.429688,
       "low": 21892.990234,
       "va_width": 371.26,
-      "va_share": 0.7447,
-      "total": 380.0,
+      "va_share": 0.7275,
+      "total": 389.0,
       "shape": "D",
       "hvn": [
         22461.23
@@ -63,16 +63,16 @@
       "low_quality": "excess",
       "migration": "inside"
     },
-    "last_date": "2026-12-14",
-    "last_close": 22332.37,
+    "last_date": "2026-12-15",
+    "last_close": 22034.92,
     "position": {
       "pos": "inside",
-      "d_poc": -50.7009,
-      "d_vah": -1623.6709,
-      "d_val": 428.0291,
-      "d_poc_atr": -0.1394,
-      "d_vah_atr": -4.4632,
-      "d_val_atr": 1.1766
+      "d_poc": -348.1501,
+      "d_vah": -1921.1201,
+      "d_val": 130.5799,
+      "d_poc_atr": -1.0116,
+      "d_vah_atr": -5.5823,
+      "d_val_atr": 0.3794
     },
     "acceptance": {
       "side": null,
@@ -80,7 +80,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 363.787
+    "atr": 344.1448
   },
   "profiles": [
     {
@@ -232,7 +232,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-14 00:00:00",
+      "end": "2026-12-15 00:00:00",
       "row_size": 19.54,
       "poc": 22441.69,
       "vah": 22607.78,
@@ -240,8 +240,8 @@
       "high": 22805.429688,
       "low": 21892.990234,
       "va_width": 371.26,
-      "va_share": 0.7447,
-      "total": 380.0,
+      "va_share": 0.7275,
+      "total": 389.0,
       "shape": "D",
       "hvn": [
         22461.23

@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-14T09:59:35+00:00",
+  "generated_utc": "2026-12-15T02:10:09+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -46,20 +46,18 @@
       "row_size": 2.0,
       "poc": 6211.0,
       "vah": 6244.0,
-      "val": 6126.0,
+      "val": 6114.0,
       "high": 6246.339844,
       "low": 5956.319824,
-      "va_width": 118.0,
-      "va_share": 0.7153,
-      "total": 945.0,
+      "va_width": 130.0,
+      "va_share": 0.7098,
+      "total": 1013.0,
       "shape": "B",
       "hvn": [
-        6023.0,
-        6123.0,
+        6095.0,
         6211.0
       ],
       "lvn": [
-        6073.0,
         6147.0
       ],
       "high_quality": "normal",
@@ -67,15 +65,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-14",
-    "last_close": 6104.01,
+    "last_close": 6089.11,
     "position": {
       "pos": "inside",
-      "d_poc": -44.9902,
-      "d_vah": -213.9902,
-      "d_val": 112.0098,
-      "d_poc_atr": -0.55,
-      "d_vah_atr": -2.6161,
-      "d_val_atr": 1.3694
+      "d_poc": -59.8901,
+      "d_vah": -228.8901,
+      "d_val": 97.1099,
+      "d_poc_atr": -0.7319,
+      "d_vah_atr": -2.7973,
+      "d_val_atr": 1.1868
     },
     "acceptance": {
       "side": null,
@@ -83,7 +81,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 81.7965
+    "atr": 81.8265
   },
   "profiles": [
     {
@@ -223,20 +221,18 @@
       "row_size": 2.0,
       "poc": 6211.0,
       "vah": 6244.0,
-      "val": 6126.0,
+      "val": 6114.0,
       "high": 6246.339844,
       "low": 5956.319824,
-      "va_width": 118.0,
-      "va_share": 0.7153,
-      "total": 945.0,
+      "va_width": 130.0,
+      "va_share": 0.7098,
+      "total": 1013.0,
       "shape": "B",
       "hvn": [
-        6023.0,
-        6123.0,
+        6095.0,
         6211.0
       ],
       "lvn": [
-        6073.0,
         6147.0
       ],
       "high_quality": "normal",
