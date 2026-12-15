@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T02:10:26+00:00",
+  "generated_utc": "2026-12-15T03:18:38+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -48,12 +48,12 @@
       "row_size": 9.77,
       "poc": 7518.015,
       "vah": 7581.52,
-      "val": 7454.51,
+      "val": 7474.05,
       "high": 7678.620117,
       "low": 7401.680176,
-      "va_width": 127.01,
-      "va_share": 0.7636,
-      "total": 313.0,
+      "va_width": 107.47,
+      "va_share": 0.7003,
+      "total": 317.0,
       "shape": "D",
       "hvn": [
         7508.245
@@ -64,15 +64,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 7520.61,
+    "last_close": 7509.98,
     "position": {
       "pos": "below",
-      "d_poc": -407.7451,
-      "d_vah": -871.8201,
-      "d_val": -109.7601,
-      "d_poc_atr": -3.4624,
-      "d_vah_atr": -7.4032,
-      "d_val_atr": -0.932
+      "d_poc": -418.375,
+      "d_vah": -882.45,
+      "d_val": -120.39,
+      "d_poc_atr": -3.5488,
+      "d_vah_atr": -7.4853,
+      "d_val_atr": -1.0212
     },
     "acceptance": {
       "side": "below",
@@ -80,7 +80,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 117.7629
+    "atr": 117.8908
   },
   "profiles": [
     {
@@ -91,23 +91,23 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 9.77,
       "poc": 8358.235,
-      "vah": 8480.36,
-      "val": 7767.15,
+      "vah": 8460.82,
+      "val": 7786.69,
       "high": 8701.790039,
       "low": 7586.0,
-      "va_width": 713.21,
-      "va_share": 0.7084,
-      "total": 823.0,
+      "va_width": 674.13,
+      "va_share": 0.7124,
+      "total": 932.0,
       "shape": "B",
       "hvn": [
         7781.805,
-        8104.215,
+        8055.365,
         8358.235,
         8602.485
       ],
       "lvn": [
         7918.585,
-        8192.145,
+        8172.605,
         8475.475
       ],
       "high_quality": "excess",
@@ -235,12 +235,12 @@
       "row_size": 9.77,
       "poc": 7518.015,
       "vah": 7581.52,
-      "val": 7454.51,
+      "val": 7474.05,
       "high": 7678.620117,
       "low": 7401.680176,
-      "va_width": 127.01,
-      "va_share": 0.7636,
-      "total": 313.0,
+      "va_width": 107.47,
+      "va_share": 0.7003,
+      "total": 317.0,
       "shape": "D",
       "hvn": [
         7508.245
