@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T03:18:38+00:00",
+  "generated_utc": "2026-12-15T03:33:29+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -64,15 +64,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 7509.98,
+    "last_close": 7521.08,
     "position": {
       "pos": "below",
-      "d_poc": -418.375,
-      "d_vah": -882.45,
-      "d_val": -120.39,
-      "d_poc_atr": -3.5488,
-      "d_vah_atr": -7.4853,
-      "d_val_atr": -1.0212
+      "d_poc": -407.2749,
+      "d_vah": -871.3499,
+      "d_val": -109.2899,
+      "d_poc_atr": -3.4538,
+      "d_vah_atr": -7.3893,
+      "d_val_atr": -0.9268
     },
     "acceptance": {
       "side": "below",
@@ -80,7 +80,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 117.8908
+    "atr": 117.9201
   },
   "profiles": [
     {
