@@ -90,7 +90,11 @@ def test_plot_h4_draws_forming_candle():
     ax, axv = fig.axes[0], fig.axes[1]
     assert ax.get_xlim()[1] == n + 1.5                      # room for the forming candle at x = n
     assert len(ax.patches) == n + 1 and len(axv.patches) == n + 1
-    assert any(t.get_text().startswith("đang chạy") for t in ax.texts)
+    lab = next(t for t in ax.texts if t.get_text().startswith("đang chạy"))
+    near = b["bars"][-9:] + [b["forming"]]
+    y, (y0, y1) = lab.xyann[1], ax.get_ylim()
+    assert y0 < y < y1                                              # inside the axes
+    assert y > max(x["h"] for x in near) or y < min(x["l"] for x in near)   # clear of the candles it spans
     assert any(t.get_text() == f"{b['forming']['c']:,.2f}" for t in ax.texts)   # last price = forming close
     assert len(plot_h4(dict(b, forming=None)).axes[0].patches) == n
 

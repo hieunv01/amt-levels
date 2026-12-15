@@ -115,6 +115,7 @@ def plot_mfi(block: dict, title: str = "", path: Optional[str] = None):
     return fig
 
 
+FORMING_CLEAR = 9   # closed candles left of the forming one that its label spans (kept clear of)
 UP_COLOR = "#2f9e6e"
 DOWN_COLOR = PRICE_COLOR
 DIV_COLOR = {"bearish": DOWN_COLOR, "bullish": UP_COLOR}
@@ -224,8 +225,18 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
         ax.vlines(xf, fm["l"], fm["h"], color=fcol, lw=0.8, ls=(0, (2, 1.5)))
         ax.bar(xf, max(abs(fm["c"] - fm["o"]), body.min()), bottom=min(fm["o"], fm["c"]), width=0.65,
                facecolor=fcol, alpha=0.4, edgecolor=fcol, lw=1.0, ls="--")
-        ax.annotate(f"đang chạy\n(1h cuối {fm['last'][-5:]})", xy=(xf, fm["h"]), xytext=(0, 6),
-                    textcoords="offset points", fontsize=7.5, ha="center", va="bottom", color="#666")
+        # label right-aligned on the forming candle, above or below the candles it spans (the side
+        # closer to the forming candle), with a thin leader line to it: never over candles or the
+        # right-edge price / VAH / POC / VAL labels
+        span = np.nanmax(np.r_[h, fm["h"]]) - np.nanmin(np.r_[l, fm["l"]])
+        up_y = max(np.nanmax(h[-FORMING_CLEAR:]), fm["h"]) + span * 0.03
+        dn_y = min(np.nanmin(l[-FORMING_CLEAR:]), fm["l"]) - span * 0.03
+        above = up_y - fm["h"] <= fm["l"] - dn_y
+        label_y = up_y if above else dn_y
+        ax.annotate(f"đang chạy (1h cuối {fm['last'][-5:]})", xy=(xf, fm["h"] if above else fm["l"]),
+                    xytext=(xf + 0.3, label_y), textcoords="data", fontsize=7.5, ha="right",
+                    va="bottom" if above else "top", color="#666",
+                    arrowprops=dict(arrowstyle="-", lw=0.6, color="#999", shrinkA=0, shrinkB=2))
 
     # week separators and one date label per trading week
     wk = days.to_period("W-SUN")
@@ -248,8 +259,8 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
         axv.set_title(f"Volume H4: {vol_src}", fontsize=8.5, loc="left")
 
     lo, hi = np.nanmin(l), np.nanmax(h)
-    if fm:
-        lo, hi = min(lo, fm["l"]), max(hi, fm["h"])
+    if fm:  # room for the "đang chạy" label (one line of text beyond label_y)
+        lo, hi = min(lo, fm["l"], label_y - span * 0.05), max(hi, fm["h"], label_y + span * 0.05)
     if ref and ref.get("vah") is not None:
         lo, hi = min(lo, ref["val"]), max(hi, ref["vah"])
         x0 = len(bars) - 0.5
