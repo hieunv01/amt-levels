@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T08:37:02+00:00",
+  "generated_utc": "2026-12-15T08:58:33+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,16 +45,16 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 10.0,
       "poc": 19525.0,
-      "vah": 19670.0,
+      "vah": 19690.0,
       "val": 19340.0,
       "high": 19767.599609,
       "low": 18810.099609,
-      "va_width": 330.0,
-      "va_share": 0.7038,
-      "total": 665.0,
+      "va_width": 350.0,
+      "va_share": 0.7104,
+      "total": 670.0,
       "shape": "B",
       "hvn": [
-        19065.0,
+        19045.0,
         19515.0
       ],
       "lvn": [
@@ -65,15 +65,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-15",
-    "last_close": 18996.8,
+    "last_close": 19025.6,
     "position": {
       "pos": "below",
-      "d_poc": -998.1992,
-      "d_vah": -1083.1992,
-      "d_val": -33.1992,
-      "d_poc_atr": -4.0069,
-      "d_vah_atr": -4.3481,
-      "d_val_atr": -0.1333
+      "d_poc": -969.4004,
+      "d_vah": -1054.4004,
+      "d_val": -4.4004,
+      "d_poc_atr": -3.8913,
+      "d_vah_atr": -4.2325,
+      "d_val_atr": -0.0177
     },
     "acceptance": {
       "side": "below",
@@ -222,16 +222,16 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 10.0,
       "poc": 19525.0,
-      "vah": 19670.0,
+      "vah": 19690.0,
       "val": 19340.0,
       "high": 19767.599609,
       "low": 18810.099609,
-      "va_width": 330.0,
-      "va_share": 0.7038,
-      "total": 665.0,
+      "va_width": 350.0,
+      "va_share": 0.7104,
+      "total": 670.0,
       "shape": "B",
       "hvn": [
-        19065.0,
+        19045.0,
         19515.0
       ],
       "lvn": [

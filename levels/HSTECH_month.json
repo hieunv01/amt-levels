@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T08:37:17+00:00",
+  "generated_utc": "2026-12-15T08:58:51+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -64,15 +64,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-15",
-    "last_close": 3595.74,
+    "last_close": 3596.52,
     "position": {
       "pos": "inside",
-      "d_poc": 124.9475,
-      "d_vah": -336.685,
-      "d_val": 195.78,
-      "d_poc_atr": 1.1323,
-      "d_vah_atr": -3.0512,
-      "d_val_atr": 1.7743
+      "d_poc": 125.7275,
+      "d_vah": -335.905,
+      "d_val": 196.56,
+      "d_poc_atr": 1.1394,
+      "d_vah_atr": -3.0442,
+      "d_val_atr": 1.7813
     },
     "acceptance": {
       "side": null,
