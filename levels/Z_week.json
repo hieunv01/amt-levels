@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T15:19:28+00:00",
+  "generated_utc": "2026-12-15T16:00:46+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,12 +44,12 @@
       "row_size": 5.0,
       "poc": 10792.5,
       "vah": 10825.0,
-      "val": 10700.0,
+      "val": 10680.0,
       "high": 10823.179688,
-      "low": 10635.160156,
-      "va_width": 125.0,
-      "va_share": 0.7097,
-      "total": 155.0,
+      "low": 10607.480469,
+      "va_width": 145.0,
+      "va_share": 0.7455,
+      "total": 165.0,
       "shape": "B",
       "hvn": [
         10677.5,
@@ -59,19 +59,19 @@
         10712.5
       ],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 10654.86,
+    "last_close": 10608.87,
     "position": {
       "pos": "below",
-      "d_poc": -312.6396,
-      "d_vah": -375.1396,
-      "d_val": -240.1396,
-      "d_poc_atr": -2.7936,
-      "d_vah_atr": -3.352,
-      "d_val_atr": -2.1457
+      "d_poc": -358.6299,
+      "d_vah": -421.1299,
+      "d_val": -286.1299,
+      "d_poc_atr": -3.1489,
+      "d_vah_atr": -3.6976,
+      "d_val_atr": -2.5123
     },
     "acceptance": {
       "side": "below",
@@ -79,7 +79,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 111.9142
+    "atr": 113.8913
   },
   "profiles": [
     {
@@ -238,12 +238,12 @@
       "row_size": 5.0,
       "poc": 10792.5,
       "vah": 10825.0,
-      "val": 10700.0,
+      "val": 10680.0,
       "high": 10823.179688,
-      "low": 10635.160156,
-      "va_width": 125.0,
-      "va_share": 0.7097,
-      "total": 155.0,
+      "low": 10607.480469,
+      "va_width": 145.0,
+      "va_share": 0.7455,
+      "total": 165.0,
       "shape": "B",
       "hvn": [
         10677.5,
@@ -253,7 +253,7 @@
         10712.5
       ],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "lower"
     }
   ]

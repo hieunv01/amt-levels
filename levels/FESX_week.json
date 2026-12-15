@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T15:19:11+00:00",
+  "generated_utc": "2026-12-15T16:00:35+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,12 +44,12 @@
       "row_size": 2.0,
       "poc": 6085.0,
       "vah": 6110.0,
-      "val": 6036.0,
+      "val": 6032.0,
       "high": 6109.419922,
-      "low": 6010.160156,
-      "va_width": 74.0,
-      "va_share": 0.7276,
-      "total": 268.0,
+      "low": 6004.509766,
+      "va_width": 78.0,
+      "va_share": 0.75,
+      "total": 280.0,
       "shape": "B",
       "hvn": [
         6033.0,
@@ -61,19 +61,19 @@
         6069.0
       ],
       "high_quality": "poor",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 6021.95,
+    "last_close": 6007.31,
     "position": {
       "pos": "below",
-      "d_poc": -163.0498,
-      "d_vah": -224.0498,
-      "d_val": -106.0498,
-      "d_poc_atr": -2.1094,
-      "d_vah_atr": -2.8985,
-      "d_val_atr": -1.372
+      "d_poc": -177.6899,
+      "d_vah": -238.6899,
+      "d_val": -120.6899,
+      "d_poc_atr": -2.2868,
+      "d_vah_atr": -3.0719,
+      "d_val_atr": -1.5533
     },
     "acceptance": {
       "side": "below",
@@ -81,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 77.2979
+    "atr": 77.7015
   },
   "profiles": [
     {
@@ -231,12 +231,12 @@
       "row_size": 2.0,
       "poc": 6085.0,
       "vah": 6110.0,
-      "val": 6036.0,
+      "val": 6032.0,
       "high": 6109.419922,
-      "low": 6010.160156,
-      "va_width": 74.0,
-      "va_share": 0.7276,
-      "total": 268.0,
+      "low": 6004.509766,
+      "va_width": 78.0,
+      "va_share": 0.75,
+      "total": 280.0,
       "shape": "B",
       "hvn": [
         6033.0,
@@ -248,7 +248,7 @@
         6069.0
       ],
       "high_quality": "poor",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "migration": "lower"
     }
   ]
