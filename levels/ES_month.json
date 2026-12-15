@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:ES=F",
   "kind": "volume",
-  "generated_utc": "2026-12-15T19:17:58+00:00",
+  "generated_utc": "2026-12-15T21:30:51+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -48,12 +48,12 @@
       "row_size": 5.0,
       "poc": 7412.5,
       "vah": 7435.0,
-      "val": 7110.0,
+      "val": 7100.0,
       "high": 7438.25,
-      "low": 6984.5,
-      "va_width": 325.0,
-      "va_share": 0.7039,
-      "total": 18744189.0,
+      "low": 6957.5,
+      "va_width": 335.0,
+      "va_share": 0.7206,
+      "total": 19319379.0,
       "shape": "B",
       "hvn": [
         7092.5,
@@ -65,20 +65,20 @@
         7357.5
       ],
       "high_quality": "poor",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 7222.5,
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 6995.0,
+    "last_close": 6966.75,
     "position": {
       "pos": "below",
-      "d_poc": -357.5,
-      "d_vah": -680.0,
-      "d_val": -265.0,
-      "d_poc_atr": -2.9624,
-      "d_vah_atr": -5.6348,
-      "d_val_atr": -2.1959
+      "d_poc": -385.75,
+      "d_vah": -708.25,
+      "d_val": -293.25,
+      "d_poc_atr": -3.1462,
+      "d_vah_atr": -5.7766,
+      "d_val_atr": -2.3918
     },
     "acceptance": {
       "side": "below",
@@ -86,7 +86,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 120.6786
+    "atr": 122.6071
   },
   "profiles": [
     {
@@ -237,12 +237,12 @@
       "row_size": 5.0,
       "poc": 7412.5,
       "vah": 7435.0,
-      "val": 7110.0,
+      "val": 7100.0,
       "high": 7438.25,
-      "low": 6984.5,
-      "va_width": 325.0,
-      "va_share": 0.7039,
-      "total": 18744189.0,
+      "low": 6957.5,
+      "va_width": 335.0,
+      "va_share": 0.7206,
+      "total": 19319379.0,
       "shape": "B",
       "hvn": [
         7092.5,
@@ -254,7 +254,7 @@
         7357.5
       ],
       "high_quality": "poor",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 7222.5,
       "migration": "overlap_lower"
     }
