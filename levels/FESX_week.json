@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T08:58:27+00:00",
+  "generated_utc": "2026-12-15T11:18:39+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,32 +43,35 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 2.0,
       "poc": 6085.0,
-      "vah": 6102.0,
-      "val": 6080.0,
+      "vah": 6110.0,
+      "val": 6072.0,
       "high": 6109.419922,
-      "low": 6049.100098,
-      "va_width": 22.0,
-      "va_share": 0.7405,
-      "total": 158.0,
-      "shape": "D",
+      "low": 6018.22998,
+      "va_width": 38.0,
+      "va_share": 0.7065,
+      "total": 201.0,
+      "shape": "B",
       "hvn": [
+        6053.0,
         6093.0
       ],
-      "lvn": [],
+      "lvn": [
+        6069.0
+      ],
       "high_quality": "poor",
       "low_quality": "excess",
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 6056.97,
+    "last_close": 6036.1,
     "position": {
       "pos": "below",
-      "d_poc": -128.0298,
-      "d_vah": -189.0298,
-      "d_val": -71.0298,
-      "d_poc_atr": -1.7181,
-      "d_vah_atr": -2.5368,
-      "d_val_atr": -0.9532
+      "d_poc": -148.8999,
+      "d_vah": -209.8999,
+      "d_val": -91.8999,
+      "d_poc_atr": -1.9408,
+      "d_vah_atr": -2.7359,
+      "d_val_atr": -1.1978
     },
     "acceptance": {
       "side": "below",
@@ -76,7 +79,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 74.5164
+    "atr": 76.7214
   },
   "profiles": [
     {
@@ -225,18 +228,21 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 2.0,
       "poc": 6085.0,
-      "vah": 6102.0,
-      "val": 6080.0,
+      "vah": 6110.0,
+      "val": 6072.0,
       "high": 6109.419922,
-      "low": 6049.100098,
-      "va_width": 22.0,
-      "va_share": 0.7405,
-      "total": 158.0,
-      "shape": "D",
+      "low": 6018.22998,
+      "va_width": 38.0,
+      "va_share": 0.7065,
+      "total": 201.0,
+      "shape": "B",
       "hvn": [
+        6053.0,
         6093.0
       ],
-      "lvn": [],
+      "lvn": [
+        6069.0
+      ],
       "high_quality": "poor",
       "low_quality": "excess",
       "migration": "lower"

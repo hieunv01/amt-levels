@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T08:58:37+00:00",
+  "generated_utc": "2026-12-15T11:18:48+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,14 +43,14 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 5.0,
       "poc": 10792.5,
-      "vah": 10815.0,
-      "val": 10780.0,
+      "vah": 10825.0,
+      "val": 10750.0,
       "high": 10823.179688,
-      "low": 10736.129883,
-      "va_width": 35.0,
-      "va_share": 0.764,
-      "total": 89.0,
-      "shape": "D",
+      "low": 10682.05957,
+      "va_width": 75.0,
+      "va_share": 0.75,
+      "total": 116.0,
+      "shape": "P",
       "hvn": [
         10792.5
       ],
@@ -60,15 +60,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 10747.49,
+    "last_close": 10698.52,
     "position": {
       "pos": "below",
-      "d_poc": -220.0098,
-      "d_vah": -282.5098,
-      "d_val": -147.5098,
-      "d_poc_atr": -2.1013,
-      "d_vah_atr": -2.6982,
-      "d_val_atr": -1.4089
+      "d_poc": -268.9805,
+      "d_vah": -331.4805,
+      "d_val": -196.4805,
+      "d_poc_atr": -2.4776,
+      "d_vah_atr": -3.0533,
+      "d_val_atr": -1.8098
     },
     "acceptance": {
       "side": "below",
@@ -76,7 +76,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 104.7021
+    "atr": 108.5642
   },
   "profiles": [
     {
@@ -234,14 +234,14 @@
       "end": "2026-12-15 00:00:00",
       "row_size": 5.0,
       "poc": 10792.5,
-      "vah": 10815.0,
-      "val": 10780.0,
+      "vah": 10825.0,
+      "val": 10750.0,
       "high": 10823.179688,
-      "low": 10736.129883,
-      "va_width": 35.0,
-      "va_share": 0.764,
-      "total": 89.0,
-      "shape": "D",
+      "low": 10682.05957,
+      "va_width": 75.0,
+      "va_share": 0.75,
+      "total": 116.0,
+      "shape": "P",
       "hvn": [
         10792.5
       ],

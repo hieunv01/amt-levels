@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-15T08:58:25+00:00",
+  "generated_utc": "2026-12-15T11:18:37+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,31 +44,31 @@
       "row_size": 10.0,
       "poc": 25405.0,
       "vah": 25450.0,
-      "val": 25340.0,
+      "val": 25300.0,
       "high": 25470.699219,
-      "low": 25274.050781,
-      "va_width": 110.0,
-      "va_share": 0.7114,
-      "total": 149.0,
+      "low": 25148.900391,
+      "va_width": 150.0,
+      "va_share": 0.7354,
+      "total": 189.0,
       "shape": "P",
       "hvn": [
         25405.0
       ],
       "lvn": [],
       "high_quality": "normal",
-      "low_quality": "poor",
+      "low_quality": "excess",
       "migration": "lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 25317.17,
+    "last_close": 25214.84,
     "position": {
       "pos": "below",
-      "d_poc": -497.8301,
-      "d_vah": -742.8301,
-      "d_val": -392.8301,
-      "d_poc_atr": -1.6102,
-      "d_vah_atr": -2.4027,
-      "d_val_atr": -1.2706
+      "d_poc": -600.1602,
+      "d_vah": -845.1602,
+      "d_val": -495.1602,
+      "d_poc_atr": -1.8855,
+      "d_vah_atr": -2.6551,
+      "d_val_atr": -1.5556
     },
     "acceptance": {
       "side": "below",
@@ -76,7 +76,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 309.1664
+    "atr": 318.31
   },
   "profiles": [
     {
@@ -230,19 +230,19 @@
       "row_size": 10.0,
       "poc": 25405.0,
       "vah": 25450.0,
-      "val": 25340.0,
+      "val": 25300.0,
       "high": 25470.699219,
-      "low": 25274.050781,
-      "va_width": 110.0,
-      "va_share": 0.7114,
-      "total": 149.0,
+      "low": 25148.900391,
+      "va_width": 150.0,
+      "va_share": 0.7354,
+      "total": 189.0,
       "shape": "P",
       "hvn": [
         25405.0
       ],
       "lvn": [],
       "high_quality": "normal",
-      "low_quality": "poor",
+      "low_quality": "excess",
       "migration": "lower"
     }
   ]
