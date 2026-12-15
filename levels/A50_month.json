@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:2823.HK",
   "kind": "volume",
-  "generated_utc": "2026-12-15T05:18:32+00:00",
+  "generated_utc": "2026-12-15T06:12:56+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -53,8 +53,8 @@
       "high": 14.76,
       "low": 14.0,
       "va_width": 0.47,
-      "va_share": 0.7085,
-      "total": 34893517.0,
+      "va_share": 0.7048,
+      "total": 35079917.0,
       "shape": "B",
       "hvn": [
         14.265,
@@ -246,8 +246,8 @@
       "high": 14.76,
       "low": 14.0,
       "va_width": 0.47,
-      "va_share": 0.7085,
-      "total": 34893517.0,
+      "va_share": 0.7048,
+      "total": 35079917.0,
       "shape": "B",
       "hvn": [
         14.265,
