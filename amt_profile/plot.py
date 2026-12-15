@@ -156,6 +156,7 @@ def _divergence_lines(ax_price, ax_mfi, xs, ps, ms, kind: str, confirm=None):
                     fontsize=8, ha="center", color=col)
 
 
+MIN_TICK_GAP = 5    # candles between two date labels on the x axis, below which the first one is dropped
 LABEL_GAP = 0.035   # min vertical distance between right-margin labels, as a share of the price range
 
 
@@ -266,7 +267,9 @@ def plot_h4(block: dict, weeks: Sequence[dict] = (), ref: Optional[dict] = None,
     for a in axes:
         for i in first[1:]:
             a.axvline(i - 0.5, color="#d3d1c7", lw=0.8)
-    axes[-1].set_xticks(first, [f"{days[i]:%d/%m}" for i in first])
+    # a partial week at the left edge (a few candles) would put its date right on top of the next one
+    ticks = first[1:] if len(first) > 1 and first[1] - first[0] < MIN_TICK_GAP else first
+    axes[-1].set_xticks(ticks, [f"{days[i]:%d/%m}" for i in ticks])
 
     if has_vol:
         axv.bar(x, np.nan_to_num(vol), width=0.65, color=col, alpha=0.6, lw=0)

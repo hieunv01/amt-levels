@@ -113,6 +113,20 @@ def test_plot_h4_price_label_does_not_overlap_val():
     assert price < val                                               # order kept: price below VAL
 
 
+def test_plot_h4_drops_date_of_partial_first_week():
+    from amt_profile.plot import plot_h4
+    b = ohlc_h4_block(cme_hourly(days=30), "x", "futures", "America/Chicago", 17, "America/Chicago", "16:00", now=SUN)
+    d = pd.to_datetime([x["d"] for x in b["bars"]]).to_period("W-SUN")
+    starts = [i for i in range(1, len(d)) if d[i] != d[i - 1]]
+    k = starts[0] - 2                                   # keep only the last 2 candles of the first week
+    short = dict(b, bars=b["bars"][k:])
+    labels = [t.get_text() for t in plot_h4(short).axes[-1].get_xticklabels()]
+    assert labels[0] == f"{pd.Timestamp(b['bars'][starts[0]]['d']):%d/%m}"      # partial week has no label
+    assert len(labels) == len(starts)
+    full = [t.get_text() for t in plot_h4(dict(b, bars=b["bars"][starts[0]:])).axes[-1].get_xticklabels()]
+    assert full == labels                               # a full first week keeps its label
+
+
 def test_problems_detected():
     b = ohlc_h4_block(cme_hourly(days=3), "x", "futures", "America/Chicago", 17, "America/Chicago", "16:00", now=SUN)
     x = b["bars"]
