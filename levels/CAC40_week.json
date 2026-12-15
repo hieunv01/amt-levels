@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-14T09:59:37+00:00",
+  "generated_utc": "2026-12-15T03:33:04+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -42,33 +42,33 @@
       "start": "2026-12-14 00:00:00",
       "end": "2026-12-14 00:00:00",
       "row_size": 2.0,
-      "poc": 8261.0,
-      "vah": 8270.0,
-      "val": 8240.0,
+      "poc": 8241.0,
+      "vah": 8258.0,
+      "val": 8232.0,
       "high": 8277.519531,
-      "low": 8230.639648,
-      "va_width": 30.0,
-      "va_share": 0.7593,
-      "total": 54.0,
-      "shape": "P",
+      "low": 8226.860352,
+      "va_width": 26.0,
+      "va_share": 0.7602,
+      "total": 171.0,
+      "shape": "b",
       "hvn": [
-        8263.0
+        8241.0
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "migration": "lower"
     },
     "last_date": "2026-12-14",
-    "last_close": 8264.28,
+    "last_close": 8227.88,
     "position": {
       "pos": "below",
-      "d_poc": -82.7197,
-      "d_vah": -143.7197,
-      "d_val": -41.7197,
-      "d_poc_atr": -0.8606,
-      "d_vah_atr": -1.4952,
-      "d_val_atr": -0.434
+      "d_poc": -119.1201,
+      "d_vah": -180.1201,
+      "d_val": -78.1201,
+      "d_poc_atr": -1.2393,
+      "d_vah_atr": -1.8739,
+      "d_val_atr": -0.8127
     },
     "acceptance": {
       "side": "below",
@@ -231,21 +231,21 @@
       "start": "2026-12-14 00:00:00",
       "end": "2026-12-14 00:00:00",
       "row_size": 2.0,
-      "poc": 8261.0,
-      "vah": 8270.0,
-      "val": 8240.0,
+      "poc": 8241.0,
+      "vah": 8258.0,
+      "val": 8232.0,
       "high": 8277.519531,
-      "low": 8230.639648,
-      "va_width": 30.0,
-      "va_share": 0.7593,
-      "total": 54.0,
-      "shape": "P",
+      "low": 8226.860352,
+      "va_width": 26.0,
+      "va_share": 0.7602,
+      "total": 171.0,
+      "shape": "b",
       "hvn": [
-        8263.0
+        8241.0
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "migration": "lower"
     }
   ]
