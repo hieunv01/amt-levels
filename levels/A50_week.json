@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:2823.HK",
   "kind": "volume",
-  "generated_utc": "2026-12-15T03:33:25+00:00",
+  "generated_utc": "2026-12-15T05:18:31+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -42,32 +42,32 @@
       "row_size": 0.01,
       "poc": 14.215,
       "vah": 14.24,
-      "val": 14.17,
+      "val": 14.15,
       "high": 14.3,
-      "low": 14.11,
-      "va_width": 0.07,
-      "va_share": 0.7117,
-      "total": 1250640.0,
+      "low": 14.1,
+      "va_width": 0.09,
+      "va_share": 0.7428,
+      "total": 1279716.0,
       "shape": "D",
       "hvn": [
         14.225
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 14.215,
-      "migration": "inside"
+      "migration": "overlap_lower"
     },
     "last_date": "2026-12-15",
-    "last_close": 14.14,
+    "last_close": 14.13,
     "position": {
       "pos": "below",
-      "d_poc": -0.135,
-      "d_vah": -0.18,
-      "d_val": -0.03,
-      "d_poc_atr": -0.6136,
-      "d_vah_atr": -0.8182,
-      "d_val_atr": -0.1364
+      "d_poc": -0.145,
+      "d_vah": -0.19,
+      "d_val": -0.04,
+      "d_poc_atr": -0.657,
+      "d_vah_atr": -0.8608,
+      "d_val_atr": -0.1812
     },
     "acceptance": {
       "side": "below",
@@ -75,7 +75,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 0.22
+    "atr": 0.2207
   },
   "profiles": [
     {
@@ -223,21 +223,21 @@
       "row_size": 0.01,
       "poc": 14.215,
       "vah": 14.24,
-      "val": 14.17,
+      "val": 14.15,
       "high": 14.3,
-      "low": 14.11,
-      "va_width": 0.07,
-      "va_share": 0.7117,
-      "total": 1250640.0,
+      "low": 14.1,
+      "va_width": 0.09,
+      "va_share": 0.7428,
+      "total": 1279716.0,
       "shape": "D",
       "hvn": [
         14.225
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 14.215,
-      "migration": "inside"
+      "migration": "overlap_lower"
     }
   ]
 }
