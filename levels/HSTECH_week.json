@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T01:21:08+00:00",
+  "generated_utc": "2026-12-16T02:55:42+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -41,47 +41,49 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-14 00:00:00",
-      "end": "2026-12-15 00:00:00",
+      "end": "2026-12-16 00:00:00",
       "row_size": 2.5,
-      "poc": 3631.25,
-      "vah": 3642.5,
-      "val": 3585.0,
+      "poc": 3581.25,
+      "vah": 3637.5,
+      "val": 3575.0,
       "high": 3661.889893,
-      "low": 3572.330078,
-      "va_width": 57.5,
-      "va_share": 0.75,
-      "total": 212.0,
+      "low": 3493.01001,
+      "va_width": 62.5,
+      "va_share": 0.72,
+      "total": 250.0,
       "shape": "B",
       "hvn": [
+        3511.25,
         3583.75,
         3593.75,
         3631.25
       ],
       "lvn": [
+        3551.25,
         3603.75
       ],
       "high_quality": "excess",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "higher"
     },
-    "last_date": "2026-12-15",
-    "last_close": 3596.52,
+    "last_date": "2026-12-16",
+    "last_close": 3522.81,
     "position": {
-      "pos": "above",
-      "d_poc": 45.27,
-      "d_vah": 34.02,
-      "d_val": 101.52,
-      "d_poc_atr": 0.4103,
-      "d_vah_atr": 0.3083,
-      "d_val_atr": 0.92
+      "pos": "inside",
+      "d_poc": -28.4399,
+      "d_vah": -39.6899,
+      "d_val": 27.8101,
+      "d_poc_atr": -0.2633,
+      "d_vah_atr": -0.3675,
+      "d_val_atr": 0.2575
     },
     "acceptance": {
-      "side": "above",
-      "count": 2,
-      "accepted": true
+      "side": null,
+      "count": 0,
+      "accepted": false
     },
-    "failed_auction_today": null,
-    "atr": 110.3443
+    "failed_auction_today": "failed_below",
+    "atr": 107.9993
   },
   "profiles": [
     {
@@ -234,27 +236,29 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-14 00:00:00",
-      "end": "2026-12-15 00:00:00",
+      "end": "2026-12-16 00:00:00",
       "row_size": 2.5,
-      "poc": 3631.25,
-      "vah": 3642.5,
-      "val": 3585.0,
+      "poc": 3581.25,
+      "vah": 3637.5,
+      "val": 3575.0,
       "high": 3661.889893,
-      "low": 3572.330078,
-      "va_width": 57.5,
-      "va_share": 0.75,
-      "total": 212.0,
+      "low": 3493.01001,
+      "va_width": 62.5,
+      "va_share": 0.72,
+      "total": 250.0,
       "shape": "B",
       "hvn": [
+        3511.25,
         3583.75,
         3593.75,
         3631.25
       ],
       "lvn": [
+        3551.25,
         3603.75
       ],
       "high_quality": "excess",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "higher"
     }
   ]
