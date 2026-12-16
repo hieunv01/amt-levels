@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T03:15:44+00:00",
+  "generated_utc": "2026-12-16T05:01:10+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -52,8 +52,8 @@
       "high": 22805.429688,
       "low": 21714.369141,
       "va_width": 449.42,
-      "va_share": 0.7266,
-      "total": 428.0,
+      "va_share": 0.7149,
+      "total": 435.0,
       "shape": "P",
       "hvn": [
         22461.23
@@ -64,22 +64,22 @@
       "migration": "inside"
     },
     "last_date": "2026-12-16",
-    "last_close": 21880.45,
+    "last_close": 21943.49,
     "position": {
-      "pos": "below",
-      "d_poc": -502.6208,
-      "d_vah": -2075.5908,
-      "d_val": -23.8908,
-      "d_poc_atr": -1.511,
-      "d_vah_atr": -6.2395,
-      "d_val_atr": -0.0718
+      "pos": "inside",
+      "d_poc": -439.5798,
+      "d_vah": -2012.5498,
+      "d_val": 39.1502,
+      "d_poc_atr": -1.3214,
+      "d_vah_atr": -6.05,
+      "d_val_atr": 0.1177
     },
     "acceptance": {
-      "side": "below",
-      "count": 1,
+      "side": null,
+      "count": 0,
       "accepted": false
     },
-    "failed_auction_today": null,
+    "failed_auction_today": "failed_below",
     "atr": 332.6519
   },
   "profiles": [
@@ -91,28 +91,28 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 19.54,
       "poc": 25118.67,
-      "vah": 25323.84,
-      "val": 23545.7,
+      "vah": 25441.08,
+      "val": 23467.54,
       "high": 25971.630859,
       "low": 22953.699219,
-      "va_width": 1778.14,
-      "va_share": 0.7095,
-      "total": 1160.0,
+      "va_width": 1973.54,
+      "va_share": 0.7185,
+      "total": 1023.0,
       "shape": "B",
       "hvn": [
         23516.39,
-        24180.75,
+        24141.67,
         25138.21,
         25802.57
       ],
       "lvn": [
         23750.87,
-        24552.01,
+        24669.25,
         25411.77
       ],
       "high_quality": "excess",
       "low_quality": "normal",
-      "migration": "inside"
+      "migration": "overlap_lower"
     },
     {
       "period": "2026-08",
@@ -240,8 +240,8 @@
       "high": 22805.429688,
       "low": 21714.369141,
       "va_width": 449.42,
-      "va_share": 0.7266,
-      "total": 428.0,
+      "va_share": 0.7149,
+      "total": 435.0,
       "shape": "P",
       "hvn": [
         22461.23
