@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T13:20:56+00:00",
+  "generated_utc": "2026-12-16T15:20:57+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,15 +44,15 @@
       "row_size": 10.0,
       "poc": 25405.0,
       "vah": 25470.0,
-      "val": 25140.0,
+      "val": 25080.0,
       "high": 25470.699219,
-      "low": 24914.990234,
-      "va_width": 330.0,
-      "va_share": 0.7172,
-      "total": 343.0,
+      "low": 24798.689453,
+      "va_width": 390.0,
+      "va_share": 0.7087,
+      "total": 381.0,
       "shape": "B",
       "hvn": [
-        25005.0,
+        24985.0,
         25175.0,
         25405.0
       ],
@@ -61,19 +61,19 @@
         25255.0
       ],
       "high_quality": "normal",
-      "low_quality": "poor",
+      "low_quality": "normal",
       "migration": "lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 25024.36,
+    "last_close": 24830.77,
     "position": {
       "pos": "below",
-      "d_poc": -790.6406,
-      "d_vah": -1035.6406,
-      "d_val": -685.6406,
-      "d_poc_atr": -2.6272,
-      "d_vah_atr": -3.4413,
-      "d_val_atr": -2.2783
+      "d_poc": -984.2305,
+      "d_vah": -1229.2305,
+      "d_val": -879.2305,
+      "d_poc_atr": -3.1827,
+      "d_vah_atr": -3.9749,
+      "d_val_atr": -2.8431
     },
     "acceptance": {
       "side": "below",
@@ -81,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 300.9414
+    "atr": 309.2486
   },
   "profiles": [
     {
@@ -235,15 +235,15 @@
       "row_size": 10.0,
       "poc": 25405.0,
       "vah": 25470.0,
-      "val": 25140.0,
+      "val": 25080.0,
       "high": 25470.699219,
-      "low": 24914.990234,
-      "va_width": 330.0,
-      "va_share": 0.7172,
-      "total": 343.0,
+      "low": 24798.689453,
+      "va_width": 390.0,
+      "va_share": 0.7087,
+      "total": 381.0,
       "shape": "B",
       "hvn": [
-        25005.0,
+        24985.0,
         25175.0,
         25405.0
       ],
@@ -252,7 +252,7 @@
         25255.0
       ],
       "high_quality": "normal",
-      "low_quality": "poor",
+      "low_quality": "normal",
       "migration": "lower"
     }
   ]

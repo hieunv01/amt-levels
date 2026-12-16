@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T13:21:08+00:00",
+  "generated_utc": "2026-12-16T15:21:11+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,12 +49,12 @@
       "row_size": 20.0,
       "poc": 49910.0,
       "vah": 50580.0,
-      "val": 49260.0,
+      "val": 49060.0,
       "high": 50562.019531,
-      "low": 48256.261719,
-      "va_width": 1320.0,
-      "va_share": 0.7009,
-      "total": 1070.0,
+      "low": 48213.058594,
+      "va_width": 1520.0,
+      "va_share": 0.7097,
+      "total": 1099.0,
       "shape": "B",
       "hvn": [
         48730.0,
@@ -67,18 +67,18 @@
       ],
       "high_quality": "excess",
       "low_quality": "excess",
-      "migration": "inside"
+      "migration": "overlap_lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 48558.93,
+    "last_close": 48335.21,
     "position": {
       "pos": "below",
-      "d_poc": -3251.0703,
-      "d_vah": -3741.0703,
-      "d_val": -681.0703,
-      "d_poc_atr": -4.5537,
-      "d_vah_atr": -5.24,
-      "d_val_atr": -0.954
+      "d_poc": -3474.7891,
+      "d_vah": -3964.7891,
+      "d_val": -904.7891,
+      "d_poc_atr": -4.7935,
+      "d_vah_atr": -5.4694,
+      "d_val_atr": -1.2482
     },
     "acceptance": {
       "side": "below",
@@ -86,7 +86,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 713.9406
+    "atr": 724.8998
   },
   "profiles": [
     {
@@ -233,12 +233,12 @@
       "row_size": 20.0,
       "poc": 49910.0,
       "vah": 50580.0,
-      "val": 49260.0,
+      "val": 49060.0,
       "high": 50562.019531,
-      "low": 48256.261719,
-      "va_width": 1320.0,
-      "va_share": 0.7009,
-      "total": 1070.0,
+      "low": 48213.058594,
+      "va_width": 1520.0,
+      "va_share": 0.7097,
+      "total": 1099.0,
       "shape": "B",
       "hvn": [
         48730.0,
@@ -251,7 +251,7 @@
       ],
       "high_quality": "excess",
       "low_quality": "excess",
-      "migration": "inside"
+      "migration": "overlap_lower"
     }
   ]
 }

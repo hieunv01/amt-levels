@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:NQ=F",
   "kind": "volume",
-  "generated_utc": "2026-12-16T13:20:43+00:00",
+  "generated_utc": "2026-12-16T15:20:42+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,17 +43,17 @@
       "start": "2026-12-14 00:00:00",
       "end": "2026-12-16 00:00:00",
       "row_size": 25.0,
-      "poc": 26312.5,
-      "vah": 26525.0,
-      "val": 26200.0,
+      "poc": 26387.5,
+      "vah": 26500.0,
+      "val": 26175.0,
       "high": 26770.5,
       "low": 25811.5,
       "va_width": 325.0,
-      "va_share": 0.7184,
-      "total": 1453374.0,
+      "va_share": 0.7309,
+      "total": 1593569.0,
       "shape": "D",
       "hvn": [
-        26337.5
+        26362.5
       ],
       "lvn": [],
       "high_quality": "excess",
@@ -62,15 +62,15 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 26381.5,
+    "last_close": 26407.0,
     "position": {
       "pos": "inside",
-      "d_poc": -256.0,
-      "d_vah": -468.5,
-      "d_val": 56.5,
-      "d_poc_atr": -0.3823,
-      "d_vah_atr": -0.6997,
-      "d_val_atr": 0.0844
+      "d_poc": -230.5,
+      "d_vah": -443.0,
+      "d_val": 82.0,
+      "d_poc_atr": -0.3435,
+      "d_vah_atr": -0.6601,
+      "d_val_atr": 0.1222
     },
     "acceptance": {
       "side": null,
@@ -78,7 +78,7 @@
       "accepted": false
     },
     "failed_auction_today": "failed_below",
-    "atr": 669.5714
+    "atr": 671.125
   },
   "profiles": [
     {
@@ -223,17 +223,17 @@
       "start": "2026-12-14 00:00:00",
       "end": "2026-12-16 00:00:00",
       "row_size": 25.0,
-      "poc": 26312.5,
-      "vah": 26525.0,
-      "val": 26200.0,
+      "poc": 26387.5,
+      "vah": 26500.0,
+      "val": 26175.0,
       "high": 26770.5,
       "low": 25811.5,
       "va_width": 325.0,
-      "va_share": 0.7184,
-      "total": 1453374.0,
+      "va_share": 0.7309,
+      "total": 1593569.0,
       "shape": "D",
       "hvn": [
-        26337.5
+        26362.5
       ],
       "lvn": [],
       "high_quality": "excess",
