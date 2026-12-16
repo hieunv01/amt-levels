@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T09:50:08+00:00",
+  "generated_utc": "2026-12-16T09:59:41+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,12 +49,12 @@
       "row_size": 10.0,
       "poc": 25805.0,
       "vah": 26070.0,
-      "val": 25400.0,
+      "val": 25380.0,
       "high": 26072.25,
       "low": 24890.769531,
-      "va_width": 670.0,
-      "va_share": 0.7009,
-      "total": 953.0,
+      "va_width": 690.0,
+      "va_share": 0.7141,
+      "total": 955.0,
       "shape": "B",
       "hvn": [
         25165.0,
@@ -65,18 +65,18 @@
       ],
       "high_quality": "normal",
       "low_quality": "excess",
-      "migration": "inside"
+      "migration": "overlap_lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 24979.3,
+    "last_close": 24962.81,
     "position": {
       "pos": "below",
-      "d_poc": -925.6992,
-      "d_vah": -2010.6992,
-      "d_val": -420.6992,
-      "d_poc_atr": -3.1145,
-      "d_vah_atr": -6.7649,
-      "d_val_atr": -1.4154
+      "d_poc": -942.1895,
+      "d_vah": -2027.1895,
+      "d_val": -437.1895,
+      "d_poc_atr": -3.161,
+      "d_vah_atr": -6.8011,
+      "d_val_atr": -1.4668
     },
     "acceptance": {
       "side": "below",
@@ -84,7 +84,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 297.2264
+    "atr": 298.0657
   },
   "profiles": [
     {
@@ -230,12 +230,12 @@
       "row_size": 10.0,
       "poc": 25805.0,
       "vah": 26070.0,
-      "val": 25400.0,
+      "val": 25380.0,
       "high": 26072.25,
       "low": 24890.769531,
-      "va_width": 670.0,
-      "va_share": 0.7009,
-      "total": 953.0,
+      "va_width": 690.0,
+      "va_share": 0.7141,
+      "total": 955.0,
       "shape": "B",
       "hvn": [
         25165.0,
@@ -246,7 +246,7 @@
       ],
       "high_quality": "normal",
       "low_quality": "excess",
-      "migration": "inside"
+      "migration": "overlap_lower"
     }
   ]
 }
