@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T15:21:01+00:00",
+  "generated_utc": "2026-12-16T17:20:56+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -46,12 +46,12 @@
       "row_size": 2.0,
       "poc": 6211.0,
       "vah": 6248.0,
-      "val": 6058.0,
+      "val": 6054.0,
       "high": 6246.339844,
-      "low": 5946.410156,
-      "va_width": 190.0,
-      "va_share": 0.7046,
-      "total": 1229.0,
+      "low": 5940.830078,
+      "va_width": 194.0,
+      "va_share": 0.7048,
+      "total": 1240.0,
       "shape": "B",
       "hvn": [
         6023.0,
@@ -63,19 +63,19 @@
         6147.0
       ],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "inside"
     },
     "last_date": "2026-12-16",
-    "last_close": 5957.01,
+    "last_close": 5941.83,
     "position": {
       "pos": "below",
-      "d_poc": -191.9902,
-      "d_vah": -360.9902,
-      "d_val": -34.9902,
-      "d_poc_atr": -2.5994,
-      "d_vah_atr": -4.8875,
-      "d_val_atr": -0.4737
+      "d_poc": -207.1699,
+      "d_vah": -376.1699,
+      "d_val": -50.1699,
+      "d_poc_atr": -2.7898,
+      "d_vah_atr": -5.0657,
+      "d_val_atr": -0.6756
     },
     "acceptance": {
       "side": "below",
@@ -83,7 +83,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 73.86
+    "atr": 74.2585
   },
   "profiles": [
     {
@@ -223,12 +223,12 @@
       "row_size": 2.0,
       "poc": 6211.0,
       "vah": 6248.0,
-      "val": 6058.0,
+      "val": 6054.0,
       "high": 6246.339844,
-      "low": 5946.410156,
-      "va_width": 190.0,
-      "va_share": 0.7046,
-      "total": 1229.0,
+      "low": 5940.830078,
+      "va_width": 194.0,
+      "va_share": 0.7048,
+      "total": 1240.0,
       "shape": "B",
       "hvn": [
         6023.0,
@@ -240,7 +240,7 @@
         6147.0
       ],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "inside"
     }
   ]
