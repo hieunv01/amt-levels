@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T05:17:28+00:00",
+  "generated_utc": "2026-12-16T07:21:12+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -55,8 +55,8 @@
       "high": 9200.099609,
       "low": 8685.900391,
       "va_width": 266.928,
-      "va_share": 0.7099,
-      "total": 555.0,
+      "va_share": 0.7061,
+      "total": 558.0,
       "shape": "B",
       "hvn": [
         8718.984,
@@ -72,15 +72,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-16",
-    "last_close": 8728.4,
+    "last_close": 8721.8,
     "position": {
       "pos": "below",
-      "d_poc": -130.0236,
-      "d_vah": -426.8316,
-      "d_val": -40.3836,
-      "d_poc_atr": -1.4605,
-      "d_vah_atr": -4.7943,
-      "d_val_atr": -0.4536
+      "d_poc": -136.6242,
+      "d_vah": -433.4322,
+      "d_val": -46.9842,
+      "d_poc_atr": -1.5346,
+      "d_vah_atr": -4.8685,
+      "d_val_atr": -0.5277
     },
     "acceptance": {
       "side": "below",
@@ -98,17 +98,17 @@
       "start": "2026-07-01 00:00:00",
       "end": "2026-07-31 00:00:00",
       "row_size": 3.984,
-      "poc": 8818.584,
-      "vah": 8876.352,
+      "poc": 8802.648,
+      "vah": 8860.416,
       "val": 8705.04,
       "high": 9086.099609,
       "low": 8656.200195,
-      "va_width": 171.312,
-      "va_share": 0.7018,
-      "total": 919.0,
+      "va_width": 155.376,
+      "va_share": 0.7008,
+      "total": 1026.0,
       "shape": "B",
       "hvn": [
-        8814.6,
+        8798.664,
         8989.896
       ],
       "lvn": [
@@ -188,8 +188,8 @@
       "high": 8992.700195,
       "low": 8613.200195,
       "va_width": 163.344,
-      "va_share": 0.7064,
-      "total": 947.0,
+      "va_share": 0.7057,
+      "total": 948.0,
       "shape": "D",
       "hvn": [
         8726.952,
@@ -247,8 +247,8 @@
       "high": 9200.099609,
       "low": 8685.900391,
       "va_width": 266.928,
-      "va_share": 0.7099,
-      "total": 555.0,
+      "va_share": 0.7061,
+      "total": 558.0,
       "shape": "B",
       "hvn": [
         8718.984,
