@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-12-15T23:20:48+00:00",
+  "generated_utc": "2026-12-16T01:20:44+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,33 +49,35 @@
       "vah": 51475.0,
       "val": 49300.0,
       "high": 51496.0,
-      "low": 48086.0,
+      "low": 47961.0,
       "va_width": 2175.0,
-      "va_share": 0.7139,
-      "total": 903082.0,
+      "va_share": 0.7125,
+      "total": 904942.0,
       "shape": "B",
       "hvn": [
+        48337.5,
         49162.5,
         50987.5
       ],
       "lvn": [
+        48662.5,
         49887.5
       ],
       "high_quality": "poor",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 50962.5,
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 48176.0,
+    "last_close": 47983.0,
     "position": {
       "pos": "below",
-      "d_poc": -4211.5,
-      "d_vah": -4624.0,
-      "d_val": -1649.0,
-      "d_poc_atr": -5.9156,
-      "d_vah_atr": -6.495,
-      "d_val_atr": -2.3162
+      "d_poc": -4404.5,
+      "d_vah": -4817.0,
+      "d_val": -1842.0,
+      "d_poc_atr": -6.0938,
+      "d_vah_atr": -6.6645,
+      "d_val_atr": -2.5485
     },
     "acceptance": {
       "side": "below",
@@ -83,7 +85,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 711.9286
+    "atr": 722.7857
   },
   "profiles": [
     {
@@ -236,20 +238,22 @@
       "vah": 51475.0,
       "val": 49300.0,
       "high": 51496.0,
-      "low": 48086.0,
+      "low": 47961.0,
       "va_width": 2175.0,
-      "va_share": 0.7139,
-      "total": 903082.0,
+      "va_share": 0.7125,
+      "total": 904942.0,
       "shape": "B",
       "hvn": [
+        48337.5,
         49162.5,
         50987.5
       ],
       "lvn": [
+        48662.5,
         49887.5
       ],
       "high_quality": "poor",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 50962.5,
       "migration": "overlap_lower"
     }
