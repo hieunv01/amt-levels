@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T09:59:40+00:00",
+  "generated_utc": "2026-12-16T11:21:14+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,12 +44,12 @@
       "row_size": 10.0,
       "poc": 25405.0,
       "vah": 25470.0,
-      "val": 25180.0,
+      "val": 25160.0,
       "high": 25470.699219,
-      "low": 24955.25,
-      "va_width": 290.0,
-      "va_share": 0.7081,
-      "total": 298.0,
+      "low": 24914.990234,
+      "va_width": 310.0,
+      "va_share": 0.7302,
+      "total": 315.0,
       "shape": "B",
       "hvn": [
         25175.0,
@@ -59,19 +59,19 @@
         25255.0
       ],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "migration": "lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 24962.81,
+    "last_close": 24953.35,
     "position": {
       "pos": "below",
-      "d_poc": -852.1895,
-      "d_vah": -1097.1895,
-      "d_val": -747.1895,
-      "d_poc_atr": -2.8591,
-      "d_vah_atr": -3.681,
-      "d_val_atr": -2.5068
+      "d_poc": -861.6504,
+      "d_vah": -1106.6504,
+      "d_val": -756.6504,
+      "d_poc_atr": -2.8632,
+      "d_vah_atr": -3.6773,
+      "d_val_atr": -2.5143
     },
     "acceptance": {
       "side": "below",
@@ -79,7 +79,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 298.0657
+    "atr": 300.9414
   },
   "profiles": [
     {
@@ -233,12 +233,12 @@
       "row_size": 10.0,
       "poc": 25405.0,
       "vah": 25470.0,
-      "val": 25180.0,
+      "val": 25160.0,
       "high": 25470.699219,
-      "low": 24955.25,
-      "va_width": 290.0,
-      "va_share": 0.7081,
-      "total": 298.0,
+      "low": 24914.990234,
+      "va_width": 310.0,
+      "va_share": 0.7302,
+      "total": 315.0,
       "shape": "B",
       "hvn": [
         25175.0,
@@ -248,7 +248,7 @@
         25255.0
       ],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "migration": "lower"
     }
   ]

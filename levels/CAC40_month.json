@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T09:59:45+00:00",
+  "generated_utc": "2026-12-16T11:21:18+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -51,10 +51,10 @@
       "vah": 8410.0,
       "val": 8195.0,
       "high": 8406.459961,
-      "low": 8045.040039,
+      "low": 8026.189941,
       "va_width": 215.0,
-      "va_share": 0.7163,
-      "total": 564.0,
+      "va_share": 0.7038,
+      "total": 574.0,
       "shape": "B",
       "hvn": [
         8177.5,
@@ -66,19 +66,19 @@
         8297.5
       ],
       "high_quality": "poor",
-      "low_quality": "poor",
+      "low_quality": "normal",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-16",
-    "last_close": 8051.6,
+    "last_close": 8033.05,
     "position": {
       "pos": "inside",
-      "d_poc": -75.8999,
-      "d_vah": -188.3999,
-      "d_val": 86.6001,
-      "d_poc_atr": -0.8513,
-      "d_vah_atr": -2.113,
-      "d_val_atr": 0.9713
+      "d_poc": -94.4502,
+      "d_vah": -206.9502,
+      "d_val": 68.0498,
+      "d_poc_atr": -1.0436,
+      "d_vah_atr": -2.2865,
+      "d_val_atr": 0.7519
     },
     "acceptance": {
       "side": null,
@@ -86,7 +86,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 89.1614
+    "atr": 90.5078
   },
   "profiles": [
     {
@@ -244,10 +244,10 @@
       "vah": 8410.0,
       "val": 8195.0,
       "high": 8406.459961,
-      "low": 8045.040039,
+      "low": 8026.189941,
       "va_width": 215.0,
-      "va_share": 0.7163,
-      "total": 564.0,
+      "va_share": 0.7038,
+      "total": 574.0,
       "shape": "B",
       "hvn": [
         8177.5,
@@ -259,7 +259,7 @@
         8297.5
       ],
       "high_quality": "poor",
-      "low_quality": "poor",
+      "low_quality": "normal",
       "migration": "overlap_higher"
     }
   ]
