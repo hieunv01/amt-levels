@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:NKD=F",
   "kind": "volume",
-  "generated_utc": "2026-12-16T05:00:52+00:00",
+  "generated_utc": "2026-12-16T05:16:51+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -62,15 +62,15 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 58385.0,
+    "last_close": 58520.0,
     "position": {
       "pos": "below",
-      "d_poc": -1390.0,
-      "d_vah": -1815.0,
-      "d_val": -565.0,
-      "d_poc_atr": -0.924,
-      "d_vah_atr": -1.2066,
-      "d_val_atr": -0.3756
+      "d_poc": -1255.0,
+      "d_vah": -1680.0,
+      "d_val": -430.0,
+      "d_poc_atr": -0.829,
+      "d_vah_atr": -1.1097,
+      "d_val_atr": -0.284
     },
     "acceptance": {
       "side": "below",
@@ -78,7 +78,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 1504.2857
+    "atr": 1513.9286
   },
   "profiles": [
     {
