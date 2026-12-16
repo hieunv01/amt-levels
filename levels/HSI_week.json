@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T07:21:09+00:00",
+  "generated_utc": "2026-12-16T07:22:39+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -62,15 +62,15 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 21942.97,
+    "last_close": 21943.49,
     "position": {
       "pos": "below",
-      "d_poc": -493.8343,
-      "d_vah": -655.0393,
-      "d_val": -332.6293,
-      "d_poc_atr": -1.4845,
-      "d_vah_atr": -1.9691,
-      "d_val_atr": -0.9999
+      "d_poc": -493.3148,
+      "d_vah": -654.5198,
+      "d_val": -332.1098,
+      "d_poc_atr": -1.483,
+      "d_vah_atr": -1.9676,
+      "d_val_atr": -0.9984
     },
     "acceptance": {
       "side": "below",

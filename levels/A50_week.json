@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:2823.HK",
   "kind": "volume",
-  "generated_utc": "2026-12-16T07:21:17+00:00",
+  "generated_utc": "2026-12-16T07:22:44+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -47,7 +47,7 @@
       "low": 13.99,
       "va_width": 0.07,
       "va_share": 0.746,
-      "total": 10665195.0,
+      "total": 10665595.0,
       "shape": "D",
       "hvn": [
         14.135
@@ -59,15 +59,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 14.1,
+    "last_close": 14.08,
     "position": {
       "pos": "below",
-      "d_poc": -0.175,
-      "d_vah": -0.22,
-      "d_val": -0.07,
-      "d_poc_atr": -0.7778,
-      "d_vah_atr": -0.9778,
-      "d_val_atr": -0.3111
+      "d_poc": -0.195,
+      "d_vah": -0.24,
+      "d_val": -0.09,
+      "d_poc_atr": -0.8667,
+      "d_vah_atr": -1.0667,
+      "d_val_atr": -0.4
     },
     "acceptance": {
       "side": "below",
@@ -228,7 +228,7 @@
       "low": 13.99,
       "va_width": 0.07,
       "va_share": 0.746,
-      "total": 10665195.0,
+      "total": 10665595.0,
       "shape": "D",
       "hvn": [
         14.135

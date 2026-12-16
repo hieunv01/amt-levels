@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T07:21:18+00:00",
+  "generated_utc": "2026-12-16T07:22:46+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -64,15 +64,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-16",
-    "last_close": 7479.89,
+    "last_close": 7480.67,
     "position": {
       "pos": "inside",
-      "d_poc": -12.4786,
-      "d_vah": -77.2049,
-      "d_val": 8.2826,
-      "d_poc_atr": -0.1106,
-      "d_vah_atr": -0.6845,
-      "d_val_atr": 0.0734
+      "d_poc": -11.6988,
+      "d_vah": -76.4251,
+      "d_val": 9.0624,
+      "d_poc_atr": -0.1037,
+      "d_vah_atr": -0.6775,
+      "d_val_atr": 0.0803
     },
     "acceptance": {
       "side": null,
