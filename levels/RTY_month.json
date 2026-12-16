@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:RTY=F",
   "kind": "volume",
-  "generated_utc": "2026-12-16T22:37:43+00:00",
+  "generated_utc": "2026-12-16T23:16:35+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -43,7 +43,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-16 00:00:00",
+      "end": "2026-12-17 00:00:00",
       "row_size": 2.0,
       "poc": 2653.0,
       "vah": 2734.0,
@@ -51,8 +51,8 @@
       "high": 2797.300049,
       "low": 2594.5,
       "va_width": 138.0,
-      "va_share": 0.7017,
-      "total": 2612694.0,
+      "va_share": 0.7018,
+      "total": 2612924.0,
       "shape": "B",
       "hvn": [
         2629.0,
@@ -69,24 +69,24 @@
       "tpo_poc": 2769.0,
       "migration": "overlap_lower"
     },
-    "last_date": "2026-12-16",
-    "last_close": 2626.8,
+    "last_date": "2026-12-17",
+    "last_close": 2627.9,
     "position": {
       "pos": "below",
-      "d_poc": -124.2,
-      "d_vah": -201.2,
-      "d_val": -15.2,
-      "d_poc_atr": -2.6502,
-      "d_vah_atr": -4.2932,
-      "d_val_atr": -0.3243
+      "d_poc": -123.1001,
+      "d_vah": -200.1001,
+      "d_val": -14.1001,
+      "d_poc_atr": -2.7592,
+      "d_vah_atr": -4.4851,
+      "d_val_atr": -0.316
     },
     "acceptance": {
       "side": "below",
-      "count": 2,
+      "count": 3,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 46.8643
+    "atr": 44.6143
   },
   "profiles": [
     {
@@ -236,7 +236,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-16 00:00:00",
+      "end": "2026-12-17 00:00:00",
       "row_size": 2.0,
       "poc": 2653.0,
       "vah": 2734.0,
@@ -244,8 +244,8 @@
       "high": 2797.300049,
       "low": 2594.5,
       "va_width": 138.0,
-      "va_share": 0.7017,
-      "total": 2612694.0,
+      "va_share": 0.7018,
+      "total": 2612924.0,
       "shape": "B",
       "hvn": [
         2629.0,

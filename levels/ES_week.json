@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:ES=F",
   "kind": "volume",
-  "generated_utc": "2026-12-16T22:37:32+00:00",
+  "generated_utc": "2026-12-16T23:16:27+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -41,7 +41,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-14 00:00:00",
-      "end": "2026-12-16 00:00:00",
+      "end": "2026-12-17 00:00:00",
       "row_size": 2.5,
       "poc": 7001.25,
       "vah": 7092.5,
@@ -49,8 +49,8 @@
       "high": 7194.25,
       "low": 6922.25,
       "va_width": 137.5,
-      "va_share": 0.7014,
-      "total": 6691831.0,
+      "va_share": 0.7015,
+      "total": 6693432.0,
       "shape": "B",
       "hvn": [
         7001.25,
@@ -66,24 +66,24 @@
       "tpo_poc": 7103.75,
       "migration": "lower"
     },
-    "last_date": "2026-12-16",
-    "last_close": 7041.0,
+    "last_date": "2026-12-17",
+    "last_close": 7047.75,
     "position": {
       "pos": "below",
-      "d_poc": -210.25,
-      "d_vah": -261.5,
-      "d_val": -64.0,
-      "d_poc_atr": -1.6481,
-      "d_vah_atr": -2.0498,
-      "d_val_atr": -0.5017
+      "d_poc": -203.5,
+      "d_vah": -254.75,
+      "d_val": -57.25,
+      "d_poc_atr": -1.6801,
+      "d_vah_atr": -2.1032,
+      "d_val_atr": -0.4727
     },
     "acceptance": {
       "side": "below",
-      "count": 3,
+      "count": 4,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 127.5714
+    "atr": 121.125
   },
   "profiles": [
     {
@@ -230,7 +230,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-14 00:00:00",
-      "end": "2026-12-16 00:00:00",
+      "end": "2026-12-17 00:00:00",
       "row_size": 2.5,
       "poc": 7001.25,
       "vah": 7092.5,
@@ -238,8 +238,8 @@
       "high": 7194.25,
       "low": 6922.25,
       "va_width": 137.5,
-      "va_share": 0.7014,
-      "total": 6691831.0,
+      "va_share": 0.7015,
+      "total": 6693432.0,
       "shape": "B",
       "hvn": [
         7001.25,

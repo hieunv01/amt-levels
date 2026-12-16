@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-12-16T22:37:39+00:00",
+  "generated_utc": "2026-12-16T23:16:32+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,7 +43,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-16 00:00:00",
+      "end": "2026-12-17 00:00:00",
       "row_size": 25.0,
       "poc": 50962.5,
       "vah": 51475.0,
@@ -51,8 +51,8 @@
       "high": 51496.0,
       "low": 47892.0,
       "va_width": 2325.0,
-      "va_share": 0.7233,
-      "total": 995588.0,
+      "va_share": 0.7232,
+      "total": 995685.0,
       "shape": "B",
       "hvn": [
         48337.5,
@@ -68,24 +68,24 @@
       "tpo_poc": 50962.5,
       "migration": "overlap_lower"
     },
-    "last_date": "2026-12-16",
-    "last_close": 48347.0,
+    "last_date": "2026-12-17",
+    "last_close": 48346.0,
     "position": {
       "pos": "below",
-      "d_poc": -4040.5,
-      "d_vah": -4453.0,
-      "d_val": -1478.0,
-      "d_poc_atr": -5.4012,
-      "d_vah_atr": -5.9526,
-      "d_val_atr": -1.9757
+      "d_poc": -4041.5,
+      "d_vah": -4454.0,
+      "d_val": -1479.0,
+      "d_poc_atr": -5.6272,
+      "d_vah_atr": -6.2015,
+      "d_val_atr": -2.0593
     },
     "acceptance": {
       "side": "below",
-      "count": 5,
+      "count": 6,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 748.0714
+    "atr": 718.2143
   },
   "profiles": [
     {
@@ -232,7 +232,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-16 00:00:00",
+      "end": "2026-12-17 00:00:00",
       "row_size": 25.0,
       "poc": 50962.5,
       "vah": 51475.0,
@@ -240,8 +240,8 @@
       "high": 51496.0,
       "low": 47892.0,
       "va_width": 2325.0,
-      "va_share": 0.7233,
-      "total": 995588.0,
+      "va_share": 0.7232,
+      "total": 995685.0,
       "shape": "B",
       "hvn": [
         48337.5,
