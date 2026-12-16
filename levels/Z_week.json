@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-16T11:21:23+00:00",
+  "generated_utc": "2026-12-16T13:21:10+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,18 +44,20 @@
       "row_size": 5.0,
       "poc": 10792.5,
       "vah": 10825.0,
-      "val": 10650.0,
+      "val": 10620.0,
       "high": 10823.179688,
-      "low": 10525.0,
-      "va_width": 175.0,
-      "va_share": 0.7042,
-      "total": 213.0,
+      "low": 10523.259766,
+      "va_width": 205.0,
+      "va_share": 0.71,
+      "total": 231.0,
       "shape": "B",
       "hvn": [
+        10537.5,
         10677.5,
         10792.5
       ],
       "lvn": [
+        10567.5,
         10712.5
       ],
       "high_quality": "normal",
@@ -63,15 +65,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-16",
-    "last_close": 10531.92,
+    "last_close": 10552.55,
     "position": {
       "pos": "below",
-      "d_poc": -435.5801,
-      "d_vah": -498.0801,
-      "d_val": -363.0801,
-      "d_poc_atr": -4.0674,
-      "d_vah_atr": -4.651,
-      "d_val_atr": -3.3904
+      "d_poc": -414.9502,
+      "d_vah": -477.4502,
+      "d_val": -342.4502,
+      "d_poc_atr": -3.8703,
+      "d_vah_atr": -4.4532,
+      "d_val_atr": -3.1941
     },
     "acceptance": {
       "side": "below",
@@ -79,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 107.0899
+    "atr": 107.2142
   },
   "profiles": [
     {
@@ -238,18 +240,20 @@
       "row_size": 5.0,
       "poc": 10792.5,
       "vah": 10825.0,
-      "val": 10650.0,
+      "val": 10620.0,
       "high": 10823.179688,
-      "low": 10525.0,
-      "va_width": 175.0,
-      "va_share": 0.7042,
-      "total": 213.0,
+      "low": 10523.259766,
+      "va_width": 205.0,
+      "va_share": 0.71,
+      "total": 231.0,
       "shape": "B",
       "hvn": [
+        10537.5,
         10677.5,
         10792.5
       ],
       "lvn": [
+        10567.5,
         10712.5
       ],
       "high_quality": "normal",
