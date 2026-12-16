@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:000300.SS",
   "kind": "volume",
-  "generated_utc": "2026-12-16T02:55:44+00:00",
+  "generated_utc": "2026-12-16T03:15:55+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,13 +44,13 @@
       "end": "2026-12-16 00:00:00",
       "row_size": 1.464,
       "poc": 3998.916,
-      "vah": 4011.36,
-      "val": 3980.616,
+      "vah": 4005.504,
+      "val": 3977.688,
       "high": 4021.092041,
       "low": 3965.927002,
-      "va_width": 30.744,
-      "va_share": 0.7492,
-      "total": 34841178700.0,
+      "va_width": 27.816,
+      "va_share": 0.7055,
+      "total": 35649040700.0,
       "shape": "D",
       "hvn": [
         3985.74,
@@ -60,18 +60,18 @@
       "high_quality": "excess",
       "low_quality": "excess",
       "tpo_poc": 3998.916,
-      "migration": "overlap_higher"
+      "migration": "inside"
     },
     "last_date": "2026-12-16",
-    "last_close": 3987.29,
+    "last_close": 3990.82,
     "position": {
       "pos": "inside",
-      "d_poc": -7.2362,
-      "d_vah": -19.6802,
-      "d_val": 28.6318,
-      "d_poc_atr": -0.1224,
-      "d_vah_atr": -0.333,
-      "d_val_atr": 0.4845
+      "d_poc": -3.7081,
+      "d_vah": -16.1521,
+      "d_val": 32.1599,
+      "d_poc_atr": -0.0627,
+      "d_vah_atr": -0.2733,
+      "d_val_atr": 0.5442
     },
     "acceptance": {
       "side": null,
@@ -221,13 +221,13 @@
       "end": "2026-12-16 00:00:00",
       "row_size": 1.464,
       "poc": 3998.916,
-      "vah": 4011.36,
-      "val": 3980.616,
+      "vah": 4005.504,
+      "val": 3977.688,
       "high": 4021.092041,
       "low": 3965.927002,
-      "va_width": 30.744,
-      "va_share": 0.7492,
-      "total": 34841178700.0,
+      "va_width": 27.816,
+      "va_share": 0.7055,
+      "total": 35649040700.0,
       "shape": "D",
       "hvn": [
         3985.74,
@@ -237,7 +237,7 @@
       "high_quality": "excess",
       "low_quality": "excess",
       "tpo_poc": 3998.916,
-      "migration": "overlap_higher"
+      "migration": "inside"
     }
   ]
 }
