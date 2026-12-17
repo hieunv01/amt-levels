@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:ES=F",
   "kind": "volume",
-  "generated_utc": "2026-12-17T20:51:11+00:00",
+  "generated_utc": "2026-12-17T23:20:40+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -22,7 +22,7 @@
       "low": 6990.5,
       "va_width": 197.5,
       "va_share": 0.7083,
-      "total": 8880305.0,
+      "total": 8879338.0,
       "shape": "B",
       "hvn": [
         7073.75,
@@ -41,49 +41,51 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-14 00:00:00",
-      "end": "2026-12-17 00:00:00",
+      "end": "2026-12-18 00:00:00",
       "row_size": 2.5,
       "poc": 7001.25,
-      "vah": 7122.5,
+      "vah": 7142.5,
       "val": 6955.0,
-      "high": 7262.0,
+      "high": 7276.75,
       "low": 6922.25,
-      "va_width": 167.5,
-      "va_share": 0.7075,
-      "total": 8191713.0,
+      "va_width": 187.5,
+      "va_share": 0.7052,
+      "total": 8505689.0,
       "shape": "B",
       "hvn": [
         7001.25,
-        7098.75,
-        7161.25
+        7096.25,
+        7161.25,
+        7248.75
       ],
       "lvn": [
         7066.25,
-        7133.75
+        7133.75,
+        7213.75
       ],
-      "high_quality": "poor",
+      "high_quality": "excess",
       "low_quality": "excess",
       "tpo_poc": 7103.75,
       "migration": "overlap_lower"
     },
-    "last_date": "2026-12-17",
-    "last_close": 7251.5,
+    "last_date": "2026-12-18",
+    "last_close": 7238.0,
     "position": {
       "pos": "inside",
-      "d_poc": 0.25,
-      "d_vah": -51.0,
-      "d_val": 146.5,
-      "d_poc_atr": 0.0018,
-      "d_vah_atr": -0.3717,
-      "d_val_atr": 1.0677
+      "d_poc": -13.25,
+      "d_vah": -64.5,
+      "d_val": 133.0,
+      "d_poc_atr": -0.099,
+      "d_vah_atr": -0.482,
+      "d_val_atr": 0.9939
     },
     "acceptance": {
       "side": null,
       "count": 0,
       "accepted": false
     },
-    "failed_auction_today": "failed_below",
-    "atr": 137.2143
+    "failed_auction_today": null,
+    "atr": 133.8214
   },
   "profiles": [
     {
@@ -99,8 +101,8 @@
       "high": 7674.75,
       "low": 7385.5,
       "va_width": 112.5,
-      "va_share": 0.7009,
-      "total": 8620097.0,
+      "va_share": 0.701,
+      "total": 8623437.0,
       "shape": "B",
       "hvn": [
         7576.25,
@@ -129,7 +131,7 @@
       "low": 6898.0,
       "va_width": 307.5,
       "va_share": 0.7063,
-      "total": 11395026.0,
+      "total": 11395031.0,
       "shape": "D",
       "hvn": [
         7351.25,
@@ -155,7 +157,7 @@
       "low": 6982.5,
       "va_width": 142.5,
       "va_share": 0.7055,
-      "total": 6542012.0,
+      "total": 6541714.0,
       "shape": "B",
       "hvn": [
         7191.25,
@@ -183,7 +185,7 @@
       "low": 7278.25,
       "va_width": 87.5,
       "va_share": 0.7272,
-      "total": 7486335.0,
+      "total": 7486329.0,
       "shape": "B",
       "hvn": [
         7358.75,
@@ -211,7 +213,7 @@
       "low": 6990.5,
       "va_width": 197.5,
       "va_share": 0.7083,
-      "total": 8880305.0,
+      "total": 8879338.0,
       "shape": "B",
       "hvn": [
         7073.75,
@@ -230,27 +232,29 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-14 00:00:00",
-      "end": "2026-12-17 00:00:00",
+      "end": "2026-12-18 00:00:00",
       "row_size": 2.5,
       "poc": 7001.25,
-      "vah": 7122.5,
+      "vah": 7142.5,
       "val": 6955.0,
-      "high": 7262.0,
+      "high": 7276.75,
       "low": 6922.25,
-      "va_width": 167.5,
-      "va_share": 0.7075,
-      "total": 8191713.0,
+      "va_width": 187.5,
+      "va_share": 0.7052,
+      "total": 8505689.0,
       "shape": "B",
       "hvn": [
         7001.25,
-        7098.75,
-        7161.25
+        7096.25,
+        7161.25,
+        7248.75
       ],
       "lvn": [
         7066.25,
-        7133.75
+        7133.75,
+        7213.75
       ],
-      "high_quality": "poor",
+      "high_quality": "excess",
       "low_quality": "excess",
       "tpo_poc": 7103.75,
       "migration": "overlap_lower"
