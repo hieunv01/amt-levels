@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T13:21:13+00:00",
+  "generated_utc": "2026-12-17T14:17:31+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,37 +43,37 @@
       "end": "2026-12-17 00:00:00",
       "row_size": 20.0,
       "poc": 48790.0,
-      "vah": 49200.0,
-      "val": 48300.0,
+      "vah": 49240.0,
+      "val": 48380.0,
       "high": 49544.460938,
       "low": 48213.058594,
-      "va_width": 900.0,
-      "va_share": 0.7078,
-      "total": 503.0,
+      "va_width": 860.0,
+      "va_share": 0.7029,
+      "total": 515.0,
       "shape": "B",
       "hvn": [
         48470.0,
         48770.0,
-        48970.0,
+        48990.0,
         49390.0
       ],
       "lvn": [
-        49130.0
+        49150.0
       ],
       "high_quality": "normal",
       "low_quality": "normal",
       "migration": "lower"
     },
     "last_date": "2026-12-17",
-    "last_close": 49200.78,
+    "last_close": 49024.31,
     "position": {
       "pos": "below",
-      "d_poc": -889.2188,
-      "d_vah": -1259.2188,
-      "d_val": -519.2188,
-      "d_poc_atr": -1.2218,
-      "d_vah_atr": -1.7302,
-      "d_val_atr": -0.7134
+      "d_poc": -1065.6914,
+      "d_vah": -1435.6914,
+      "d_val": -695.6914,
+      "d_poc_atr": -1.4643,
+      "d_vah_atr": -1.9727,
+      "d_val_atr": -0.9559
     },
     "acceptance": {
       "side": "below",
@@ -230,22 +230,22 @@
       "end": "2026-12-17 00:00:00",
       "row_size": 20.0,
       "poc": 48790.0,
-      "vah": 49200.0,
-      "val": 48300.0,
+      "vah": 49240.0,
+      "val": 48380.0,
       "high": 49544.460938,
       "low": 48213.058594,
-      "va_width": 900.0,
-      "va_share": 0.7078,
-      "total": 503.0,
+      "va_width": 860.0,
+      "va_share": 0.7029,
+      "total": 515.0,
       "shape": "B",
       "hvn": [
         48470.0,
         48770.0,
-        48970.0,
+        48990.0,
         49390.0
       ],
       "lvn": [
-        49130.0
+        49150.0
       ],
       "high_quality": "normal",
       "low_quality": "normal",
