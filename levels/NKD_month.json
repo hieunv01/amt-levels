@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:NKD=F",
   "kind": "volume",
-  "generated_utc": "2026-12-17T01:20:54+00:00",
+  "generated_utc": "2026-12-17T02:20:21+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -49,8 +49,8 @@
       "high": 62170.0,
       "low": 57020.0,
       "va_width": 2450.0,
-      "va_share": 0.7065,
-      "total": 73422.0,
+      "va_share": 0.7053,
+      "total": 73271.0,
       "shape": "B",
       "hvn": [
         58375.0,
@@ -65,15 +65,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-17",
-    "last_close": 59215.0,
+    "last_close": 59680.0,
     "position": {
       "pos": "inside",
-      "d_poc": 740.0,
-      "d_vah": -1885.0,
-      "d_val": 2765.0,
-      "d_poc_atr": 0.4901,
-      "d_vah_atr": -1.2483,
-      "d_val_atr": 1.8311
+      "d_poc": 1205.0,
+      "d_vah": -1420.0,
+      "d_val": 3230.0,
+      "d_poc_atr": 0.7856,
+      "d_vah_atr": -0.9257,
+      "d_val_atr": 2.1057
     },
     "acceptance": {
       "side": null,
@@ -81,7 +81,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 1510.0
+    "atr": 1533.9286
   },
   "profiles": [
     {
@@ -234,8 +234,8 @@
       "high": 62170.0,
       "low": 57020.0,
       "va_width": 2450.0,
-      "va_share": 0.7065,
-      "total": 73422.0,
+      "va_share": 0.7053,
+      "total": 73271.0,
       "shape": "B",
       "hvn": [
         58375.0,

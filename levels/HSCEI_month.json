@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T01:21:34+00:00",
+  "generated_utc": "2026-12-17T02:21:01+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -44,7 +44,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-16 00:00:00",
+      "end": "2026-12-17 00:00:00",
       "row_size": 9.77,
       "poc": 7518.015,
       "vah": 7581.52,
@@ -52,8 +52,8 @@
       "high": 7678.620117,
       "low": 7394.72998,
       "va_width": 127.01,
-      "va_share": 0.7639,
-      "total": 360.0,
+      "va_share": 0.7589,
+      "total": 365.0,
       "shape": "D",
       "hvn": [
         7527.785
@@ -63,24 +63,24 @@
       "low_quality": "normal",
       "migration": "lower"
     },
-    "last_date": "2026-12-16",
-    "last_close": 7487.92,
+    "last_date": "2026-12-17",
+    "last_close": 7447.27,
     "position": {
       "pos": "below",
-      "d_poc": -440.4351,
-      "d_vah": -904.5101,
-      "d_val": -142.4501,
-      "d_poc_atr": -3.9046,
-      "d_vah_atr": -8.0189,
-      "d_val_atr": -1.2629
+      "d_poc": -481.085,
+      "d_vah": -945.16,
+      "d_val": -183.1,
+      "d_poc_atr": -4.6488,
+      "d_vah_atr": -9.1332,
+      "d_val_atr": -1.7693
     },
     "acceptance": {
       "side": "below",
-      "count": 11,
+      "count": 12,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 112.7979
+    "atr": 103.4858
   },
   "profiles": [
     {
@@ -231,7 +231,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-16 00:00:00",
+      "end": "2026-12-17 00:00:00",
       "row_size": 9.77,
       "poc": 7518.015,
       "vah": 7581.52,
@@ -239,8 +239,8 @@
       "high": 7678.620117,
       "low": 7394.72998,
       "va_width": 127.01,
-      "va_share": 0.7639,
-      "total": 360.0,
+      "va_share": 0.7589,
+      "total": 365.0,
       "shape": "D",
       "hvn": [
         7527.785
