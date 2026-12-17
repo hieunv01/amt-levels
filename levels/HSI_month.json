@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T05:21:15+00:00",
+  "generated_utc": "2026-12-17T07:21:00+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -47,32 +47,35 @@
       "end": "2026-12-17 00:00:00",
       "row_size": 19.54,
       "poc": 22441.69,
-      "vah": 22725.02,
+      "vah": 22764.1,
       "val": 22197.44,
       "high": 22805.429688,
       "low": 21714.369141,
-      "va_width": 527.58,
-      "va_share": 0.7085,
-      "total": 470.0,
-      "shape": "P",
+      "va_width": 566.66,
+      "va_share": 0.7197,
+      "total": 478.0,
+      "shape": "B",
       "hvn": [
+        21914.11,
         22461.23
       ],
-      "lvn": [],
+      "lvn": [
+        22011.81
+      ],
       "high_quality": "normal",
       "low_quality": "excess",
       "migration": "inside"
     },
     "last_date": "2026-12-17",
-    "last_close": 21885.17,
+    "last_close": 21893.8,
     "position": {
       "pos": "below",
-      "d_poc": -497.9001,
-      "d_vah": -2070.8701,
-      "d_val": -19.1701,
-      "d_poc_atr": -1.6201,
-      "d_vah_atr": -6.7384,
-      "d_val_atr": -0.0624
+      "d_poc": -489.2692,
+      "d_vah": -2062.2392,
+      "d_val": -10.5392,
+      "d_poc_atr": -1.592,
+      "d_vah_atr": -6.7103,
+      "d_val_atr": -0.0343
     },
     "acceptance": {
       "side": "below",
@@ -235,18 +238,21 @@
       "end": "2026-12-17 00:00:00",
       "row_size": 19.54,
       "poc": 22441.69,
-      "vah": 22725.02,
+      "vah": 22764.1,
       "val": 22197.44,
       "high": 22805.429688,
       "low": 21714.369141,
-      "va_width": 527.58,
-      "va_share": 0.7085,
-      "total": 470.0,
-      "shape": "P",
+      "va_width": 566.66,
+      "va_share": 0.7197,
+      "total": 478.0,
+      "shape": "B",
       "hvn": [
+        21914.11,
         22461.23
       ],
-      "lvn": [],
+      "lvn": [
+        22011.81
+      ],
       "high_quality": "normal",
       "low_quality": "excess",
       "migration": "inside"

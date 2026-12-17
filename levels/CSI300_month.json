@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:000300.SS",
   "kind": "volume",
-  "generated_utc": "2026-12-17T05:21:30+00:00",
+  "generated_utc": "2026-12-17T07:21:10+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -45,17 +45,17 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-17 00:00:00",
       "row_size": 2.44,
-      "poc": 4002.82,
-      "vah": 4028.44,
+      "poc": 3997.94,
+      "vah": 4033.32,
       "val": 3952.8,
       "high": 4096.147461,
       "low": 3952.41333,
-      "va_width": 75.64,
-      "va_share": 0.7072,
-      "total": 74110519660.0,
+      "va_width": 80.52,
+      "va_share": 0.701,
+      "total": 71072719064.0,
       "shape": "B",
       "hvn": [
-        4000.38,
+        3997.94,
         4078.46
       ],
       "lvn": [
@@ -67,15 +67,15 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-17",
-    "last_close": 3998.29,
+    "last_close": 3992.18,
     "position": {
       "pos": "inside",
-      "d_poc": -65.53,
-      "d_vah": -86.27,
-      "d_val": 43.05,
-      "d_poc_atr": -1.337,
-      "d_vah_atr": -1.7602,
-      "d_val_atr": 0.8784
+      "d_poc": -71.6367,
+      "d_vah": -92.3767,
+      "d_val": 36.9433,
+      "d_poc_atr": -1.45,
+      "d_vah_atr": -1.8697,
+      "d_val_atr": 0.7477
     },
     "acceptance": {
       "side": null,
@@ -83,7 +83,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 49.012
+    "atr": 49.4062
   },
   "profiles": [
     {
@@ -243,17 +243,17 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-17 00:00:00",
       "row_size": 2.44,
-      "poc": 4002.82,
-      "vah": 4028.44,
+      "poc": 3997.94,
+      "vah": 4033.32,
       "val": 3952.8,
       "high": 4096.147461,
       "low": 3952.41333,
-      "va_width": 75.64,
-      "va_share": 0.7072,
-      "total": 74110519660.0,
+      "va_width": 80.52,
+      "va_share": 0.701,
+      "total": 71072719064.0,
       "shape": "B",
       "hvn": [
-        4000.38,
+        3997.94,
         4078.46
       ],
       "lvn": [
