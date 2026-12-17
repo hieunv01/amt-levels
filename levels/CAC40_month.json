@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T14:40:28+00:00",
+  "generated_utc": "2026-12-17T17:12:54+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,12 +49,12 @@
       "row_size": 5.0,
       "poc": 8367.5,
       "vah": 8410.0,
-      "val": 8175.0,
+      "val": 8165.0,
       "high": 8406.459961,
       "low": 8002.439941,
-      "va_width": 235.0,
-      "va_share": 0.702,
-      "total": 651.0,
+      "va_width": 245.0,
+      "va_share": 0.7211,
+      "total": 667.0,
       "shape": "B",
       "hvn": [
         8042.5,
@@ -62,7 +62,7 @@
         8367.5
       ],
       "lvn": [
-        8082.5,
+        8087.5,
         8217.5
       ],
       "high_quality": "poor",
@@ -70,15 +70,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-17",
-    "last_close": 8045.94,
+    "last_close": 8077.42,
     "position": {
       "pos": "inside",
-      "d_poc": -81.5601,
-      "d_vah": -194.0601,
-      "d_val": 80.9399,
-      "d_poc_atr": -0.8887,
-      "d_vah_atr": -2.1145,
-      "d_val_atr": 0.8819
+      "d_poc": -50.0801,
+      "d_vah": -162.5801,
+      "d_val": 112.4199,
+      "d_poc_atr": -0.5389,
+      "d_vah_atr": -1.7494,
+      "d_val_atr": 1.2097
     },
     "acceptance": {
       "side": null,
@@ -86,7 +86,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 91.7757
+    "atr": 92.9321
   },
   "profiles": [
     {
@@ -242,12 +242,12 @@
       "row_size": 5.0,
       "poc": 8367.5,
       "vah": 8410.0,
-      "val": 8175.0,
+      "val": 8165.0,
       "high": 8406.459961,
       "low": 8002.439941,
-      "va_width": 235.0,
-      "va_share": 0.702,
-      "total": 651.0,
+      "va_width": 245.0,
+      "va_share": 0.7211,
+      "total": 667.0,
       "shape": "B",
       "hvn": [
         8042.5,
@@ -255,7 +255,7 @@
         8367.5
       ],
       "lvn": [
-        8082.5,
+        8087.5,
         8217.5
       ],
       "high_quality": "poor",
