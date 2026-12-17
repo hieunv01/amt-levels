@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T09:21:21+00:00",
+  "generated_utc": "2026-12-17T11:20:51+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,17 +43,18 @@
       "end": "2026-12-17 00:00:00",
       "row_size": 20.0,
       "poc": 48790.0,
-      "vah": 49160.0,
-      "val": 48220.0,
+      "vah": 49120.0,
+      "val": 48260.0,
       "high": 49544.460938,
       "low": 48213.058594,
-      "va_width": 940.0,
-      "va_share": 0.7029,
-      "total": 451.0,
+      "va_width": 860.0,
+      "va_share": 0.7053,
+      "total": 475.0,
       "shape": "B",
       "hvn": [
         48470.0,
         48770.0,
+        48970.0,
         49390.0
       ],
       "lvn": [
@@ -64,15 +65,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-17",
-    "last_close": 48809.23,
+    "last_close": 49014.33,
     "position": {
       "pos": "below",
-      "d_poc": -1280.7695,
-      "d_vah": -1650.7695,
-      "d_val": -910.7695,
-      "d_poc_atr": -1.8046,
-      "d_vah_atr": -2.326,
-      "d_val_atr": -1.2833
+      "d_poc": -1075.6719,
+      "d_vah": -1445.6719,
+      "d_val": -705.6719,
+      "d_poc_atr": -1.5118,
+      "d_vah_atr": -2.0318,
+      "d_val_atr": -0.9918
     },
     "acceptance": {
       "side": "below",
@@ -80,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 709.7134
+    "atr": 711.519
   },
   "profiles": [
     {
@@ -229,17 +230,18 @@
       "end": "2026-12-17 00:00:00",
       "row_size": 20.0,
       "poc": 48790.0,
-      "vah": 49160.0,
-      "val": 48220.0,
+      "vah": 49120.0,
+      "val": 48260.0,
       "high": 49544.460938,
       "low": 48213.058594,
-      "va_width": 940.0,
-      "va_share": 0.7029,
-      "total": 451.0,
+      "va_width": 860.0,
+      "va_share": 0.7053,
+      "total": 475.0,
       "shape": "B",
       "hvn": [
         48470.0,
         48770.0,
+        48970.0,
         49390.0
       ],
       "lvn": [

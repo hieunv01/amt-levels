@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T09:21:14+00:00",
+  "generated_utc": "2026-12-17T11:20:43+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -48,14 +48,15 @@
       "row_size": 12.5,
       "poc": 25806.25,
       "vah": 26062.5,
-      "val": 25275.0,
+      "val": 25250.0,
       "high": 26072.25,
       "low": 24778.390625,
-      "va_width": 787.5,
-      "va_share": 0.7007,
-      "total": 852.0,
+      "va_width": 812.5,
+      "va_share": 0.7022,
+      "total": 863.0,
       "shape": "B",
       "hvn": [
+        25143.75,
         25168.75,
         25818.75
       ],
@@ -67,15 +68,15 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-17",
-    "last_close": 25081.31,
+    "last_close": 25113.57,
     "position": {
       "pos": "below",
-      "d_poc": -824.9395,
-      "d_vah": -1906.1895,
-      "d_val": -318.6895,
-      "d_poc_atr": -2.5772,
-      "d_vah_atr": -5.9551,
-      "d_val_atr": -0.9956
+      "d_poc": -792.6797,
+      "d_vah": -1873.9297,
+      "d_val": -286.4297,
+      "d_poc_atr": -2.4764,
+      "d_vah_atr": -5.8543,
+      "d_val_atr": -0.8948
     },
     "acceptance": {
       "side": "below",
@@ -94,16 +95,16 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 12.5,
       "poc": 24993.75,
-      "vah": 25475.0,
+      "vah": 25450.0,
       "val": 24687.5,
       "high": 25900.099609,
       "low": 24651.339844,
-      "va_width": 787.5,
-      "va_share": 0.7219,
-      "total": 1521.0,
+      "va_width": 762.5,
+      "va_share": 0.7233,
+      "total": 1706.0,
       "shape": "B",
       "hvn": [
-        24968.75,
+        24981.25,
         25481.25
       ],
       "lvn": [
@@ -228,14 +229,15 @@
       "row_size": 12.5,
       "poc": 25806.25,
       "vah": 26062.5,
-      "val": 25275.0,
+      "val": 25250.0,
       "high": 26072.25,
       "low": 24778.390625,
-      "va_width": 787.5,
-      "va_share": 0.7007,
-      "total": 852.0,
+      "va_width": 812.5,
+      "va_share": 0.7022,
+      "total": 863.0,
       "shape": "B",
       "hvn": [
+        25143.75,
         25168.75,
         25818.75
       ],
