@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T14:17:32+00:00",
+  "generated_utc": "2026-12-17T14:40:33+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -27,7 +27,7 @@
       "hvn": [
         48310.0,
         49210.0,
-        49910.0,
+        49890.0,
         51170.0,
         51810.0
       ],
@@ -53,8 +53,8 @@
       "high": 50562.019531,
       "low": 48213.058594,
       "va_width": 1560.0,
-      "va_share": 0.7005,
-      "total": 1172.0,
+      "va_share": 0.7002,
+      "total": 1174.0,
       "shape": "B",
       "hvn": [
         48990.0,
@@ -68,15 +68,15 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-17",
-    "last_close": 49024.31,
+    "last_close": 49059.62,
     "position": {
       "pos": "below",
-      "d_poc": -2785.6914,
-      "d_vah": -3275.6914,
-      "d_val": -215.6914,
-      "d_poc_atr": -3.8276,
-      "d_vah_atr": -4.5009,
-      "d_val_atr": -0.2964
+      "d_poc": -2750.3789,
+      "d_vah": -3240.3789,
+      "d_val": -180.3789,
+      "d_poc_atr": -3.7791,
+      "d_vah_atr": -4.4524,
+      "d_val_atr": -0.2478
     },
     "acceptance": {
       "side": "below",
@@ -94,17 +94,17 @@
       "start": "2026-07-01 00:00:00",
       "end": "2026-07-31 00:00:00",
       "row_size": 20.0,
-      "poc": 52190.0,
-      "vah": 52560.0,
-      "val": 51420.0,
+      "poc": 52110.0,
+      "vah": 52360.0,
+      "val": 51380.0,
       "high": 53219.828125,
       "low": 51182.429688,
-      "va_width": 1140.0,
+      "va_width": 980.0,
       "va_share": 0.7048,
-      "total": 2083.0,
+      "total": 1877.0,
       "shape": "B",
       "hvn": [
-        52150.0,
+        52110.0,
         52630.0
       ],
       "lvn": [
@@ -139,7 +139,7 @@
       ],
       "high_quality": "normal",
       "low_quality": "excess",
-      "migration": "overlap_higher"
+      "migration": "higher"
     },
     {
       "period": "2026-09",
@@ -209,7 +209,7 @@
       "hvn": [
         48310.0,
         49210.0,
-        49910.0,
+        49890.0,
         51170.0,
         51810.0
       ],
@@ -235,8 +235,8 @@
       "high": 50562.019531,
       "low": 48213.058594,
       "va_width": 1560.0,
-      "va_share": 0.7005,
-      "total": 1172.0,
+      "va_share": 0.7002,
+      "total": 1174.0,
       "shape": "B",
       "hvn": [
         48990.0,

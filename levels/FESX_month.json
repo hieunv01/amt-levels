@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T14:17:20+00:00",
+  "generated_utc": "2026-12-17T14:40:26+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -50,8 +50,8 @@
       "high": 6246.339844,
       "low": 5940.830078,
       "va_width": 214.0,
-      "va_share": 0.711,
-      "total": 1322.0,
+      "va_share": 0.7089,
+      "total": 1326.0,
       "shape": "B",
       "hvn": [
         6023.0,
@@ -67,15 +67,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-17",
-    "last_close": 6016.99,
+    "last_close": 6021.02,
     "position": {
       "pos": "inside",
-      "d_poc": -132.0098,
-      "d_vah": -301.0098,
-      "d_val": 24.9902,
-      "d_poc_atr": -1.7476,
-      "d_vah_atr": -3.985,
-      "d_val_atr": 0.3308
+      "d_poc": -127.98,
+      "d_vah": -296.98,
+      "d_val": 29.02,
+      "d_poc_atr": -1.6943,
+      "d_vah_atr": -3.9316,
+      "d_val_atr": 0.3842
     },
     "acceptance": {
       "side": null,
@@ -94,16 +94,16 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 2.0,
       "poc": 6271.0,
-      "vah": 6316.0,
-      "val": 6214.0,
+      "vah": 6320.0,
+      "val": 6210.0,
       "high": 6431.419922,
       "low": 6180.939941,
-      "va_width": 102.0,
-      "va_share": 0.7073,
-      "total": 2443.0,
+      "va_width": 110.0,
+      "va_share": 0.701,
+      "total": 2194.0,
       "shape": "D",
       "hvn": [
-        6271.0
+        6269.0
       ],
       "lvn": [],
       "high_quality": "poor",
@@ -174,8 +174,8 @@
       "high": 6310.740234,
       "low": 6021.089844,
       "va_width": 114.0,
-      "va_share": 0.7042,
-      "total": 2414.0,
+      "va_share": 0.7039,
+      "total": 2415.0,
       "shape": "D",
       "hvn": [
         6207.0
@@ -227,8 +227,8 @@
       "high": 6246.339844,
       "low": 5940.830078,
       "va_width": 214.0,
-      "va_share": 0.711,
-      "total": 1322.0,
+      "va_share": 0.7089,
+      "total": 1326.0,
       "shape": "B",
       "hvn": [
         6023.0,
