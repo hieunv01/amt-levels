@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-12-18T16:57:36+00:00",
+  "generated_utc": "2026-12-18T19:42:29+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,11 +46,11 @@
       "poc": 49410.0,
       "vah": 49660.0,
       "val": 48320.0,
-      "high": 50226.0,
+      "high": 50245.0,
       "low": 47892.0,
       "va_width": 1340.0,
-      "va_share": 0.7315,
-      "total": 467359.0,
+      "va_share": 0.709,
+      "total": 482224.0,
       "shape": "B",
       "hvn": [
         48310.0,
@@ -59,21 +59,21 @@
       "lvn": [
         48850.0
       ],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "poor",
       "tpo_poc": 49310.0,
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 50216.0,
+    "last_close": 50008.0,
     "position": {
       "pos": "inside",
-      "d_poc": -314.0,
-      "d_vah": -804.0,
-      "d_val": 776.0,
-      "d_poc_atr": -0.3713,
-      "d_vah_atr": -0.9508,
-      "d_val_atr": 0.9176
+      "d_poc": -522.0,
+      "d_vah": -1012.0,
+      "d_val": 568.0,
+      "d_poc_atr": -0.6163,
+      "d_vah_atr": -1.1948,
+      "d_val_atr": 0.6706
     },
     "acceptance": {
       "side": null,
@@ -81,7 +81,7 @@
       "accepted": false
     },
     "failed_auction_today": "failed_below",
-    "atr": 845.6429
+    "atr": 847.0
   },
   "profiles": [
     {
@@ -231,11 +231,11 @@
       "poc": 49410.0,
       "vah": 49660.0,
       "val": 48320.0,
-      "high": 50226.0,
+      "high": 50245.0,
       "low": 47892.0,
       "va_width": 1340.0,
-      "va_share": 0.7315,
-      "total": 467359.0,
+      "va_share": 0.709,
+      "total": 482224.0,
       "shape": "B",
       "hvn": [
         48310.0,
@@ -244,7 +244,7 @@
       "lvn": [
         48850.0
       ],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "poor",
       "tpo_poc": 49310.0,
       "migration": "overlap_lower"
