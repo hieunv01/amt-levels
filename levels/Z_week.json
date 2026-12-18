@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T16:45:33+00:00",
+  "generated_utc": "2026-12-18T16:57:50+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -65,15 +65,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 10711.73,
+    "last_close": 10707.22,
     "position": {
       "pos": "below",
-      "d_poc": -255.7695,
-      "d_vah": -318.2695,
-      "d_val": -183.2695,
-      "d_poc_atr": -2.215,
-      "d_vah_atr": -2.7563,
-      "d_val_atr": -1.5872
+      "d_poc": -260.2803,
+      "d_vah": -322.7803,
+      "d_val": -187.7803,
+      "d_poc_atr": -2.2541,
+      "d_vah_atr": -2.7954,
+      "d_val_atr": -1.6262
     },
     "acceptance": {
       "side": "below",

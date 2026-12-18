@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T16:45:30+00:00",
+  "generated_utc": "2026-12-18T16:57:48+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -64,15 +64,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 49860.49,
+    "last_close": 49840.88,
     "position": {
       "pos": "inside",
-      "d_poc": -229.5117,
-      "d_vah": -599.5117,
-      "d_val": 140.4883,
-      "d_poc_atr": -0.3073,
-      "d_vah_atr": -0.8027,
-      "d_val_atr": 0.1881
+      "d_poc": -249.1211,
+      "d_vah": -619.1211,
+      "d_val": 120.8789,
+      "d_poc_atr": -0.3336,
+      "d_vah_atr": -0.829,
+      "d_val_atr": 0.1619
     },
     "acceptance": {
       "side": null,
