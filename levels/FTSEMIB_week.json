@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T09:21:14+00:00",
+  "generated_utc": "2026-12-18T11:21:06+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -42,17 +42,16 @@
       "start": "2026-12-14 00:00:00",
       "end": "2026-12-18 00:00:00",
       "row_size": 20.0,
-      "poc": 48990.0,
-      "vah": 49240.0,
-      "val": 48380.0,
+      "poc": 49350.0,
+      "vah": 49520.0,
+      "val": 48700.0,
       "high": 49544.460938,
       "low": 48213.058594,
-      "va_width": 860.0,
-      "va_share": 0.7049,
-      "total": 576.0,
+      "va_width": 820.0,
+      "va_share": 0.7192,
+      "total": 609.0,
       "shape": "B",
       "hvn": [
-        48470.0,
         48770.0,
         48990.0,
         49370.0
@@ -66,15 +65,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 49251.23,
+    "last_close": 49362.62,
     "position": {
       "pos": "below",
-      "d_poc": -838.7695,
-      "d_vah": -1208.7695,
-      "d_val": -468.7695,
-      "d_poc_atr": -1.1794,
-      "d_vah_atr": -1.6996,
-      "d_val_atr": -0.6591
+      "d_poc": -727.3789,
+      "d_vah": -1097.3789,
+      "d_val": -357.3789,
+      "d_poc_atr": -1.0079,
+      "d_vah_atr": -1.5206,
+      "d_val_atr": -0.4952
     },
     "acceptance": {
       "side": "below",
@@ -82,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 711.1992
+    "atr": 721.6722
   },
   "profiles": [
     {
@@ -230,17 +229,16 @@
       "start": "2026-12-14 00:00:00",
       "end": "2026-12-18 00:00:00",
       "row_size": 20.0,
-      "poc": 48990.0,
-      "vah": 49240.0,
-      "val": 48380.0,
+      "poc": 49350.0,
+      "vah": 49520.0,
+      "val": 48700.0,
       "high": 49544.460938,
       "low": 48213.058594,
-      "va_width": 860.0,
-      "va_share": 0.7049,
-      "total": 576.0,
+      "va_width": 820.0,
+      "va_share": 0.7192,
+      "total": 609.0,
       "shape": "B",
       "hvn": [
-        48470.0,
         48770.0,
         48990.0,
         49370.0
