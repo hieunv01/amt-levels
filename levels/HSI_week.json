@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T07:21:23+00:00",
+  "generated_utc": "2026-12-18T09:21:18+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -41,21 +41,21 @@
       "row_size": 9.77,
       "poc": 22094.855,
       "vah": 22158.36,
-      "val": 21796.87,
+      "val": 21816.41,
       "high": 22391.320312,
       "low": 21714.369141,
-      "va_width": 361.49,
-      "va_share": 0.7212,
-      "total": 416.0,
+      "va_width": 341.95,
+      "va_share": 0.7056,
+      "total": 428.0,
       "shape": "B",
       "hvn": [
         21889.685,
-        21967.845,
+        21977.615,
         22094.855,
         22319.565
       ],
       "lvn": [
-        22016.695,
+        22026.465,
         22212.095
       ],
       "high_quality": "excess",
@@ -63,15 +63,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 21959.66,
+    "last_close": 22006.64,
     "position": {
       "pos": "below",
-      "d_poc": -477.1448,
-      "d_vah": -638.3498,
-      "d_val": -315.9398,
-      "d_poc_atr": -1.5286,
-      "d_vah_atr": -2.0451,
-      "d_val_atr": -1.0122
+      "d_poc": -430.1644,
+      "d_vah": -591.3694,
+      "d_val": -268.9594,
+      "d_poc_atr": -1.3781,
+      "d_vah_atr": -1.8946,
+      "d_val_atr": -0.8617
     },
     "acceptance": {
       "side": "below",
@@ -234,21 +234,21 @@
       "row_size": 9.77,
       "poc": 22094.855,
       "vah": 22158.36,
-      "val": 21796.87,
+      "val": 21816.41,
       "high": 22391.320312,
       "low": 21714.369141,
-      "va_width": 361.49,
-      "va_share": 0.7212,
-      "total": 416.0,
+      "va_width": 341.95,
+      "va_share": 0.7056,
+      "total": 428.0,
       "shape": "B",
       "hvn": [
         21889.685,
-        21967.845,
+        21977.615,
         22094.855,
         22319.565
       ],
       "lvn": [
-        22016.695,
+        22026.465,
         22212.095
       ],
       "high_quality": "excess",
