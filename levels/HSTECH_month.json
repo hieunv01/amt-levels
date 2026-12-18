@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T01:50:59+00:00",
+  "generated_utc": "2026-12-18T03:21:24+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -52,8 +52,8 @@
       "high": 3661.889893,
       "low": 3435.139893,
       "va_width": 92.815,
-      "va_share": 0.724,
-      "total": 605.0,
+      "va_share": 0.7271,
+      "total": 612.0,
       "shape": "D",
       "hvn": [
         3553.8375
@@ -64,15 +64,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-18",
-    "last_close": 3606.06,
+    "last_close": 3569.03,
     "position": {
       "pos": "inside",
-      "d_poc": 135.2676,
-      "d_vah": -326.3649,
-      "d_val": 206.1001,
-      "d_poc_atr": 1.4623,
-      "d_vah_atr": -3.5281,
-      "d_val_atr": 2.228
+      "d_poc": 98.2375,
+      "d_vah": -363.395,
+      "d_val": 169.07,
+      "d_poc_atr": 1.062,
+      "d_vah_atr": -3.9284,
+      "d_val_atr": 1.8277
     },
     "acceptance": {
       "side": null,
@@ -241,8 +241,8 @@
       "high": 3661.889893,
       "low": 3435.139893,
       "va_width": 92.815,
-      "va_share": 0.724,
-      "total": 605.0,
+      "va_share": 0.7271,
+      "total": 612.0,
       "shape": "D",
       "hvn": [
         3553.8375
