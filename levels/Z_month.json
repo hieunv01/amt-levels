@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T14:27:57+00:00",
+  "generated_utc": "2026-12-18T16:45:33+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,12 +44,12 @@
       "row_size": 5.0,
       "poc": 10972.5,
       "vah": 11025.0,
-      "val": 10700.0,
+      "val": 10690.0,
       "high": 11025.530273,
       "low": 10472.719727,
-      "va_width": 325.0,
-      "va_share": 0.7104,
-      "total": 891.0,
+      "va_width": 335.0,
+      "va_share": 0.7135,
+      "total": 911.0,
       "shape": "B",
       "hvn": [
         10532.5,
@@ -58,7 +58,7 @@
         10977.5
       ],
       "lvn": [
-        10657.5,
+        10572.5,
         10832.5
       ],
       "high_quality": "normal",
@@ -66,15 +66,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-18",
-    "last_close": 10629.86,
+    "last_close": 10711.73,
     "position": {
       "pos": "inside",
-      "d_poc": -87.6396,
-      "d_vah": -290.1396,
-      "d_val": 94.8604,
-      "d_poc_atr": -0.7898,
-      "d_vah_atr": -2.6148,
-      "d_val_atr": 0.8549
+      "d_poc": -5.7695,
+      "d_vah": -208.2695,
+      "d_val": 176.7305,
+      "d_poc_atr": -0.05,
+      "d_vah_atr": -1.8037,
+      "d_val_atr": 1.5305
     },
     "acceptance": {
       "side": null,
@@ -82,7 +82,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 110.9614
+    "atr": 115.4692
   },
   "profiles": [
     {
@@ -228,12 +228,12 @@
       "row_size": 5.0,
       "poc": 10972.5,
       "vah": 11025.0,
-      "val": 10700.0,
+      "val": 10690.0,
       "high": 11025.530273,
       "low": 10472.719727,
-      "va_width": 325.0,
-      "va_share": 0.7104,
-      "total": 891.0,
+      "va_width": 335.0,
+      "va_share": 0.7135,
+      "total": 911.0,
       "shape": "B",
       "hvn": [
         10532.5,
@@ -242,7 +242,7 @@
         10977.5
       ],
       "lvn": [
-        10657.5,
+        10572.5,
         10832.5
       ],
       "high_quality": "normal",

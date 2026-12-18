@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T14:27:46+00:00",
+  "generated_utc": "2026-12-18T16:45:24+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,13 +43,13 @@
       "end": "2026-12-18 00:00:00",
       "row_size": 2.0,
       "poc": 6019.0,
-      "vah": 6096.0,
+      "vah": 6100.0,
       "val": 5998.0,
-      "high": 6109.419922,
+      "high": 6126.810059,
       "low": 5940.830078,
-      "va_width": 98.0,
-      "va_share": 0.7194,
-      "total": 670.0,
+      "va_width": 102.0,
+      "va_share": 0.7306,
+      "total": 709.0,
       "shape": "B",
       "hvn": [
         5969.0,
@@ -60,20 +60,20 @@
         5995.0,
         6067.0
       ],
-      "high_quality": "poor",
+      "high_quality": "excess",
       "low_quality": "excess",
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 6079.1,
+    "last_close": 6125.88,
     "position": {
       "pos": "below",
-      "d_poc": -105.8999,
-      "d_vah": -166.8999,
-      "d_val": -48.8999,
-      "d_poc_atr": -1.3877,
-      "d_vah_atr": -2.187,
-      "d_val_atr": -0.6408
+      "d_poc": -59.1201,
+      "d_vah": -120.1201,
+      "d_val": -2.1201,
+      "d_poc_atr": -0.7543,
+      "d_vah_atr": -1.5325,
+      "d_val_atr": -0.027
     },
     "acceptance": {
       "side": "below",
@@ -81,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 76.3157
+    "atr": 78.3814
   },
   "profiles": [
     {
@@ -230,13 +230,13 @@
       "end": "2026-12-18 00:00:00",
       "row_size": 2.0,
       "poc": 6019.0,
-      "vah": 6096.0,
+      "vah": 6100.0,
       "val": 5998.0,
-      "high": 6109.419922,
+      "high": 6126.810059,
       "low": 5940.830078,
-      "va_width": 98.0,
-      "va_share": 0.7194,
-      "total": 670.0,
+      "va_width": 102.0,
+      "va_share": 0.7306,
+      "total": 709.0,
       "shape": "B",
       "hvn": [
         5969.0,
@@ -247,7 +247,7 @@
         5995.0,
         6067.0
       ],
-      "high_quality": "poor",
+      "high_quality": "excess",
       "low_quality": "excess",
       "migration": "lower"
     }

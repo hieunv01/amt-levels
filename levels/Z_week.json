@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T14:27:57+00:00",
+  "generated_utc": "2026-12-18T16:45:33+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -48,32 +48,32 @@
       "high": 10823.179688,
       "low": 10472.719727,
       "va_width": 195.0,
-      "va_share": 0.7086,
-      "total": 429.0,
+      "va_share": 0.7121,
+      "total": 455.0,
       "shape": "B",
       "hvn": [
         10532.5,
-        10627.5,
+        10637.5,
         10792.5
       ],
       "lvn": [
         10612.5,
-        10712.5
+        10717.5
       ],
       "high_quality": "normal",
       "low_quality": "normal",
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 10629.86,
+    "last_close": 10711.73,
     "position": {
       "pos": "below",
-      "d_poc": -337.6396,
-      "d_vah": -400.1396,
-      "d_val": -265.1396,
-      "d_poc_atr": -3.0429,
-      "d_vah_atr": -3.6061,
-      "d_val_atr": -2.3895
+      "d_poc": -255.7695,
+      "d_vah": -318.2695,
+      "d_val": -183.2695,
+      "d_poc_atr": -2.215,
+      "d_vah_atr": -2.7563,
+      "d_val_atr": -1.5872
     },
     "acceptance": {
       "side": "below",
@@ -81,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 110.9614
+    "atr": 115.4692
   },
   "profiles": [
     {
@@ -244,17 +244,17 @@
       "high": 10823.179688,
       "low": 10472.719727,
       "va_width": 195.0,
-      "va_share": 0.7086,
-      "total": 429.0,
+      "va_share": 0.7121,
+      "total": 455.0,
       "shape": "B",
       "hvn": [
         10532.5,
-        10627.5,
+        10637.5,
         10792.5
       ],
       "lvn": [
         10612.5,
-        10712.5
+        10717.5
       ],
       "high_quality": "normal",
       "low_quality": "normal",

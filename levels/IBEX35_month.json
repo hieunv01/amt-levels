@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T14:27:52+00:00",
+  "generated_utc": "2026-12-18T16:45:29+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -50,8 +50,8 @@
       "high": 19767.599609,
       "low": 18569.699219,
       "va_width": 830.0,
-      "va_share": 0.7074,
-      "total": 957.0,
+      "va_share": 0.7122,
+      "total": 973.0,
       "shape": "B",
       "hvn": [
         18935.0,
@@ -65,23 +65,23 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 18933.0,
+    "last_close": 19048.2,
     "position": {
-      "pos": "below",
-      "d_poc": -1062.0,
-      "d_vah": -1147.0,
-      "d_val": -97.0,
-      "d_poc_atr": -4.5026,
-      "d_vah_atr": -4.863,
-      "d_val_atr": -0.4113
+      "pos": "inside",
+      "d_poc": -946.8008,
+      "d_vah": -1031.8008,
+      "d_val": 18.1992,
+      "d_poc_atr": -3.919,
+      "d_vah_atr": -4.2708,
+      "d_val_atr": 0.0753
     },
     "acceptance": {
-      "side": "below",
-      "count": 4,
-      "accepted": true
+      "side": null,
+      "count": 0,
+      "accepted": false
     },
-    "failed_auction_today": null,
-    "atr": 235.8641
+    "failed_auction_today": "failed_below",
+    "atr": 241.5926
   },
   "profiles": [
     {
@@ -226,8 +226,8 @@
       "high": 19767.599609,
       "low": 18569.699219,
       "va_width": 830.0,
-      "va_share": 0.7074,
-      "total": 957.0,
+      "va_share": 0.7122,
+      "total": 973.0,
       "shape": "B",
       "hvn": [
         18935.0,
