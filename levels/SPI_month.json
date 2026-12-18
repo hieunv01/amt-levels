@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T13:48:05+00:00",
+  "generated_utc": "2026-12-18T14:28:03+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
