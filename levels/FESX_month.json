@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T05:21:23+00:00",
+  "generated_utc": "2026-12-18T07:21:07+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",

@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T05:21:38+00:00",
+  "generated_utc": "2026-12-18T07:21:23+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -40,21 +40,22 @@
       "end": "2026-12-18 00:00:00",
       "row_size": 9.77,
       "poc": 22094.855,
-      "vah": 22177.9,
+      "vah": 22158.36,
       "val": 21796.87,
       "high": 22391.320312,
       "low": 21714.369141,
-      "va_width": 381.03,
-      "va_share": 0.7168,
-      "total": 392.0,
+      "va_width": 361.49,
+      "va_share": 0.7212,
+      "total": 416.0,
       "shape": "B",
       "hvn": [
         21889.685,
+        21967.845,
         22094.855,
         22319.565
       ],
       "lvn": [
-        22006.925,
+        22016.695,
         22212.095
       ],
       "high_quality": "excess",
@@ -62,15 +63,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 22027.48,
+    "last_close": 21959.66,
     "position": {
       "pos": "below",
-      "d_poc": -409.3245,
-      "d_vah": -570.5295,
-      "d_val": -248.1195,
-      "d_poc_atr": -1.3113,
-      "d_vah_atr": -1.8278,
-      "d_val_atr": -0.7949
+      "d_poc": -477.1448,
+      "d_vah": -638.3498,
+      "d_val": -315.9398,
+      "d_poc_atr": -1.5286,
+      "d_vah_atr": -2.0451,
+      "d_val_atr": -1.0122
     },
     "acceptance": {
       "side": "below",
@@ -232,21 +233,22 @@
       "end": "2026-12-18 00:00:00",
       "row_size": 9.77,
       "poc": 22094.855,
-      "vah": 22177.9,
+      "vah": 22158.36,
       "val": 21796.87,
       "high": 22391.320312,
       "low": 21714.369141,
-      "va_width": 381.03,
-      "va_share": 0.7168,
-      "total": 392.0,
+      "va_width": 361.49,
+      "va_share": 0.7212,
+      "total": 416.0,
       "shape": "B",
       "hvn": [
         21889.685,
+        21967.845,
         22094.855,
         22319.565
       ],
       "lvn": [
-        22006.925,
+        22016.695,
         22212.095
       ],
       "high_quality": "excess",

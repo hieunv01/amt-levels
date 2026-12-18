@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-18T05:21:45+00:00",
+  "generated_utc": "2026-12-18T07:21:30+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,14 +43,14 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-18 00:00:00",
       "row_size": 2.4425,
-      "poc": 5274.57875,
-      "vah": 5461.43,
-      "val": 5112.1525,
+      "poc": 5120.70125,
+      "vah": 5424.7925,
+      "val": 5080.4,
       "high": 5682.549805,
       "low": 4862.120117,
-      "va_width": 349.2775,
-      "va_share": 0.7116,
-      "total": 2601081.0,
+      "va_width": 344.3925,
+      "va_share": 0.7038,
+      "total": 2625138.0,
       "shape": "B",
       "hvn": [
         5135.35625,
@@ -66,15 +66,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-18",
-    "last_close": 5157.08,
+    "last_close": 5122.09,
     "position": {
       "pos": "inside",
-      "d_poc": 109.6538,
-      "d_vah": -350.7574,
-      "d_val": 286.7351,
-      "d_poc_atr": 0.5374,
-      "d_vah_atr": -1.7192,
-      "d_val_atr": 1.4054
+      "d_poc": 74.6636,
+      "d_vah": -385.7477,
+      "d_val": 251.7448,
+      "d_poc_atr": 0.3651,
+      "d_vah_atr": -1.8865,
+      "d_val_atr": 1.2311
     },
     "acceptance": {
       "side": null,
@@ -82,7 +82,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 204.0292
+    "atr": 204.4828
   },
   "profiles": [
     {
@@ -236,14 +236,14 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-18 00:00:00",
       "row_size": 2.4425,
-      "poc": 5274.57875,
-      "vah": 5461.43,
-      "val": 5112.1525,
+      "poc": 5120.70125,
+      "vah": 5424.7925,
+      "val": 5080.4,
       "high": 5682.549805,
       "low": 4862.120117,
-      "va_width": 349.2775,
-      "va_share": 0.7116,
-      "total": 2601081.0,
+      "va_width": 344.3925,
+      "va_share": 0.7038,
+      "total": 2625138.0,
       "shape": "B",
       "hvn": [
         5135.35625,
