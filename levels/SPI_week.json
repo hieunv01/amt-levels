@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T23:21:02+00:00",
+  "generated_utc": "2026-12-18T01:21:30+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,13 +43,13 @@
       "end": "2026-12-18 00:00:00",
       "row_size": 2.4899999999999998,
       "poc": 8738.655,
-      "vah": 8849.46,
+      "vah": 8844.48,
       "val": 8685.12,
       "high": 8909.200195,
       "low": 8685.900391,
-      "va_width": 164.34,
-      "va_share": 0.7234,
-      "total": 376.0,
+      "va_width": 159.36,
+      "va_share": 0.7215,
+      "total": 413.0,
       "shape": "B",
       "hvn": [
         8733.675,
@@ -57,22 +57,22 @@
         8868.135
       ],
       "lvn": [
-        8793.435
+        8800.905
       ],
       "high_quality": "poor",
       "low_quality": "normal",
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 8786.7,
+    "last_close": 8783.1,
     "position": {
       "pos": "below",
-      "d_poc": -327.9448,
-      "d_vah": -388.9498,
-      "d_val": -301.7998,
-      "d_poc_atr": -3.9048,
-      "d_vah_atr": -4.6311,
-      "d_val_atr": -3.5935
+      "d_poc": -331.5454,
+      "d_vah": -392.5504,
+      "d_val": -305.4004,
+      "d_poc_atr": -3.9064,
+      "d_vah_atr": -4.6252,
+      "d_val_atr": -3.5984
     },
     "acceptance": {
       "side": "below",
@@ -80,7 +80,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 83.9857
+    "atr": 84.8714
   },
   "profiles": [
     {
@@ -238,13 +238,13 @@
       "end": "2026-12-18 00:00:00",
       "row_size": 2.4899999999999998,
       "poc": 8738.655,
-      "vah": 8849.46,
+      "vah": 8844.48,
       "val": 8685.12,
       "high": 8909.200195,
       "low": 8685.900391,
-      "va_width": 164.34,
-      "va_share": 0.7234,
-      "total": 376.0,
+      "va_width": 159.36,
+      "va_share": 0.7215,
+      "total": 413.0,
       "shape": "B",
       "hvn": [
         8733.675,
@@ -252,7 +252,7 @@
         8868.135
       ],
       "lvn": [
-        8793.435
+        8800.905
       ],
       "high_quality": "poor",
       "low_quality": "normal",

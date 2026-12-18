@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-17T23:21:02+00:00",
+  "generated_utc": "2026-12-18T01:21:31+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -51,12 +51,12 @@
       "row_size": 3.984,
       "poc": 9113.4,
       "vah": 9203.04,
-      "val": 8888.304,
+      "val": 8880.336,
       "high": 9200.099609,
       "low": 8685.900391,
-      "va_width": 314.736,
-      "va_share": 0.7093,
-      "total": 602.0,
+      "va_width": 322.704,
+      "va_share": 0.7027,
+      "total": 619.0,
       "shape": "B",
       "hvn": [
         8734.92,
@@ -64,7 +64,7 @@
         9157.224
       ],
       "lvn": [
-        8790.696,
+        8802.648,
         8914.2
       ],
       "high_quality": "poor",
@@ -72,23 +72,23 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-18",
-    "last_close": 8786.7,
+    "last_close": 8783.1,
     "position": {
       "pos": "inside",
-      "d_poc": -71.7238,
-      "d_vah": -368.5318,
-      "d_val": 17.9162,
-      "d_poc_atr": -0.854,
-      "d_vah_atr": -4.388,
-      "d_val_atr": 0.2133
+      "d_poc": -75.3244,
+      "d_vah": -372.1324,
+      "d_val": 14.3156,
+      "d_poc_atr": -0.8875,
+      "d_vah_atr": -4.3847,
+      "d_val_atr": 0.1687
     },
     "acceptance": {
       "side": null,
       "count": 0,
       "accepted": false
     },
-    "failed_auction_today": null,
-    "atr": 83.9857
+    "failed_auction_today": "failed_below",
+    "atr": 84.8714
   },
   "profiles": [
     {
@@ -243,12 +243,12 @@
       "row_size": 3.984,
       "poc": 9113.4,
       "vah": 9203.04,
-      "val": 8888.304,
+      "val": 8880.336,
       "high": 9200.099609,
       "low": 8685.900391,
-      "va_width": 314.736,
-      "va_share": 0.7093,
-      "total": 602.0,
+      "va_width": 322.704,
+      "va_share": 0.7027,
+      "total": 619.0,
       "shape": "B",
       "hvn": [
         8734.92,
@@ -256,7 +256,7 @@
         9157.224
       ],
       "lvn": [
-        8790.696,
+        8802.648,
         8914.2
       ],
       "high_quality": "poor",
