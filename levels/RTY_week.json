@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:RTY=F",
   "kind": "volume",
-  "generated_utc": "2026-12-18T11:20:52+00:00",
+  "generated_utc": "2026-12-18T13:20:57+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,11 +46,11 @@
       "poc": 2653.5,
       "vah": 2686.0,
       "val": 2623.0,
-      "high": 2693.199951,
+      "high": 2693.800049,
       "low": 2594.5,
       "va_width": 63.0,
-      "va_share": 0.7226,
-      "total": 1175564.0,
+      "va_share": 0.7193,
+      "total": 1181123.0,
       "shape": "B",
       "hvn": [
         2615.5,
@@ -63,21 +63,21 @@
         2637.5,
         2664.5
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "normal",
       "tpo_poc": 2657.5,
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 2687.4,
+    "last_close": 2688.1,
     "position": {
       "pos": "inside",
-      "d_poc": -30.1001,
-      "d_vah": -60.6001,
-      "d_val": 26.3999,
-      "d_poc_atr": -0.6307,
-      "d_vah_atr": -1.2699,
-      "d_val_atr": 0.5532
+      "d_poc": -29.3999,
+      "d_vah": -59.8999,
+      "d_val": 27.1001,
+      "d_poc_atr": -0.6125,
+      "d_vah_atr": -1.2479,
+      "d_val_atr": 0.5646
     },
     "acceptance": {
       "side": null,
@@ -85,7 +85,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 47.7215
+    "atr": 48.0
   },
   "profiles": [
     {
@@ -234,11 +234,11 @@
       "poc": 2653.5,
       "vah": 2686.0,
       "val": 2623.0,
-      "high": 2693.199951,
+      "high": 2693.800049,
       "low": 2594.5,
       "va_width": 63.0,
-      "va_share": 0.7226,
-      "total": 1175564.0,
+      "va_share": 0.7193,
+      "total": 1181123.0,
       "shape": "B",
       "hvn": [
         2615.5,
@@ -251,7 +251,7 @@
         2637.5,
         2664.5
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "normal",
       "tpo_poc": 2657.5,
       "migration": "overlap_lower"

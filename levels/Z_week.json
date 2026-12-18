@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-18T11:21:08+00:00",
+  "generated_utc": "2026-12-18T13:21:14+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,19 +43,21 @@
       "end": "2026-12-18 00:00:00",
       "row_size": 5.0,
       "poc": 10537.5,
-      "vah": 10700.0,
+      "vah": 10690.0,
       "val": 10495.0,
       "high": 10823.179688,
       "low": 10472.719727,
-      "va_width": 205.0,
-      "va_share": 0.7037,
-      "total": 405.0,
+      "va_width": 195.0,
+      "va_share": 0.7038,
+      "total": 422.0,
       "shape": "B",
       "hvn": [
         10532.5,
+        10637.5,
         10792.5
       ],
       "lvn": [
+        10612.5,
         10712.5
       ],
       "high_quality": "normal",
@@ -63,15 +65,15 @@
       "migration": "lower"
     },
     "last_date": "2026-12-18",
-    "last_close": 10624.15,
+    "last_close": 10628.86,
     "position": {
       "pos": "below",
-      "d_poc": -343.3496,
-      "d_vah": -405.8496,
-      "d_val": -270.8496,
-      "d_poc_atr": -3.1032,
-      "d_vah_atr": -3.6681,
-      "d_val_atr": -2.448
+      "d_poc": -338.6396,
+      "d_vah": -401.1396,
+      "d_val": -266.1396,
+      "d_poc_atr": -3.0519,
+      "d_vah_atr": -3.6151,
+      "d_val_atr": -2.3985
     },
     "acceptance": {
       "side": "below",
@@ -79,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 110.6428
+    "atr": 110.9614
   },
   "profiles": [
     {
@@ -237,19 +239,21 @@
       "end": "2026-12-18 00:00:00",
       "row_size": 5.0,
       "poc": 10537.5,
-      "vah": 10700.0,
+      "vah": 10690.0,
       "val": 10495.0,
       "high": 10823.179688,
       "low": 10472.719727,
-      "va_width": 205.0,
-      "va_share": 0.7037,
-      "total": 405.0,
+      "va_width": 195.0,
+      "va_share": 0.7038,
+      "total": 422.0,
       "shape": "B",
       "hvn": [
         10532.5,
+        10637.5,
         10792.5
       ],
       "lvn": [
+        10612.5,
         10712.5
       ],
       "high_quality": "normal",
