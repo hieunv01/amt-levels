@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-18T03:21:19+00:00",
+  "generated_utc": "2026-12-18T05:21:45+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,11 +49,11 @@
       "high": 5682.549805,
       "low": 4862.120117,
       "va_width": 349.2775,
-      "va_share": 0.7078,
-      "total": 2567554.0,
+      "va_share": 0.7116,
+      "total": 2601081.0,
       "shape": "B",
       "hvn": [
-        5132.91375,
+        5135.35625,
         5274.57875,
         5362.50875
       ],
@@ -66,15 +66,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-18",
-    "last_close": 5168.37,
+    "last_close": 5157.08,
     "position": {
       "pos": "inside",
-      "d_poc": 120.9439,
-      "d_vah": -339.4674,
-      "d_val": 298.0251,
-      "d_poc_atr": 0.5928,
-      "d_vah_atr": -1.6638,
-      "d_val_atr": 1.4607
+      "d_poc": 109.6538,
+      "d_vah": -350.7574,
+      "d_val": 286.7351,
+      "d_poc_atr": 0.5374,
+      "d_vah_atr": -1.7192,
+      "d_val_atr": 1.4054
     },
     "acceptance": {
       "side": null,
@@ -93,24 +93,22 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 2.4425,
       "poc": 7524.12125,
-      "vah": 8101.7725,
-      "val": 6560.555,
+      "vah": 7911.2575,
+      "val": 6492.165,
       "high": 8620.150391,
       "low": 5262.77002,
-      "va_width": 1541.2175,
-      "va_share": 0.7007,
-      "total": 7661414.0,
-      "shape": "B",
+      "va_width": 1419.0925,
+      "va_share": 0.7019,
+      "total": 8682003.0,
+      "shape": "P",
       "hvn": [
-        7020.96625,
+        6896.39875,
         7541.21875
       ],
-      "lvn": [
-        7304.29625
-      ],
+      "lvn": [],
       "high_quality": "excess",
       "low_quality": "excess",
-      "tpo_poc": 7524.12125,
+      "tpo_poc": 6735.19375,
       "migration": "lower"
     },
     {
@@ -244,11 +242,11 @@
       "high": 5682.549805,
       "low": 4862.120117,
       "va_width": 349.2775,
-      "va_share": 0.7078,
-      "total": 2567554.0,
+      "va_share": 0.7116,
+      "total": 2601081.0,
       "shape": "B",
       "hvn": [
-        5132.91375,
+        5135.35625,
         5274.57875,
         5362.50875
       ],
