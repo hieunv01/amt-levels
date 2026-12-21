@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-21T07:21:00+00:00",
+  "generated_utc": "2026-12-21T09:21:34+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -126,8 +126,8 @@
       "high": 5065.740234,
       "low": 4586.799805,
       "va_width": 226.6,
-      "va_share": 0.7016,
-      "total": 781423.0,
+      "va_share": 0.702,
+      "total": 782547.0,
       "shape": "B",
       "hvn": [
         4723.58,
