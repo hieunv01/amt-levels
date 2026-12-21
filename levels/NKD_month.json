@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:NKD=F",
   "kind": "volume",
-  "generated_utc": "2026-12-21T09:21:01+00:00",
+  "generated_utc": "2026-12-21T11:20:45+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -45,20 +45,22 @@
       "row_size": 50.0,
       "poc": 59775.0,
       "vah": 61300.0,
-      "val": 58750.0,
+      "val": 58650.0,
       "high": 62170.0,
       "low": 57020.0,
-      "va_width": 2550.0,
-      "va_share": 0.7119,
-      "total": 79201.0,
+      "va_width": 2650.0,
+      "va_share": 0.707,
+      "total": 81579.0,
       "shape": "B",
       "hvn": [
         58375.0,
         59775.0,
-        61075.0
+        61075.0,
+        61725.0
       ],
       "lvn": [
-        58775.0
+        58775.0,
+        61425.0
       ],
       "high_quality": "normal",
       "low_quality": "excess",
@@ -66,15 +68,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-21",
-    "last_close": 61740.0,
+    "last_close": 61855.0,
     "position": {
       "pos": "above",
-      "d_poc": 3265.0,
-      "d_vah": 640.0,
-      "d_val": 5290.0,
-      "d_poc_atr": 2.053,
-      "d_vah_atr": 0.4024,
-      "d_val_atr": 3.3263
+      "d_poc": 3380.0,
+      "d_vah": 755.0,
+      "d_val": 5405.0,
+      "d_poc_atr": 2.1168,
+      "d_vah_atr": 0.4728,
+      "d_val_atr": 3.3849
     },
     "acceptance": {
       "side": "above",
@@ -82,7 +84,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 1590.3571
+    "atr": 1596.7857
   },
   "profiles": [
     {
@@ -230,20 +232,22 @@
       "row_size": 50.0,
       "poc": 59775.0,
       "vah": 61300.0,
-      "val": 58750.0,
+      "val": 58650.0,
       "high": 62170.0,
       "low": 57020.0,
-      "va_width": 2550.0,
-      "va_share": 0.7119,
-      "total": 79201.0,
+      "va_width": 2650.0,
+      "va_share": 0.707,
+      "total": 81579.0,
       "shape": "B",
       "hvn": [
         58375.0,
         59775.0,
-        61075.0
+        61075.0,
+        61725.0
       ],
       "lvn": [
-        58775.0
+        58775.0,
+        61425.0
       ],
       "high_quality": "normal",
       "low_quality": "excess",
