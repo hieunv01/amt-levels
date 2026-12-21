@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-21T01:14:03+00:00",
+  "generated_utc": "2026-12-21T01:38:49+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,33 +45,34 @@
       "start": "2026-12-21 00:00:00",
       "end": "2026-12-21 00:00:00",
       "row_size": 4.12,
-      "poc": 5193.26,
-      "vah": 5211.8,
-      "val": 5174.72,
+      "poc": 5189.14,
+      "vah": 5207.68,
+      "val": 5170.6,
       "high": 5220.299805,
-      "low": 5169.950195,
+      "low": 5156.029785,
       "va_width": 37.08,
-      "va_share": 0.7531,
-      "total": 44026.0,
+      "va_share": 0.712,
+      "total": 55986.0,
       "shape": "D",
       "hvn": [
-        5201.5
+        5185.02
       ],
       "lvn": [],
-      "high_quality": "poor",
-      "low_quality": "poor",
+      "high_quality": "excess",
+      "low_quality": "excess",
+      "tpo_poc": 5189.14,
       "migration": "inside"
     },
     "last_date": "2026-12-21",
-    "last_close": 5171.86,
+    "last_close": 5182.53,
     "position": {
       "pos": "inside",
-      "d_poc": 19.7999,
-      "d_vah": -56.4201,
-      "d_val": 161.9399,
-      "d_poc_atr": 0.1017,
-      "d_vah_atr": -0.2897,
-      "d_val_atr": 0.8314
+      "d_poc": 30.4698,
+      "d_vah": -45.7502,
+      "d_val": 172.6098,
+      "d_poc_atr": 0.1564,
+      "d_vah_atr": -0.2349,
+      "d_val_atr": 0.8862
     },
     "acceptance": {
       "side": null,
@@ -233,21 +234,22 @@
       "start": "2026-12-21 00:00:00",
       "end": "2026-12-21 00:00:00",
       "row_size": 4.12,
-      "poc": 5193.26,
-      "vah": 5211.8,
-      "val": 5174.72,
+      "poc": 5189.14,
+      "vah": 5207.68,
+      "val": 5170.6,
       "high": 5220.299805,
-      "low": 5169.950195,
+      "low": 5156.029785,
       "va_width": 37.08,
-      "va_share": 0.7531,
-      "total": 44026.0,
+      "va_share": 0.712,
+      "total": 55986.0,
       "shape": "D",
       "hvn": [
-        5201.5
+        5185.02
       ],
       "lvn": [],
-      "high_quality": "poor",
-      "low_quality": "poor",
+      "high_quality": "excess",
+      "low_quality": "excess",
+      "tpo_poc": 5189.14,
       "migration": "inside"
     }
   ]
