@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-21T11:21:01+00:00",
+  "generated_utc": "2026-12-21T13:21:08+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -47,32 +47,32 @@
       "end": "2026-12-21 00:00:00",
       "row_size": 10.0,
       "poc": 19105.0,
-      "vah": 19130.0,
-      "val": 19040.0,
-      "high": 19137.0,
+      "vah": 19150.0,
+      "val": 19060.0,
+      "high": 19170.199219,
       "low": 19003.800781,
       "va_width": 90.0,
-      "va_share": 0.7895,
-      "total": 38.0,
-      "shape": "P",
+      "va_share": 0.7308,
+      "total": 52.0,
+      "shape": "D",
       "hvn": [
-        19105.0
+        19115.0
       ],
       "lvn": [],
-      "high_quality": "poor",
+      "high_quality": "excess",
       "low_quality": "excess",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-21",
-    "last_close": 19136.6,
+    "last_close": 19155.0,
     "position": {
       "pos": "above",
-      "d_poc": 91.5996,
-      "d_vah": 26.5996,
-      "d_val": 356.5996,
-      "d_poc_atr": 0.3824,
-      "d_vah_atr": 0.111,
-      "d_val_atr": 1.4888
+      "d_poc": 110.0,
+      "d_vah": 45.0,
+      "d_val": 375.0,
+      "d_poc_atr": 0.4547,
+      "d_vah_atr": 0.186,
+      "d_val_atr": 1.5502
     },
     "acceptance": {
       "side": "above",
@@ -80,7 +80,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 239.5283
+    "atr": 241.8997
   },
   "profiles": [
     {
@@ -232,19 +232,19 @@
       "end": "2026-12-21 00:00:00",
       "row_size": 10.0,
       "poc": 19105.0,
-      "vah": 19130.0,
-      "val": 19040.0,
-      "high": 19137.0,
+      "vah": 19150.0,
+      "val": 19060.0,
+      "high": 19170.199219,
       "low": 19003.800781,
       "va_width": 90.0,
-      "va_share": 0.7895,
-      "total": 38.0,
-      "shape": "P",
+      "va_share": 0.7308,
+      "total": 52.0,
+      "shape": "D",
       "hvn": [
-        19105.0
+        19115.0
       ],
       "lvn": [],
-      "high_quality": "poor",
+      "high_quality": "excess",
       "low_quality": "excess",
       "migration": "overlap_higher"
     }
