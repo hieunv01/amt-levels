@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:RTY=F",
   "kind": "volume",
-  "generated_utc": "2026-12-21T22:32:58+00:00",
+  "generated_utc": "2026-12-21T23:18:49+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -47,7 +47,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-21 00:00:00",
-      "end": "2026-12-21 00:00:00",
+      "end": "2026-12-22 00:00:00",
       "row_size": 1.0,
       "poc": 2712.5,
       "vah": 2719.0,
@@ -55,8 +55,8 @@
       "high": 2723.600098,
       "low": 2698.5,
       "va_width": 9.0,
-      "va_share": 0.7288,
-      "total": 150532.0,
+      "va_share": 0.7281,
+      "total": 150742.0,
       "shape": "D",
       "hvn": [
         2713.5
@@ -67,24 +67,24 @@
       "tpo_poc": 2712.5,
       "migration": "higher"
     },
-    "last_date": "2026-12-21",
-    "last_close": 2718.6,
+    "last_date": "2026-12-22",
+    "last_close": 2721.5,
     "position": {
       "pos": "above",
-      "d_poc": 65.1001,
-      "d_vah": 26.6001,
-      "d_val": 95.6001,
-      "d_poc_atr": 1.3301,
-      "d_vah_atr": 0.5435,
-      "d_val_atr": 1.9533
+      "d_poc": 68.0,
+      "d_vah": 29.5,
+      "d_val": 98.5,
+      "d_poc_atr": 1.4475,
+      "d_vah_atr": 0.6279,
+      "d_val_atr": 2.0967
     },
     "acceptance": {
       "side": "above",
-      "count": 1,
-      "accepted": false
+      "count": 2,
+      "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 48.9429
+    "atr": 46.9786
   },
   "profiles": [
     {
@@ -234,7 +234,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-21 00:00:00",
-      "end": "2026-12-21 00:00:00",
+      "end": "2026-12-22 00:00:00",
       "row_size": 1.0,
       "poc": 2712.5,
       "vah": 2719.0,
@@ -242,8 +242,8 @@
       "high": 2723.600098,
       "low": 2698.5,
       "va_width": 9.0,
-      "va_share": 0.7288,
-      "total": 150532.0,
+      "va_share": 0.7281,
+      "total": 150742.0,
       "shape": "D",
       "hvn": [
         2713.5
