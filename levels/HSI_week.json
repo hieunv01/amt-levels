@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-21T03:46:18+00:00",
+  "generated_utc": "2026-12-21T05:21:21+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,16 +46,16 @@
       "end": "2026-12-21 00:00:00",
       "row_size": 9.77,
       "poc": 22202.325,
-      "vah": 22246.29,
+      "vah": 22226.75,
       "val": 22138.82,
       "high": 22242.070312,
       "low": 22037.529297,
-      "va_width": 107.47,
-      "va_share": 0.7442,
-      "total": 43.0,
+      "va_width": 87.93,
+      "va_share": 0.7308,
+      "total": 52.0,
       "shape": "P",
       "hvn": [
-        22202.325
+        22192.555
       ],
       "lvn": [],
       "high_quality": "normal",
@@ -63,15 +63,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-21",
-    "last_close": 22207.59,
+    "last_close": 22173.64,
     "position": {
       "pos": "above",
-      "d_poc": 112.7348,
-      "d_vah": 49.2298,
-      "d_val": 391.1798,
-      "d_poc_atr": 0.3671,
-      "d_vah_atr": 0.1603,
-      "d_val_atr": 1.2737
+      "d_poc": 78.7856,
+      "d_vah": 15.2806,
+      "d_val": 357.2306,
+      "d_poc_atr": 0.2565,
+      "d_vah_atr": 0.0498,
+      "d_val_atr": 1.1631
     },
     "acceptance": {
       "side": "above",
@@ -128,8 +128,8 @@
       "high": 22781.029297,
       "low": 21915.880859,
       "va_width": 381.03,
-      "va_share": 0.7116,
-      "total": 579.0,
+      "va_share": 0.7111,
+      "total": 578.0,
       "shape": "B",
       "hvn": [
         22378.185,
@@ -234,16 +234,16 @@
       "end": "2026-12-21 00:00:00",
       "row_size": 9.77,
       "poc": 22202.325,
-      "vah": 22246.29,
+      "vah": 22226.75,
       "val": 22138.82,
       "high": 22242.070312,
       "low": 22037.529297,
-      "va_width": 107.47,
-      "va_share": 0.7442,
-      "total": 43.0,
+      "va_width": 87.93,
+      "va_share": 0.7308,
+      "total": 52.0,
       "shape": "P",
       "hvn": [
-        22202.325
+        22192.555
       ],
       "lvn": [],
       "high_quality": "normal",

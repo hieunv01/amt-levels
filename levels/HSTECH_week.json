@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-21T03:46:29+00:00",
+  "generated_utc": "2026-12-21T05:21:32+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,33 +43,33 @@
       "end": "2026-12-21 00:00:00",
       "row_size": 2.0,
       "poc": 3631.0,
-      "vah": 3652.0,
-      "val": 3606.0,
-      "high": 3656.429932,
+      "vah": 3656.0,
+      "val": 3610.0,
+      "high": 3657.280029,
       "low": 3570.01001,
       "va_width": 46.0,
-      "va_share": 0.7105,
-      "total": 76.0,
+      "va_share": 0.7303,
+      "total": 89.0,
       "shape": "P",
       "hvn": [
         3629.0,
-        3651.0
+        3653.0
       ],
       "lvn": [],
-      "high_quality": "excess",
+      "high_quality": "poor",
       "low_quality": "excess",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-21",
-    "last_close": 3648.84,
+    "last_close": 3642.1,
     "position": {
       "pos": "above",
-      "d_poc": 93.8401,
-      "d_vah": 36.8401,
-      "d_val": 118.8401,
-      "d_poc_atr": 0.9947,
-      "d_vah_atr": 0.3905,
-      "d_val_atr": 1.2597
+      "d_poc": 87.1001,
+      "d_vah": 30.1001,
+      "d_val": 112.1001,
+      "d_poc_atr": 0.9226,
+      "d_vah_atr": 0.3188,
+      "d_val_atr": 1.1875
     },
     "acceptance": {
       "side": "above",
@@ -77,7 +77,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 94.3429
+    "atr": 94.4036
   },
   "profiles": [
     {
@@ -228,20 +228,20 @@
       "end": "2026-12-21 00:00:00",
       "row_size": 2.0,
       "poc": 3631.0,
-      "vah": 3652.0,
-      "val": 3606.0,
-      "high": 3656.429932,
+      "vah": 3656.0,
+      "val": 3610.0,
+      "high": 3657.280029,
       "low": 3570.01001,
       "va_width": 46.0,
-      "va_share": 0.7105,
-      "total": 76.0,
+      "va_share": 0.7303,
+      "total": 89.0,
       "shape": "P",
       "hvn": [
         3629.0,
-        3651.0
+        3653.0
       ],
       "lvn": [],
-      "high_quality": "excess",
+      "high_quality": "poor",
       "low_quality": "excess",
       "migration": "overlap_higher"
     }
