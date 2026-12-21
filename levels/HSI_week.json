@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-21T05:21:21+00:00",
+  "generated_utc": "2026-12-21T07:20:57+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -51,8 +51,8 @@
       "high": 22242.070312,
       "low": 22037.529297,
       "va_width": 87.93,
-      "va_share": 0.7308,
-      "total": 52.0,
+      "va_share": 0.8,
+      "total": 75.0,
       "shape": "P",
       "hvn": [
         22192.555
@@ -63,15 +63,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-21",
-    "last_close": 22173.64,
+    "last_close": 22209.33,
     "position": {
       "pos": "above",
-      "d_poc": 78.7856,
-      "d_vah": 15.2806,
-      "d_val": 357.2306,
-      "d_poc_atr": 0.2565,
-      "d_vah_atr": 0.0498,
-      "d_val_atr": 1.1631
+      "d_poc": 114.4751,
+      "d_vah": 50.9701,
+      "d_val": 392.9201,
+      "d_poc_atr": 0.3727,
+      "d_vah_atr": 0.166,
+      "d_val_atr": 1.2794
     },
     "acceptance": {
       "side": "above",
@@ -239,8 +239,8 @@
       "high": 22242.070312,
       "low": 22037.529297,
       "va_width": 87.93,
-      "va_share": 0.7308,
-      "total": 52.0,
+      "va_share": 0.8,
+      "total": 75.0,
       "shape": "P",
       "hvn": [
         22192.555
