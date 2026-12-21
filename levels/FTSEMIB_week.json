@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-21T13:21:10+00:00",
+  "generated_utc": "2026-12-21T15:21:33+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,17 +43,17 @@
       "start": "2026-12-21 00:00:00",
       "end": "2026-12-21 00:00:00",
       "row_size": 20.0,
-      "poc": 50290.0,
+      "poc": 50330.0,
       "vah": 50420.0,
-      "val": 50040.0,
-      "high": 50413.148438,
+      "val": 50080.0,
+      "high": 50414.46875,
       "low": 49829.761719,
-      "va_width": 380.0,
-      "va_share": 0.7288,
-      "total": 59.0,
+      "va_width": 340.0,
+      "va_share": 0.7468,
+      "total": 79.0,
       "shape": "P",
       "hvn": [
-        50310.0
+        50350.0
       ],
       "lvn": [],
       "high_quality": "normal",
@@ -61,15 +61,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-21",
-    "last_close": 50410.52,
+    "last_close": 50238.25,
     "position": {
       "pos": "above",
-      "d_poc": 1020.5195,
-      "d_vah": 890.5195,
-      "d_val": 1710.5195,
-      "d_poc_atr": 1.3933,
-      "d_vah_atr": 1.2158,
-      "d_val_atr": 2.3353
+      "d_poc": 848.25,
+      "d_vah": 718.25,
+      "d_val": 1538.25,
+      "d_poc_atr": 1.1579,
+      "d_vah_atr": 0.9805,
+      "d_val_atr": 2.0999
     },
     "acceptance": {
       "side": "above",
@@ -77,7 +77,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 732.4545
+    "atr": 732.5488
   },
   "profiles": [
     {
@@ -229,17 +229,17 @@
       "start": "2026-12-21 00:00:00",
       "end": "2026-12-21 00:00:00",
       "row_size": 20.0,
-      "poc": 50290.0,
+      "poc": 50330.0,
       "vah": 50420.0,
-      "val": 50040.0,
-      "high": 50413.148438,
+      "val": 50080.0,
+      "high": 50414.46875,
       "low": 49829.761719,
-      "va_width": 380.0,
-      "va_share": 0.7288,
-      "total": 59.0,
+      "va_width": 340.0,
+      "va_share": 0.7468,
+      "total": 79.0,
       "shape": "P",
       "hvn": [
-        50310.0
+        50350.0
       ],
       "lvn": [],
       "high_quality": "normal",
