@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-22T09:21:14+00:00",
+  "generated_utc": "2026-12-22T11:21:21+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,32 +44,35 @@
       "end": "2026-12-22 00:00:00",
       "row_size": 20.0,
       "poc": 50330.0,
-      "vah": 50420.0,
-      "val": 50000.0,
-      "high": 50911.390625,
+      "vah": 50700.0,
+      "val": 49820.0,
+      "high": 50927.628906,
       "low": 49829.761719,
-      "va_width": 420.0,
-      "va_share": 0.7143,
-      "total": 112.0,
-      "shape": "D",
+      "va_width": 880.0,
+      "va_share": 0.7007,
+      "total": 137.0,
+      "shape": "B",
       "hvn": [
-        50350.0
+        50350.0,
+        50790.0
       ],
-      "lvn": [],
-      "high_quality": "normal",
+      "lvn": [
+        50450.0
+      ],
+      "high_quality": "poor",
       "low_quality": "excess",
       "migration": "higher"
     },
     "last_date": "2026-12-22",
-    "last_close": 50888.61,
+    "last_close": 50752.51,
     "position": {
       "pos": "above",
-      "d_poc": 1498.6094,
-      "d_vah": 1368.6094,
-      "d_val": 2188.6094,
-      "d_poc_atr": 2.0732,
-      "d_vah_atr": 1.8934,
-      "d_val_atr": 3.0278
+      "d_poc": 1362.5117,
+      "d_vah": 1232.5117,
+      "d_val": 2052.5117,
+      "d_poc_atr": 1.8819,
+      "d_vah_atr": 1.7023,
+      "d_val_atr": 2.8349
     },
     "acceptance": {
       "side": "above",
@@ -77,7 +80,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 722.8496
+    "atr": 724.0095
   },
   "profiles": [
     {
@@ -230,19 +233,22 @@
       "end": "2026-12-22 00:00:00",
       "row_size": 20.0,
       "poc": 50330.0,
-      "vah": 50420.0,
-      "val": 50000.0,
-      "high": 50911.390625,
+      "vah": 50700.0,
+      "val": 49820.0,
+      "high": 50927.628906,
       "low": 49829.761719,
-      "va_width": 420.0,
-      "va_share": 0.7143,
-      "total": 112.0,
-      "shape": "D",
+      "va_width": 880.0,
+      "va_share": 0.7007,
+      "total": 137.0,
+      "shape": "B",
       "hvn": [
-        50350.0
+        50350.0,
+        50790.0
       ],
-      "lvn": [],
-      "high_quality": "normal",
+      "lvn": [
+        50450.0
+      ],
+      "high_quality": "poor",
       "low_quality": "excess",
       "migration": "higher"
     }
