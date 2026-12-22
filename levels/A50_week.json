@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:2823.HK",
   "kind": "volume",
-  "generated_utc": "2026-12-22T03:19:32+00:00",
+  "generated_utc": "2026-12-22T03:36:49+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -41,13 +41,13 @@
       "end": "2026-12-22 00:00:00",
       "row_size": 0.01,
       "poc": 14.145,
-      "vah": 14.19,
+      "vah": 14.17,
       "val": 14.1,
       "high": 14.31,
       "low": 14.1,
-      "va_width": 0.09,
-      "va_share": 0.7018,
-      "total": 9816657.0,
+      "va_width": 0.07,
+      "va_share": 0.7025,
+      "total": 10739057.0,
       "shape": "b",
       "hvn": [
         14.145
@@ -59,15 +59,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-22",
-    "last_close": 14.15,
+    "last_close": 14.13,
     "position": {
       "pos": "inside",
-      "d_poc": 0.015,
-      "d_vah": -0.01,
-      "d_val": 0.06,
-      "d_poc_atr": 0.0897,
-      "d_vah_atr": -0.0598,
-      "d_val_atr": 0.359
+      "d_poc": -0.005,
+      "d_vah": -0.03,
+      "d_val": 0.04,
+      "d_poc_atr": -0.0299,
+      "d_vah_atr": -0.1795,
+      "d_val_atr": 0.2393
     },
     "acceptance": {
       "side": null,
@@ -222,13 +222,13 @@
       "end": "2026-12-22 00:00:00",
       "row_size": 0.01,
       "poc": 14.145,
-      "vah": 14.19,
+      "vah": 14.17,
       "val": 14.1,
       "high": 14.31,
       "low": 14.1,
-      "va_width": 0.09,
-      "va_share": 0.7018,
-      "total": 9816657.0,
+      "va_width": 0.07,
+      "va_share": 0.7025,
+      "total": 10739057.0,
       "shape": "b",
       "hvn": [
         14.145
