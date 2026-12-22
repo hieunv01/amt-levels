@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-22T05:21:23+00:00",
+  "generated_utc": "2026-12-22T07:21:29+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,13 +43,13 @@
       "end": "2026-12-22 00:00:00",
       "row_size": 2.0,
       "poc": 3631.0,
-      "vah": 3648.0,
-      "val": 3598.0,
+      "vah": 3652.0,
+      "val": 3594.0,
       "high": 3657.280029,
-      "low": 3568.629883,
-      "va_width": 50.0,
-      "va_share": 0.7282,
-      "total": 206.0,
+      "low": 3547.48999,
+      "va_width": 58.0,
+      "va_share": 0.7064,
+      "total": 235.0,
       "shape": "P",
       "hvn": [
         3631.0,
@@ -57,19 +57,19 @@
       ],
       "lvn": [],
       "high_quality": "poor",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-22",
-    "last_close": 3568.63,
+    "last_close": 3547.49,
     "position": {
       "pos": "inside",
-      "d_poc": 13.6299,
-      "d_vah": -43.3701,
-      "d_val": 38.6299,
-      "d_poc_atr": 0.1481,
-      "d_vah_atr": -0.4713,
-      "d_val_atr": 0.4198
+      "d_poc": -7.51,
+      "d_vah": -64.51,
+      "d_val": 17.49,
+      "d_poc_atr": -0.0803,
+      "d_vah_atr": -0.6897,
+      "d_val_atr": 0.187
     },
     "acceptance": {
       "side": null,
@@ -77,7 +77,7 @@
       "accepted": false
     },
     "failed_auction_today": "failed_above",
-    "atr": 92.0172
+    "atr": 93.5272
   },
   "profiles": [
     {
@@ -228,13 +228,13 @@
       "end": "2026-12-22 00:00:00",
       "row_size": 2.0,
       "poc": 3631.0,
-      "vah": 3648.0,
-      "val": 3598.0,
+      "vah": 3652.0,
+      "val": 3594.0,
       "high": 3657.280029,
-      "low": 3568.629883,
-      "va_width": 50.0,
-      "va_share": 0.7282,
-      "total": 206.0,
+      "low": 3547.48999,
+      "va_width": 58.0,
+      "va_share": 0.7064,
+      "total": 235.0,
       "shape": "P",
       "hvn": [
         3631.0,
@@ -242,7 +242,7 @@
       ],
       "lvn": [],
       "high_quality": "poor",
-      "low_quality": "normal",
+      "low_quality": "excess",
       "migration": "overlap_higher"
     }
   ]
