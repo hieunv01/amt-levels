@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-22T01:21:12+00:00",
+  "generated_utc": "2026-12-22T03:19:39+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -44,7 +44,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-21 00:00:00",
+      "end": "2026-12-22 00:00:00",
       "row_size": 4.885,
       "poc": 3553.8375,
       "vah": 3595.36,
@@ -52,8 +52,8 @@
       "high": 3661.889893,
       "low": 3435.139893,
       "va_width": 102.585,
-      "va_share": 0.7352,
-      "total": 676.0,
+      "va_share": 0.7207,
+      "total": 691.0,
       "shape": "D",
       "hvn": [
         3553.8375
@@ -63,16 +63,16 @@
       "low_quality": "normal",
       "migration": "inside"
     },
-    "last_date": "2026-12-21",
-    "last_close": 3642.78,
+    "last_date": "2026-12-22",
+    "last_close": 3598.71,
     "position": {
       "pos": "inside",
-      "d_poc": 171.9875,
-      "d_vah": -289.645,
-      "d_val": 242.82,
-      "d_poc_atr": 1.8218,
-      "d_vah_atr": -3.0682,
-      "d_val_atr": 2.5721
+      "d_poc": 127.9175,
+      "d_vah": -333.715,
+      "d_val": 198.75,
+      "d_poc_atr": 1.4177,
+      "d_vah_atr": -3.6987,
+      "d_val_atr": 2.2028
     },
     "acceptance": {
       "side": null,
@@ -80,7 +80,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 94.4036
+    "atr": 90.2257
   },
   "profiles": [
     {
@@ -233,7 +233,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-21 00:00:00",
+      "end": "2026-12-22 00:00:00",
       "row_size": 4.885,
       "poc": 3553.8375,
       "vah": 3595.36,
@@ -241,8 +241,8 @@
       "high": 3661.889893,
       "low": 3435.139893,
       "va_width": 102.585,
-      "va_share": 0.7352,
-      "total": 676.0,
+      "va_share": 0.7207,
+      "total": 691.0,
       "shape": "D",
       "hvn": [
         3553.8375

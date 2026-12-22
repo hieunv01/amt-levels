@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-22T01:21:10+00:00",
+  "generated_utc": "2026-12-22T03:19:36+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -44,7 +44,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-21 00:00:00",
+      "end": "2026-12-22 00:00:00",
       "row_size": 9.77,
       "poc": 7518.015,
       "vah": 7601.06,
@@ -52,8 +52,8 @@
       "high": 7678.620117,
       "low": 7394.72998,
       "va_width": 127.01,
-      "va_share": 0.7603,
-      "total": 438.0,
+      "va_share": 0.7511,
+      "total": 450.0,
       "shape": "D",
       "hvn": [
         7488.705
@@ -63,24 +63,24 @@
       "low_quality": "normal",
       "migration": "lower"
     },
-    "last_date": "2026-12-21",
-    "last_close": 7603.5,
+    "last_date": "2026-12-22",
+    "last_close": 7611.01,
     "position": {
       "pos": "below",
-      "d_poc": -324.855,
-      "d_vah": -788.93,
-      "d_val": -26.87,
-      "d_poc_atr": -3.0957,
-      "d_vah_atr": -7.5181,
-      "d_val_atr": -0.2561
+      "d_poc": -317.3452,
+      "d_vah": -781.4202,
+      "d_val": -19.3602,
+      "d_poc_atr": -3.1494,
+      "d_vah_atr": -7.755,
+      "d_val_atr": -0.1921
     },
     "acceptance": {
       "side": "below",
-      "count": 14,
+      "count": 15,
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 104.9372
+    "atr": 100.7636
   },
   "profiles": [
     {
@@ -231,7 +231,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-21 00:00:00",
+      "end": "2026-12-22 00:00:00",
       "row_size": 9.77,
       "poc": 7518.015,
       "vah": 7601.06,
@@ -239,8 +239,8 @@
       "high": 7678.620117,
       "low": 7394.72998,
       "va_width": 127.01,
-      "va_share": 0.7603,
-      "total": 438.0,
+      "va_share": 0.7511,
+      "total": 450.0,
       "shape": "D",
       "hvn": [
         7488.705
