@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-23T14:50:58+00:00",
+  "generated_utc": "2026-12-23T15:16:08+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -47,13 +47,13 @@
       "end": "2026-12-23 00:00:00",
       "row_size": 2.0,
       "poc": 8221.0,
-      "vah": 8306.0,
+      "vah": 8310.0,
       "val": 8172.0,
-      "high": 8369.950195,
+      "high": 8378.400391,
       "low": 8172.169922,
-      "va_width": 134.0,
-      "va_share": 0.7043,
-      "total": 345.0,
+      "va_width": 138.0,
+      "va_share": 0.7216,
+      "total": 352.0,
       "shape": "B",
       "hvn": [
         8221.0,
@@ -65,20 +65,20 @@
         8237.0,
         8315.0
       ],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "excess",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-23",
-    "last_close": 8369.6,
+    "last_close": 8378.4,
     "position": {
       "pos": "above",
-      "d_poc": 324.5996,
-      "d_vah": 183.5996,
-      "d_val": 341.5996,
-      "d_poc_atr": 3.342,
-      "d_vah_atr": 1.8903,
-      "d_val_atr": 3.517
+      "d_poc": 333.4004,
+      "d_vah": 192.4004,
+      "d_val": 350.4004,
+      "d_poc_atr": 3.4114,
+      "d_vah_atr": 1.9687,
+      "d_val_atr": 3.5853
     },
     "acceptance": {
       "side": "above",
@@ -86,7 +86,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 97.1279
+    "atr": 97.7315
   },
   "profiles": [
     {
@@ -242,13 +242,13 @@
       "end": "2026-12-23 00:00:00",
       "row_size": 2.0,
       "poc": 8221.0,
-      "vah": 8306.0,
+      "vah": 8310.0,
       "val": 8172.0,
-      "high": 8369.950195,
+      "high": 8378.400391,
       "low": 8172.169922,
-      "va_width": 134.0,
-      "va_share": 0.7043,
-      "total": 345.0,
+      "va_width": 138.0,
+      "va_share": 0.7216,
+      "total": 352.0,
       "shape": "B",
       "hvn": [
         8221.0,
@@ -260,7 +260,7 @@
         8237.0,
         8315.0
       ],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "excess",
       "migration": "overlap_higher"
     }
