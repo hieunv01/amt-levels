@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-23T13:20:59+00:00",
+  "generated_utc": "2026-12-23T14:51:00+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -48,18 +48,18 @@
       "end": "2026-12-23 00:00:00",
       "row_size": 5.0,
       "poc": 19132.5,
-      "vah": 19335.0,
+      "vah": 19345.0,
       "val": 19030.0,
-      "high": 19518.699219,
+      "high": 19527.699219,
       "low": 19003.800781,
-      "va_width": 305.0,
-      "va_share": 0.7229,
-      "total": 350.0,
+      "va_width": 315.0,
+      "va_share": 0.7032,
+      "total": 374.0,
       "shape": "B",
       "hvn": [
         19122.5,
         19297.5,
-        19442.5
+        19502.5
       ],
       "lvn": [
         19172.5,
@@ -70,15 +70,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-23",
-    "last_close": 19515.2,
+    "last_close": 19519.7,
     "position": {
       "pos": "above",
-      "d_poc": 607.6992,
-      "d_vah": 445.1992,
-      "d_val": 760.1992,
-      "d_poc_atr": 2.567,
-      "d_vah_atr": 1.8806,
-      "d_val_atr": 3.2112
+      "d_poc": 612.1992,
+      "d_vah": 449.6992,
+      "d_val": 764.6992,
+      "d_poc_atr": 2.579,
+      "d_vah_atr": 1.8944,
+      "d_val_atr": 3.2214
     },
     "acceptance": {
       "side": "above",
@@ -86,7 +86,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 236.7354
+    "atr": 237.3782
   },
   "profiles": [
     {
@@ -242,18 +242,18 @@
       "end": "2026-12-23 00:00:00",
       "row_size": 5.0,
       "poc": 19132.5,
-      "vah": 19335.0,
+      "vah": 19345.0,
       "val": 19030.0,
-      "high": 19518.699219,
+      "high": 19527.699219,
       "low": 19003.800781,
-      "va_width": 305.0,
-      "va_share": 0.7229,
-      "total": 350.0,
+      "va_width": 315.0,
+      "va_share": 0.7032,
+      "total": 374.0,
       "shape": "B",
       "hvn": [
         19122.5,
         19297.5,
-        19442.5
+        19502.5
       ],
       "lvn": [
         19172.5,
