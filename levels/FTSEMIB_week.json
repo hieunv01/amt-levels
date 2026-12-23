@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-23T15:16:14+00:00",
+  "generated_utc": "2026-12-23T17:21:10+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,11 +46,11 @@
       "poc": 51210.0,
       "vah": 51340.0,
       "val": 50360.0,
-      "high": 51332.878906,
+      "high": 51338.648438,
       "low": 49829.761719,
       "va_width": 980.0,
-      "va_share": 0.7034,
-      "total": 263.0,
+      "va_share": 0.7174,
+      "total": 276.0,
       "shape": "B",
       "hvn": [
         50350.0,
@@ -66,15 +66,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-23",
-    "last_close": 51332.49,
+    "last_close": 51174.94,
     "position": {
       "pos": "above",
-      "d_poc": 1942.4883,
-      "d_vah": 1812.4883,
-      "d_val": 2632.4883,
-      "d_poc_atr": 2.7201,
-      "d_vah_atr": 2.5381,
-      "d_val_atr": 3.6863
+      "d_poc": 1784.9414,
+      "d_vah": 1654.9414,
+      "d_val": 2474.9414,
+      "d_poc_atr": 2.498,
+      "d_vah_atr": 2.3161,
+      "d_val_atr": 3.4637
     },
     "acceptance": {
       "side": "above",
@@ -82,7 +82,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 714.125
+    "atr": 714.5371
   },
   "profiles": [
     {
@@ -237,11 +237,11 @@
       "poc": 51210.0,
       "vah": 51340.0,
       "val": 50360.0,
-      "high": 51332.878906,
+      "high": 51338.648438,
       "low": 49829.761719,
       "va_width": 980.0,
-      "va_share": 0.7034,
-      "total": 263.0,
+      "va_share": 0.7174,
+      "total": 276.0,
       "shape": "B",
       "hvn": [
         50350.0,
