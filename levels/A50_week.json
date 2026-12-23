@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:2823.HK",
   "kind": "volume",
-  "generated_utc": "2026-12-23T01:21:38+00:00",
+  "generated_utc": "2026-12-23T02:15:46+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -38,7 +38,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-21 00:00:00",
-      "end": "2026-12-22 00:00:00",
+      "end": "2026-12-23 00:00:00",
       "row_size": 0.01,
       "poc": 14.145,
       "vah": 14.19,
@@ -46,8 +46,8 @@
       "high": 14.31,
       "low": 14.08,
       "va_width": 0.09,
-      "va_share": 0.7106,
-      "total": 11069709.0,
+      "va_share": 0.7178,
+      "total": 11537425.0,
       "shape": "b",
       "hvn": [
         14.145
@@ -58,24 +58,24 @@
       "tpo_poc": 14.145,
       "migration": "overlap_higher"
     },
-    "last_date": "2026-12-22",
-    "last_close": 14.16,
+    "last_date": "2026-12-23",
+    "last_close": 14.18,
     "position": {
-      "pos": "inside",
-      "d_poc": 0.025,
-      "d_vah": -0.0,
-      "d_val": 0.07,
-      "d_poc_atr": 0.1483,
-      "d_vah_atr": -0.0,
-      "d_val_atr": 0.4153
+      "pos": "above",
+      "d_poc": 0.045,
+      "d_vah": 0.02,
+      "d_val": 0.09,
+      "d_poc_atr": 0.2813,
+      "d_vah_atr": 0.125,
+      "d_val_atr": 0.5625
     },
     "acceptance": {
-      "side": null,
-      "count": 0,
+      "side": "above",
+      "count": 1,
       "accepted": false
     },
-    "failed_auction_today": "failed_below",
-    "atr": 0.1686
+    "failed_auction_today": null,
+    "atr": 0.16
   },
   "profiles": [
     {
@@ -219,7 +219,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-21 00:00:00",
-      "end": "2026-12-22 00:00:00",
+      "end": "2026-12-23 00:00:00",
       "row_size": 0.01,
       "poc": 14.145,
       "vah": 14.19,
@@ -227,8 +227,8 @@
       "high": 14.31,
       "low": 14.08,
       "va_width": 0.09,
-      "va_share": 0.7106,
-      "total": 11069709.0,
+      "va_share": 0.7178,
+      "total": 11537425.0,
       "shape": "b",
       "hvn": [
         14.145
