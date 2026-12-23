@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-23T02:58:55+00:00",
+  "generated_utc": "2026-12-23T05:21:06+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
