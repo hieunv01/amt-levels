@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-23T05:21:31+00:00",
+  "generated_utc": "2026-12-23T07:21:28+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -74,15 +74,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-23",
-    "last_close": 8969.9,
+    "last_close": 8968.5,
     "position": {
       "pos": "inside",
-      "d_poc": 111.4764,
-      "d_vah": -185.3316,
-      "d_val": 201.1164,
-      "d_poc_atr": 1.3429,
-      "d_vah_atr": -2.2325,
-      "d_val_atr": 2.4227
+      "d_poc": 110.076,
+      "d_vah": -186.732,
+      "d_val": 199.716,
+      "d_poc_atr": 1.326,
+      "d_vah_atr": -2.2494,
+      "d_val_atr": 2.4058
     },
     "acceptance": {
       "side": null,
