@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-23T09:21:06+00:00",
+  "generated_utc": "2026-12-23T11:20:58+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,13 +43,13 @@
       "end": "2026-12-23 00:00:00",
       "row_size": 10.0,
       "poc": 25995.0,
-      "vah": 26220.0,
+      "vah": 26300.0,
       "val": 25750.0,
-      "high": 26216.929688,
+      "high": 26295.619141,
       "low": 25619.570312,
-      "va_width": 470.0,
-      "va_share": 0.7156,
-      "total": 218.0,
+      "va_width": 550.0,
+      "va_share": 0.7384,
+      "total": 237.0,
       "shape": "B",
       "hvn": [
         25715.0,
@@ -59,20 +59,20 @@
       "lvn": [
         25825.0
       ],
-      "high_quality": "poor",
+      "high_quality": "normal",
       "low_quality": "excess",
       "migration": "higher"
     },
     "last_date": "2026-12-23",
-    "last_close": 26213.42,
+    "last_close": 26282.53,
     "position": {
       "pos": "above",
-      "d_poc": 1088.4199,
-      "d_vah": 843.4199,
-      "d_val": 1273.4199,
-      "d_poc_atr": 3.2254,
-      "d_vah_atr": 2.4994,
-      "d_val_atr": 3.7737
+      "d_poc": 1157.5293,
+      "d_vah": 912.5293,
+      "d_val": 1342.5293,
+      "d_poc_atr": 3.374,
+      "d_vah_atr": 2.6599,
+      "d_val_atr": 3.9133
     },
     "acceptance": {
       "side": "above",
@@ -80,7 +80,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 337.4487
+    "atr": 343.0693
   },
   "profiles": [
     {
@@ -231,13 +231,13 @@
       "end": "2026-12-23 00:00:00",
       "row_size": 10.0,
       "poc": 25995.0,
-      "vah": 26220.0,
+      "vah": 26300.0,
       "val": 25750.0,
-      "high": 26216.929688,
+      "high": 26295.619141,
       "low": 25619.570312,
-      "va_width": 470.0,
-      "va_share": 0.7156,
-      "total": 218.0,
+      "va_width": 550.0,
+      "va_share": 0.7384,
+      "total": 237.0,
       "shape": "B",
       "hvn": [
         25715.0,
@@ -247,7 +247,7 @@
       "lvn": [
         25825.0
       ],
-      "high_quality": "poor",
+      "high_quality": "normal",
       "low_quality": "excess",
       "migration": "higher"
     }
