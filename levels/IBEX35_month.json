@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-23T07:21:15+00:00",
+  "generated_utc": "2026-12-23T09:21:16+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -42,7 +42,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-22 00:00:00",
+      "end": "2026-12-23 00:00:00",
       "row_size": 10.0,
       "poc": 19525.0,
       "vah": 19770.0,
@@ -50,8 +50,8 @@
       "high": 19767.599609,
       "low": 18569.699219,
       "va_width": 810.0,
-      "va_share": 0.7173,
-      "total": 1086.0,
+      "va_share": 0.7194,
+      "total": 1094.0,
       "shape": "B",
       "hvn": [
         18935.0,
@@ -64,16 +64,16 @@
       "low_quality": "normal",
       "migration": "overlap_lower"
     },
-    "last_date": "2026-12-22",
-    "last_close": 19300.0,
+    "last_date": "2026-12-23",
+    "last_close": 19440.7,
     "position": {
       "pos": "inside",
-      "d_poc": -695.0,
-      "d_vah": -780.0,
-      "d_val": 270.0,
-      "d_poc_atr": -2.9232,
-      "d_vah_atr": -3.2807,
-      "d_val_atr": 1.1356
+      "d_poc": -554.3008,
+      "d_vah": -639.3008,
+      "d_val": 410.6992,
+      "d_poc_atr": -2.3891,
+      "d_vah_atr": -2.7554,
+      "d_val_atr": 1.7701
     },
     "acceptance": {
       "side": null,
@@ -81,7 +81,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 237.7568
+    "atr": 232.014
   },
   "profiles": [
     {
@@ -219,7 +219,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-01 00:00:00",
-      "end": "2026-12-22 00:00:00",
+      "end": "2026-12-23 00:00:00",
       "row_size": 10.0,
       "poc": 19525.0,
       "vah": 19770.0,
@@ -227,8 +227,8 @@
       "high": 19767.599609,
       "low": 18569.699219,
       "va_width": 810.0,
-      "va_share": 0.7173,
-      "total": 1086.0,
+      "va_share": 0.7194,
+      "total": 1094.0,
       "shape": "B",
       "hvn": [
         18935.0,
