@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:NQ=F",
   "kind": "volume",
-  "generated_utc": "2026-12-24T15:09:00+00:00",
+  "generated_utc": "2026-12-24T17:20:48+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,11 +46,11 @@
       "poc": 26487.5,
       "vah": 27600.0,
       "val": 26175.0,
-      "high": 28360.5,
+      "high": 28389.5,
       "low": 25638.25,
       "va_width": 1425.0,
-      "va_share": 0.7278,
-      "total": 11233650.0,
+      "va_share": 0.7232,
+      "total": 11304460.0,
       "shape": "B",
       "hvn": [
         26462.5,
@@ -61,21 +61,21 @@
         27162.5,
         27912.5
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "normal",
       "tpo_poc": 26412.5,
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-24",
-    "last_close": 28335.0,
+    "last_close": 28345.25,
     "position": {
       "pos": "inside",
-      "d_poc": 1247.5,
-      "d_vah": -265.0,
-      "d_val": 1660.0,
-      "d_poc_atr": 1.7545,
-      "d_vah_atr": -0.3727,
-      "d_val_atr": 2.3346
+      "d_poc": 1257.75,
+      "d_vah": -254.75,
+      "d_val": 1670.25,
+      "d_poc_atr": 1.7638,
+      "d_vah_atr": -0.3572,
+      "d_val_atr": 2.3422
     },
     "acceptance": {
       "side": null,
@@ -83,7 +83,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 711.0357
+    "atr": 713.1071
   },
   "profiles": [
     {
@@ -236,11 +236,11 @@
       "poc": 26487.5,
       "vah": 27600.0,
       "val": 26175.0,
-      "high": 28360.5,
+      "high": 28389.5,
       "low": 25638.25,
       "va_width": 1425.0,
-      "va_share": 0.7278,
-      "total": 11233650.0,
+      "va_share": 0.7232,
+      "total": 11304460.0,
       "shape": "B",
       "hvn": [
         26462.5,
@@ -251,7 +251,7 @@
         27162.5,
         27912.5
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "normal",
       "tpo_poc": 26412.5,
       "migration": "overlap_lower"

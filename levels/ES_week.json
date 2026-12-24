@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:ES=F",
   "kind": "volume",
-  "generated_utc": "2026-12-24T15:09:03+00:00",
+  "generated_utc": "2026-12-24T17:20:50+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -50,32 +50,32 @@
       "row_size": 2.5,
       "poc": 7406.25,
       "vah": 7422.5,
-      "val": 7370.0,
-      "high": 7485.0,
+      "val": 7365.0,
+      "high": 7499.25,
       "low": 7344.25,
-      "va_width": 52.5,
-      "va_share": 0.7252,
-      "total": 3615768.0,
+      "va_width": 57.5,
+      "va_share": 0.7215,
+      "total": 3853277.0,
       "shape": "D",
       "hvn": [
         7406.25
       ],
       "lvn": [],
-      "high_quality": "excess",
+      "high_quality": "poor",
       "low_quality": "normal",
       "tpo_poc": 7393.75,
       "migration": "higher"
     },
     "last_date": "2026-12-24",
-    "last_close": 7483.5,
+    "last_close": 7497.25,
     "position": {
       "pos": "above",
-      "d_poc": 482.25,
-      "d_vah": 291.0,
-      "d_val": 528.5,
-      "d_poc_atr": 3.4828,
-      "d_vah_atr": 2.1016,
-      "d_val_atr": 3.8169
+      "d_poc": 496.0,
+      "d_vah": 304.75,
+      "d_val": 542.25,
+      "d_poc_atr": 3.556,
+      "d_vah_atr": 2.1849,
+      "d_val_atr": 3.8876
     },
     "acceptance": {
       "side": "above",
@@ -83,7 +83,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 138.4643
+    "atr": 139.4821
   },
   "profiles": [
     {
@@ -238,18 +238,18 @@
       "row_size": 2.5,
       "poc": 7406.25,
       "vah": 7422.5,
-      "val": 7370.0,
-      "high": 7485.0,
+      "val": 7365.0,
+      "high": 7499.25,
       "low": 7344.25,
-      "va_width": 52.5,
-      "va_share": 0.7252,
-      "total": 3615768.0,
+      "va_width": 57.5,
+      "va_share": 0.7215,
+      "total": 3853277.0,
       "shape": "D",
       "hvn": [
         7406.25
       ],
       "lvn": [],
-      "high_quality": "excess",
+      "high_quality": "poor",
       "low_quality": "normal",
       "tpo_poc": 7393.75,
       "migration": "higher"

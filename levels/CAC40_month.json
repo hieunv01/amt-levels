@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-24T15:09:23+00:00",
+  "generated_utc": "2026-12-24T17:21:09+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -53,13 +53,13 @@
       "high": 8406.459961,
       "low": 8002.439941,
       "va_width": 235.0,
-      "va_share": 0.7101,
-      "total": 859.0,
+      "va_share": 0.7108,
+      "total": 861.0,
       "shape": "B",
       "hvn": [
         8042.5,
         8182.5,
-        8367.5
+        8372.5
       ],
       "lvn": [
         8082.5,
@@ -246,13 +246,13 @@
       "high": 8406.459961,
       "low": 8002.439941,
       "va_width": 235.0,
-      "va_share": 0.7101,
-      "total": 859.0,
+      "va_share": 0.7108,
+      "total": 861.0,
       "shape": "B",
       "hvn": [
         8042.5,
         8182.5,
-        8367.5
+        8372.5
       ],
       "lvn": [
         8082.5,
