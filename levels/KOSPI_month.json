@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-24T02:33:26+00:00",
+  "generated_utc": "2026-12-24T02:58:09+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,8 +49,8 @@
       "high": 5682.549805,
       "low": 4862.120117,
       "va_width": 300.4275,
-      "va_share": 0.7024,
-      "total": 3135673.0,
+      "va_share": 0.7031,
+      "total": 3143488.0,
       "shape": "D",
       "hvn": [
         5269.69375
@@ -62,15 +62,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-24",
-    "last_close": 5259.83,
+    "last_close": 5250.33,
     "position": {
       "pos": "inside",
-      "d_poc": 212.4038,
-      "d_vah": -248.0074,
-      "d_val": 389.4851,
-      "d_poc_atr": 1.272,
-      "d_vah_atr": -1.4852,
-      "d_val_atr": 2.3324
+      "d_poc": 202.9038,
+      "d_vah": -257.5074,
+      "d_val": 379.9851,
+      "d_poc_atr": 1.2151,
+      "d_vah_atr": -1.5421,
+      "d_val_atr": 2.2755
     },
     "acceptance": {
       "side": null,
@@ -89,24 +89,22 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 2.4425,
       "poc": 7524.12125,
-      "vah": 8101.7725,
-      "val": 6560.555,
+      "vah": 7911.2575,
+      "val": 6492.165,
       "high": 8620.150391,
       "low": 5262.77002,
-      "va_width": 1541.2175,
-      "va_share": 0.7007,
-      "total": 7661414.0,
-      "shape": "B",
+      "va_width": 1419.0925,
+      "va_share": 0.7019,
+      "total": 8682003.0,
+      "shape": "P",
       "hvn": [
-        7020.96625,
+        6896.39875,
         7541.21875
       ],
-      "lvn": [
-        7304.29625
-      ],
+      "lvn": [],
       "high_quality": "excess",
       "low_quality": "excess",
-      "tpo_poc": 7524.12125,
+      "tpo_poc": 6735.19375,
       "migration": "lower"
     },
     {
@@ -240,8 +238,8 @@
       "high": 5682.549805,
       "low": 4862.120117,
       "va_width": 300.4275,
-      "va_share": 0.7024,
-      "total": 3135673.0,
+      "va_share": 0.7031,
+      "total": 3143488.0,
       "shape": "D",
       "hvn": [
         5269.69375
