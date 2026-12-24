@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-24T05:21:37+00:00",
+  "generated_utc": "2026-12-24T07:21:35+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,18 +45,18 @@
       "start": "2026-12-21 00:00:00",
       "end": "2026-12-24 00:00:00",
       "row_size": 4.885,
-      "poc": 5204.9675,
-      "vah": 5275.8,
-      "val": 5182.985,
+      "poc": 5248.9325,
+      "vah": 5290.455,
+      "val": 5197.64,
       "high": 5312.77002,
       "low": 5152.490234,
       "va_width": 92.815,
-      "va_share": 0.7348,
-      "total": 593107.0,
-      "shape": "b",
+      "va_share": 0.7218,
+      "total": 615774.0,
+      "shape": "D",
       "hvn": [
         5204.9675,
-        5248.9325
+        5253.8175
       ],
       "lvn": [],
       "high_quality": "excess",
@@ -65,15 +65,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-24",
-    "last_close": 5241.96,
+    "last_close": 5262.06,
     "position": {
       "pos": "above",
-      "d_poc": 90.7275,
-      "d_vah": 10.125,
-      "d_val": 229.95,
-      "d_poc_atr": 0.5433,
-      "d_vah_atr": 0.0606,
-      "d_val_atr": 1.377
+      "d_poc": 110.8276,
+      "d_vah": 30.2251,
+      "d_val": 250.0501,
+      "d_poc_atr": 0.6637,
+      "d_vah_atr": 0.181,
+      "d_val_atr": 1.4974
     },
     "acceptance": {
       "side": "above",
@@ -235,18 +235,18 @@
       "start": "2026-12-21 00:00:00",
       "end": "2026-12-24 00:00:00",
       "row_size": 4.885,
-      "poc": 5204.9675,
-      "vah": 5275.8,
-      "val": 5182.985,
+      "poc": 5248.9325,
+      "vah": 5290.455,
+      "val": 5197.64,
       "high": 5312.77002,
       "low": 5152.490234,
       "va_width": 92.815,
-      "va_share": 0.7348,
-      "total": 593107.0,
-      "shape": "b",
+      "va_share": 0.7218,
+      "total": 615774.0,
+      "shape": "D",
       "hvn": [
         5204.9675,
-        5248.9325
+        5253.8175
       ],
       "lvn": [],
       "high_quality": "excess",

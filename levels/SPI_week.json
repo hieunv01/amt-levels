@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-24T05:21:34+00:00",
+  "generated_utc": "2026-12-24T07:21:32+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -51,8 +51,8 @@
       "high": 9041.0,
       "low": 8828.0,
       "va_width": 165.336,
-      "va_share": 0.7125,
-      "total": 407.0,
+      "va_share": 0.7132,
+      "total": 408.0,
       "shape": "B",
       "hvn": [
         8851.452,
@@ -251,8 +251,8 @@
       "high": 9041.0,
       "low": 8828.0,
       "va_width": 165.336,
-      "va_share": 0.7125,
-      "total": 407.0,
+      "va_share": 0.7132,
+      "total": 408.0,
       "shape": "B",
       "hvn": [
         8851.452,
