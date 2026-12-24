@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-24T02:58:01+00:00",
+  "generated_utc": "2026-12-24T05:21:31+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,13 +46,13 @@
       "end": "2026-12-24 00:00:00",
       "row_size": 9.77,
       "poc": 22202.325,
-      "vah": 22617.55,
+      "vah": 22637.09,
       "val": 22031.35,
       "high": 22858.210938,
       "low": 22037.529297,
-      "va_width": 586.2,
-      "va_share": 0.7279,
-      "total": 294.0,
+      "va_width": 605.74,
+      "va_share": 0.7413,
+      "total": 317.0,
       "shape": "B",
       "hvn": [
         22202.325,
@@ -66,15 +66,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-24",
-    "last_close": 22624.03,
+    "last_close": 22697.41,
     "position": {
       "pos": "above",
-      "d_poc": 529.1743,
-      "d_vah": 465.6693,
-      "d_val": 807.6193,
-      "d_poc_atr": 1.7371,
-      "d_vah_atr": 1.5286,
-      "d_val_atr": 2.6511
+      "d_poc": 602.5552,
+      "d_vah": 539.0502,
+      "d_val": 881.0002,
+      "d_poc_atr": 1.9528,
+      "d_vah_atr": 1.747,
+      "d_val_atr": 2.8551
     },
     "acceptance": {
       "side": "above",
@@ -82,7 +82,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 304.6364
+    "atr": 308.5657
   },
   "profiles": [
     {
@@ -131,8 +131,8 @@
       "high": 22781.029297,
       "low": 21915.880859,
       "va_width": 381.03,
-      "va_share": 0.7116,
-      "total": 579.0,
+      "va_share": 0.7111,
+      "total": 578.0,
       "shape": "B",
       "hvn": [
         22378.185,
@@ -237,13 +237,13 @@
       "end": "2026-12-24 00:00:00",
       "row_size": 9.77,
       "poc": 22202.325,
-      "vah": 22617.55,
+      "vah": 22637.09,
       "val": 22031.35,
       "high": 22858.210938,
       "low": 22037.529297,
-      "va_width": 586.2,
-      "va_share": 0.7279,
-      "total": 294.0,
+      "va_width": 605.74,
+      "va_share": 0.7413,
+      "total": 317.0,
       "shape": "B",
       "hvn": [
         22202.325,
