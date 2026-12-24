@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-24T09:21:44+00:00",
+  "generated_utc": "2026-12-24T11:21:23+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -48,8 +48,8 @@
       "high": 11025.530273,
       "low": 10472.719727,
       "va_width": 315.0,
-      "va_share": 0.7076,
-      "total": 1091.0,
+      "va_share": 0.7087,
+      "total": 1095.0,
       "shape": "B",
       "hvn": [
         10532.5,
@@ -65,15 +65,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-24",
-    "last_close": 10953.0,
+    "last_close": 10947.0,
     "position": {
       "pos": "above",
-      "d_poc": 235.5,
-      "d_vah": 33.0,
-      "d_val": 418.0,
-      "d_poc_atr": 2.1354,
-      "d_vah_atr": 0.2992,
-      "d_val_atr": 3.7903
+      "d_poc": 229.5,
+      "d_vah": 27.0,
+      "d_val": 412.0,
+      "d_poc_atr": 2.081,
+      "d_vah_atr": 0.2448,
+      "d_val_atr": 3.7359
     },
     "acceptance": {
       "side": "above",
@@ -91,17 +91,17 @@
       "start": "2026-07-01 00:00:00",
       "end": "2026-07-31 00:00:00",
       "row_size": 5.0,
-      "poc": 10562.5,
-      "vah": 10735.0,
+      "poc": 10482.5,
+      "vah": 10715.0,
       "val": 10430.0,
       "high": 10989.450195,
       "low": 10397.480469,
-      "va_width": 305.0,
-      "va_share": 0.7106,
-      "total": 1493.0,
+      "va_width": 285.0,
+      "va_share": 0.7107,
+      "total": 1666.0,
       "shape": "B",
       "hvn": [
-        10562.5,
+        10492.5,
         10687.5,
         10897.5
       ],
@@ -120,18 +120,18 @@
       "start": "2026-08-03 00:00:00",
       "end": "2026-08-28 00:00:00",
       "row_size": 5.0,
-      "poc": 10872.5,
+      "poc": 10862.5,
       "vah": 10925.0,
       "val": 10770.0,
       "high": 10959.870117,
       "low": 10684.389648,
       "va_width": 155.0,
-      "va_share": 0.7217,
-      "total": 1114.0,
+      "va_share": 0.722,
+      "total": 1115.0,
       "shape": "B",
       "hvn": [
         10757.5,
-        10877.5
+        10867.5
       ],
       "lvn": [
         10787.5
@@ -231,8 +231,8 @@
       "high": 11025.530273,
       "low": 10472.719727,
       "va_width": 315.0,
-      "va_share": 0.7076,
-      "total": 1091.0,
+      "va_share": 0.7087,
+      "total": 1095.0,
       "shape": "B",
       "hvn": [
         10532.5,
