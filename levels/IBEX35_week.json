@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-24T11:21:17+00:00",
+  "generated_utc": "2026-12-24T13:20:57+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -47,19 +47,19 @@
       "start": "2026-12-21 00:00:00",
       "end": "2026-12-24 00:00:00",
       "row_size": 5.0,
-      "poc": 19502.5,
+      "poc": 19522.5,
       "vah": 19550.0,
       "val": 19140.0,
       "high": 19545.199219,
       "low": 19003.800781,
       "va_width": 410.0,
-      "va_share": 0.7139,
-      "total": 423.0,
+      "va_share": 0.7212,
+      "total": 434.0,
       "shape": "B",
       "hvn": [
         19122.5,
         19297.5,
-        19517.5
+        19522.5
       ],
       "lvn": [
         19172.5,
@@ -70,15 +70,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-24",
-    "last_close": 19528.2,
+    "last_close": 19532.3,
     "position": {
       "pos": "above",
-      "d_poc": 620.6992,
-      "d_vah": 458.1992,
-      "d_val": 773.1992,
-      "d_poc_atr": 2.7022,
-      "d_vah_atr": 1.9948,
-      "d_val_atr": 3.3661
+      "d_poc": 624.8008,
+      "d_vah": 462.3008,
+      "d_val": 777.3008,
+      "d_poc_atr": 2.7156,
+      "d_vah_atr": 2.0093,
+      "d_val_atr": 3.3784
     },
     "acceptance": {
       "side": "above",
@@ -86,7 +86,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 229.6996
+    "atr": 230.0783
   },
   "profiles": [
     {
@@ -241,19 +241,19 @@
       "start": "2026-12-21 00:00:00",
       "end": "2026-12-24 00:00:00",
       "row_size": 5.0,
-      "poc": 19502.5,
+      "poc": 19522.5,
       "vah": 19550.0,
       "val": 19140.0,
       "high": 19545.199219,
       "low": 19003.800781,
       "va_width": 410.0,
-      "va_share": 0.7139,
-      "total": 423.0,
+      "va_share": 0.7212,
+      "total": 434.0,
       "shape": "B",
       "hvn": [
         19122.5,
         19297.5,
-        19517.5
+        19522.5
       ],
       "lvn": [
         19172.5,

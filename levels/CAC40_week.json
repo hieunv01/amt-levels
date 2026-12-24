@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-24T11:21:13+00:00",
+  "generated_utc": "2026-12-24T13:20:55+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -47,19 +47,20 @@
       "end": "2026-12-24 00:00:00",
       "row_size": 2.0,
       "poc": 8221.0,
-      "vah": 8330.0,
+      "vah": 8334.0,
       "val": 8172.0,
-      "high": 8385.530273,
+      "high": 8388.839844,
       "low": 8172.169922,
-      "va_width": 158.0,
-      "va_share": 0.7139,
-      "total": 395.0,
+      "va_width": 162.0,
+      "va_share": 0.7086,
+      "total": 405.0,
       "shape": "B",
       "hvn": [
         8221.0,
         8271.0,
         8307.0,
-        8351.0
+        8351.0,
+        8381.0
       ],
       "lvn": [
         8237.0,
@@ -70,15 +71,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-24",
-    "last_close": 8382.44,
+    "last_close": 8382.2,
     "position": {
       "pos": "above",
-      "d_poc": 337.4404,
-      "d_vah": 196.4404,
-      "d_val": 354.4404,
-      "d_poc_atr": 3.5156,
-      "d_vah_atr": 2.0466,
-      "d_val_atr": 3.6927
+      "d_poc": 337.2002,
+      "d_vah": 196.2002,
+      "d_val": 354.2002,
+      "d_poc_atr": 3.5045,
+      "d_vah_atr": 2.0391,
+      "d_val_atr": 3.6812
     },
     "acceptance": {
       "side": "above",
@@ -86,7 +87,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 95.9829
+    "atr": 96.2193
   },
   "profiles": [
     {
@@ -242,19 +243,20 @@
       "end": "2026-12-24 00:00:00",
       "row_size": 2.0,
       "poc": 8221.0,
-      "vah": 8330.0,
+      "vah": 8334.0,
       "val": 8172.0,
-      "high": 8385.530273,
+      "high": 8388.839844,
       "low": 8172.169922,
-      "va_width": 158.0,
-      "va_share": 0.7139,
-      "total": 395.0,
+      "va_width": 162.0,
+      "va_share": 0.7086,
+      "total": 405.0,
       "shape": "B",
       "hvn": [
         8221.0,
         8271.0,
         8307.0,
-        8351.0
+        8351.0,
+        8381.0
       ],
       "lvn": [
         8237.0,
