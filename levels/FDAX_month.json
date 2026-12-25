@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-25T13:22:11+00:00",
+  "generated_utc": "2026-12-25T14:44:19+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -94,16 +94,16 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 12.5,
       "poc": 24993.75,
-      "vah": 25450.0,
+      "vah": 25475.0,
       "val": 24687.5,
       "high": 25900.099609,
       "low": 24651.339844,
-      "va_width": 762.5,
-      "va_share": 0.7233,
-      "total": 1706.0,
+      "va_width": 787.5,
+      "va_share": 0.7219,
+      "total": 1521.0,
       "shape": "B",
       "hvn": [
-        24981.25,
+        24968.75,
         25481.25
       ],
       "lvn": [
