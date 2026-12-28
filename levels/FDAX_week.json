@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-28T09:21:13+00:00",
+  "generated_utc": "2026-12-28T11:21:10+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,33 +44,34 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-28 00:00:00",
       "row_size": 10.0,
-      "poc": 26385.0,
-      "vah": 26430.0,
-      "val": 26360.0,
+      "poc": 26375.0,
+      "vah": 26400.0,
+      "val": 26330.0,
       "high": 26420.060547,
-      "low": 26340.939453,
+      "low": 26319.380859,
       "va_width": 70.0,
-      "va_share": 0.875,
-      "total": 16.0,
-      "shape": "elongated",
+      "va_share": 0.7879,
+      "total": 33.0,
+      "shape": "D",
       "hvn": [
-        26395.0
+        26355.0,
+        26375.0
       ],
       "lvn": [],
       "high_quality": "normal",
       "low_quality": "excess",
-      "migration": "overlap_higher"
+      "migration": "inside"
     },
     "last_date": "2026-12-28",
-    "last_close": 26389.89,
+    "last_close": 26342.39,
     "position": {
       "pos": "inside",
-      "d_poc": 384.8906,
-      "d_vah": -30.1094,
-      "d_val": 609.8906,
-      "d_poc_atr": 1.1417,
-      "d_vah_atr": -0.0893,
-      "d_val_atr": 1.8091
+      "d_poc": 337.3906,
+      "d_vah": -77.6094,
+      "d_val": 562.3906,
+      "d_poc_atr": 1.0008,
+      "d_vah_atr": -0.2302,
+      "d_val_atr": 1.6682
     },
     "acceptance": {
       "side": null,
@@ -224,22 +225,23 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-28 00:00:00",
       "row_size": 10.0,
-      "poc": 26385.0,
-      "vah": 26430.0,
-      "val": 26360.0,
+      "poc": 26375.0,
+      "vah": 26400.0,
+      "val": 26330.0,
       "high": 26420.060547,
-      "low": 26340.939453,
+      "low": 26319.380859,
       "va_width": 70.0,
-      "va_share": 0.875,
-      "total": 16.0,
-      "shape": "elongated",
+      "va_share": 0.7879,
+      "total": 33.0,
+      "shape": "D",
       "hvn": [
-        26395.0
+        26355.0,
+        26375.0
       ],
       "lvn": [],
       "high_quality": "normal",
       "low_quality": "excess",
-      "migration": "overlap_higher"
+      "migration": "inside"
     }
   ]
 }

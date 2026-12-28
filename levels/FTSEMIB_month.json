@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-28T09:21:27+00:00",
+  "generated_utc": "2026-12-28T11:21:22+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,12 +49,12 @@
       "row_size": 20.0,
       "poc": 49910.0,
       "vah": 50920.0,
-      "val": 49060.0,
-      "high": 51384.789062,
+      "val": 49020.0,
+      "high": 51399.109375,
       "low": 48213.058594,
-      "va_width": 1860.0,
-      "va_share": 0.7023,
-      "total": 1505.0,
+      "va_width": 1900.0,
+      "va_share": 0.7135,
+      "total": 1515.0,
       "shape": "B",
       "hvn": [
         49410.0,
@@ -63,20 +63,20 @@
       "lvn": [
         49590.0
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "normal",
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-28",
-    "last_close": 51361.58,
+    "last_close": 51368.68,
     "position": {
       "pos": "inside",
-      "d_poc": -448.4219,
-      "d_vah": -938.4219,
-      "d_val": 2121.5781,
-      "d_poc_atr": -0.6414,
-      "d_vah_atr": -1.3422,
-      "d_val_atr": 3.0345
+      "d_poc": -441.3203,
+      "d_vah": -931.3203,
+      "d_val": 2128.6797,
+      "d_poc_atr": -0.6303,
+      "d_vah_atr": -1.3301,
+      "d_val_atr": 3.0402
     },
     "acceptance": {
       "side": null,
@@ -84,7 +84,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 699.1512
+    "atr": 700.1741
   },
   "profiles": [
     {
@@ -231,12 +231,12 @@
       "row_size": 20.0,
       "poc": 49910.0,
       "vah": 50920.0,
-      "val": 49060.0,
-      "high": 51384.789062,
+      "val": 49020.0,
+      "high": 51399.109375,
       "low": 48213.058594,
-      "va_width": 1860.0,
-      "va_share": 0.7023,
-      "total": 1505.0,
+      "va_width": 1900.0,
+      "va_share": 0.7135,
+      "total": 1515.0,
       "shape": "B",
       "hvn": [
         49410.0,
@@ -245,7 +245,7 @@
       "lvn": [
         49590.0
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "normal",
       "migration": "overlap_lower"
     }
