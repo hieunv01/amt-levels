@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-28T05:21:23+00:00",
+  "generated_utc": "2026-12-28T07:21:43+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -42,17 +42,17 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-28 00:00:00",
       "row_size": 2.4425,
-      "poc": 7641.36125,
-      "vah": 7686.5475,
-      "val": 7625.485,
+      "poc": 7634.03375,
+      "vah": 7674.335,
+      "val": 7613.2725,
       "high": 7742.919922,
-      "low": 7626.669922,
+      "low": 7612.390137,
       "va_width": 61.0625,
-      "va_share": 0.7073,
-      "total": 82.0,
+      "va_share": 0.713,
+      "total": 108.0,
       "shape": "b",
       "hvn": [
-        7638.91875
+        7634.03375
       ],
       "lvn": [],
       "high_quality": "excess",
@@ -60,15 +60,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-28",
-    "last_close": 7638.59,
+    "last_close": 7623.22,
     "position": {
       "pos": "inside",
-      "d_poc": 43.6361,
-      "d_vah": -79.7102,
-      "d_val": 113.2473,
-      "d_poc_atr": 0.4111,
-      "d_vah_atr": -0.7509,
-      "d_val_atr": 1.0668
+      "d_poc": 28.2665,
+      "d_vah": -95.0798,
+      "d_val": 97.8777,
+      "d_poc_atr": 0.2637,
+      "d_vah_atr": -0.8872,
+      "d_val_atr": 0.9133
     },
     "acceptance": {
       "side": null,
@@ -76,7 +76,7 @@
       "accepted": false
     },
     "failed_auction_today": "failed_above",
-    "atr": 106.1543
+    "atr": 107.1743
   },
   "profiles": [
     {
@@ -223,17 +223,17 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-28 00:00:00",
       "row_size": 2.4425,
-      "poc": 7641.36125,
-      "vah": 7686.5475,
-      "val": 7625.485,
+      "poc": 7634.03375,
+      "vah": 7674.335,
+      "val": 7613.2725,
       "high": 7742.919922,
-      "low": 7626.669922,
+      "low": 7612.390137,
       "va_width": 61.0625,
-      "va_share": 0.7073,
-      "total": 82.0,
+      "va_share": 0.713,
+      "total": 108.0,
       "shape": "b",
       "hvn": [
-        7638.91875
+        7634.03375
       ],
       "lvn": [],
       "high_quality": "excess",
