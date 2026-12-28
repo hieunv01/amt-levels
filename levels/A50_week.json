@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:2823.HK",
   "kind": "volume",
-  "generated_utc": "2026-12-28T07:21:40+00:00",
+  "generated_utc": "2026-12-28T09:21:42+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,38 +44,38 @@
       "vah": 14.18,
       "val": 14.11,
       "high": 14.19,
-      "low": 14.1,
+      "low": 14.06,
       "va_width": 0.07,
-      "va_share": 0.7864,
-      "total": 1270001.0,
-      "shape": "elongated",
+      "va_share": 0.7724,
+      "total": 1306401.0,
+      "shape": "D",
       "hvn": [
         14.135
       ],
       "lvn": [],
       "high_quality": "poor",
-      "low_quality": "poor",
-      "tpo_poc": 14.145,
+      "low_quality": "excess",
+      "tpo_poc": 14.135,
       "migration": "inside"
     },
     "last_date": "2026-12-28",
-    "last_close": 14.14,
+    "last_close": 14.06,
     "position": {
-      "pos": "inside",
-      "d_poc": -0.005,
-      "d_vah": -0.05,
-      "d_val": 0.04,
-      "d_poc_atr": -0.0352,
-      "d_vah_atr": -0.3518,
-      "d_val_atr": 0.2814
+      "pos": "below",
+      "d_poc": -0.085,
+      "d_vah": -0.13,
+      "d_val": -0.04,
+      "d_poc_atr": -0.5862,
+      "d_vah_atr": -0.8965,
+      "d_val_atr": -0.2759
     },
     "acceptance": {
-      "side": null,
-      "count": 0,
+      "side": "below",
+      "count": 1,
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 0.1421
+    "atr": 0.145
   },
   "profiles": [
     {
@@ -222,18 +222,18 @@
       "vah": 14.18,
       "val": 14.11,
       "high": 14.19,
-      "low": 14.1,
+      "low": 14.06,
       "va_width": 0.07,
-      "va_share": 0.7864,
-      "total": 1270001.0,
-      "shape": "elongated",
+      "va_share": 0.7724,
+      "total": 1306401.0,
+      "shape": "D",
       "hvn": [
         14.135
       ],
       "lvn": [],
       "high_quality": "poor",
-      "low_quality": "poor",
-      "tpo_poc": 14.145,
+      "low_quality": "excess",
+      "tpo_poc": 14.135,
       "migration": "inside"
     }
   ]

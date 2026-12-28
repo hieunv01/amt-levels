@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:HSTECH.HK",
   "kind": "tpo",
-  "generated_utc": "2026-12-28T07:21:46+00:00",
+  "generated_utc": "2026-12-28T09:21:47+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -41,34 +41,34 @@
       "row_size": 2.0,
       "poc": 3531.0,
       "vah": 3556.0,
-      "val": 3506.0,
+      "val": 3494.0,
       "high": 3608.310059,
-      "low": 3501.26001,
-      "va_width": 50.0,
-      "va_share": 0.7179,
-      "total": 117.0,
+      "low": 3482.699951,
+      "va_width": 62.0,
+      "va_share": 0.7029,
+      "total": 138.0,
       "shape": "B",
       "hvn": [
-        3507.0,
+        3509.0,
         3529.0
       ],
       "lvn": [
         3515.0
       ],
       "high_quality": "excess",
-      "low_quality": "excess",
+      "low_quality": "poor",
       "migration": "lower"
     },
     "last_date": "2026-12-28",
-    "last_close": 3508.92,
+    "last_close": 3495.72,
     "position": {
       "pos": "below",
-      "d_poc": -98.0801,
-      "d_vah": -135.0801,
-      "d_val": -81.0801,
-      "d_poc_atr": -1.0734,
-      "d_vah_atr": -1.4783,
-      "d_val_atr": -0.8874
+      "d_poc": -111.28,
+      "d_vah": -148.28,
+      "d_val": -94.28,
+      "d_poc_atr": -1.2005,
+      "d_vah_atr": -1.5996,
+      "d_val_atr": -1.0171
     },
     "acceptance": {
       "side": "below",
@@ -76,7 +76,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 91.3729
+    "atr": 92.6986
   },
   "profiles": [
     {
@@ -221,22 +221,22 @@
       "row_size": 2.0,
       "poc": 3531.0,
       "vah": 3556.0,
-      "val": 3506.0,
+      "val": 3494.0,
       "high": 3608.310059,
-      "low": 3501.26001,
-      "va_width": 50.0,
-      "va_share": 0.7179,
-      "total": 117.0,
+      "low": 3482.699951,
+      "va_width": 62.0,
+      "va_share": 0.7029,
+      "total": 138.0,
       "shape": "B",
       "hvn": [
-        3507.0,
+        3509.0,
         3529.0
       ],
       "lvn": [
         3515.0
       ],
       "high_quality": "excess",
-      "low_quality": "excess",
+      "low_quality": "poor",
       "migration": "lower"
     }
   ]
