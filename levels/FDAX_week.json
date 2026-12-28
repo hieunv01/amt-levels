@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-28T15:20:56+00:00",
+  "generated_utc": "2026-12-28T17:21:12+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,13 +45,13 @@
       "end": "2026-12-28 00:00:00",
       "row_size": 10.0,
       "poc": 26375.0,
-      "vah": 26400.0,
-      "val": 26330.0,
-      "high": 26422.310547,
+      "vah": 26420.0,
+      "val": 26310.0,
+      "high": 26473.570312,
       "low": 26308.460938,
-      "va_width": 70.0,
-      "va_share": 0.7121,
-      "total": 66.0,
+      "va_width": 110.0,
+      "va_share": 0.7778,
+      "total": 81.0,
       "shape": "D",
       "hvn": [
         26375.0
@@ -62,23 +62,23 @@
       "migration": "inside"
     },
     "last_date": "2026-12-28",
-    "last_close": 26412.15,
+    "last_close": 26442.83,
     "position": {
-      "pos": "inside",
-      "d_poc": 407.1504,
-      "d_vah": -7.8496,
-      "d_val": 632.1504,
-      "d_poc_atr": 1.2056,
-      "d_vah_atr": -0.0232,
-      "d_val_atr": 1.8719
+      "pos": "above",
+      "d_poc": 437.8301,
+      "d_vah": 22.8301,
+      "d_val": 662.8301,
+      "d_poc_atr": 1.2826,
+      "d_vah_atr": 0.0669,
+      "d_val_atr": 1.9417
     },
     "acceptance": {
-      "side": null,
-      "count": 0,
+      "side": "above",
+      "count": 1,
       "accepted": false
     },
-    "failed_auction_today": "failed_above",
-    "atr": 337.7093
+    "failed_auction_today": null,
+    "atr": 341.3707
   },
   "profiles": [
     {
@@ -225,13 +225,13 @@
       "end": "2026-12-28 00:00:00",
       "row_size": 10.0,
       "poc": 26375.0,
-      "vah": 26400.0,
-      "val": 26330.0,
-      "high": 26422.310547,
+      "vah": 26420.0,
+      "val": 26310.0,
+      "high": 26473.570312,
       "low": 26308.460938,
-      "va_width": 70.0,
-      "va_share": 0.7121,
-      "total": 66.0,
+      "va_width": 110.0,
+      "va_share": 0.7778,
+      "total": 81.0,
       "shape": "D",
       "hvn": [
         26375.0
