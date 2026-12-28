@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-12-28T21:43:12+00:00",
+  "generated_utc": "2026-12-28T23:21:09+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -38,7 +38,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-28 00:00:00",
-      "end": "2026-12-28 00:00:00",
+      "end": "2026-12-29 00:00:00",
       "row_size": 20.0,
       "poc": 50830.0,
       "vah": 50880.0,
@@ -46,8 +46,8 @@
       "high": 50914.0,
       "low": 50648.0,
       "va_width": 140.0,
-      "va_share": 0.704,
-      "total": 46791.0,
+      "va_share": 0.7056,
+      "total": 47048.0,
       "shape": "P",
       "hvn": [
         50810.0
@@ -58,24 +58,24 @@
       "tpo_poc": 50790.0,
       "migration": "higher"
     },
-    "last_date": "2026-12-28",
-    "last_close": 50873.0,
+    "last_date": "2026-12-29",
+    "last_close": 50857.0,
     "position": {
       "pos": "above",
-      "d_poc": 683.0,
-      "d_vah": 513.0,
-      "d_val": 853.0,
-      "d_poc_atr": 0.8761,
-      "d_vah_atr": 0.6581,
-      "d_val_atr": 1.0942
+      "d_poc": 667.0,
+      "d_vah": 497.0,
+      "d_val": 837.0,
+      "d_poc_atr": 0.8962,
+      "d_vah_atr": 0.6678,
+      "d_val_atr": 1.1246
     },
     "acceptance": {
       "side": "above",
-      "count": 1,
-      "accepted": false
+      "count": 2,
+      "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 779.5714
+    "atr": 744.2857
   },
   "profiles": [
     {
@@ -216,7 +216,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-28 00:00:00",
-      "end": "2026-12-28 00:00:00",
+      "end": "2026-12-29 00:00:00",
       "row_size": 20.0,
       "poc": 50830.0,
       "vah": 50880.0,
@@ -224,8 +224,8 @@
       "high": 50914.0,
       "low": 50648.0,
       "va_width": 140.0,
-      "va_share": 0.704,
-      "total": 46791.0,
+      "va_share": 0.7056,
+      "total": 47048.0,
       "shape": "P",
       "hvn": [
         50810.0
