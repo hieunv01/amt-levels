@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-29T04:29:02+00:00",
+  "generated_utc": "2026-12-29T07:21:42+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,14 +44,14 @@
       "poc": 5195.1975,
       "vah": 5226.95,
       "val": 5173.215,
-      "high": 5234.549805,
+      "high": 5239.77002,
       "low": 5125.490234,
       "va_width": 53.735,
-      "va_share": 0.7462,
-      "total": 259280.0,
+      "va_share": 0.7406,
+      "total": 306266.0,
       "shape": "D",
       "hvn": [
-        5190.3125
+        5195.1975
       ],
       "lvn": [],
       "high_quality": "poor",
@@ -60,15 +60,15 @@
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-29",
-    "last_close": 5211.33,
+    "last_close": 5225.25,
     "position": {
       "pos": "inside",
-      "d_poc": -37.6024,
-      "d_vah": -79.1249,
-      "d_val": 13.6901,
-      "d_poc_atr": -0.2448,
-      "d_vah_atr": -0.515,
-      "d_val_atr": 0.0891
+      "d_poc": -23.6825,
+      "d_vah": -65.205,
+      "d_val": 27.61,
+      "d_poc_atr": -0.1536,
+      "d_vah_atr": -0.423,
+      "d_val_atr": 0.1791
     },
     "acceptance": {
       "side": null,
@@ -76,7 +76,7 @@
       "accepted": false
     },
     "failed_auction_today": "failed_below",
-    "atr": 153.6307
+    "atr": 154.1657
   },
   "profiles": [
     {
@@ -92,8 +92,8 @@
       "high": 5065.740234,
       "low": 4586.799805,
       "va_width": 229.595,
-      "va_share": 0.7177,
-      "total": 782547.0,
+      "va_share": 0.7173,
+      "total": 781423.0,
       "shape": "B",
       "hvn": [
         4731.1225,
@@ -234,14 +234,14 @@
       "poc": 5195.1975,
       "vah": 5226.95,
       "val": 5173.215,
-      "high": 5234.549805,
+      "high": 5239.77002,
       "low": 5125.490234,
       "va_width": 53.735,
-      "va_share": 0.7462,
-      "total": 259280.0,
+      "va_share": 0.7406,
+      "total": 306266.0,
       "shape": "D",
       "hvn": [
-        5190.3125
+        5195.1975
       ],
       "lvn": [],
       "high_quality": "poor",
