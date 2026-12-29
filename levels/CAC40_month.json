@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-29T15:45:23+00:00",
+  "generated_utc": "2026-12-29T16:00:49+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -70,15 +70,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-29",
-    "last_close": 8399.39,
+    "last_close": 8398.68,
     "position": {
       "pos": "above",
-      "d_poc": 271.8896,
-      "d_vah": 159.3896,
-      "d_val": 434.3896,
-      "d_poc_atr": 3.0364,
-      "d_vah_atr": 1.78,
-      "d_val_atr": 4.8512
+      "d_poc": 271.1797,
+      "d_vah": 158.6797,
+      "d_val": 433.6797,
+      "d_poc_atr": 3.0285,
+      "d_vah_atr": 1.7721,
+      "d_val_atr": 4.8433
     },
     "acceptance": {
       "side": "above",

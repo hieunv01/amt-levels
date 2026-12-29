@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-29T15:45:25+00:00",
+  "generated_utc": "2026-12-29T16:00:51+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,15 +44,15 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-29 00:00:00",
       "row_size": 5.0,
-      "poc": 19547.5,
-      "vah": 19560.0,
-      "val": 19505.0,
+      "poc": 19542.5,
+      "vah": 19565.0,
+      "val": 19510.0,
       "high": 19579.800781,
       "low": 19482.800781,
       "va_width": 55.0,
-      "va_share": 0.7861,
-      "total": 187.0,
-      "shape": "P",
+      "va_share": 0.7644,
+      "total": 191.0,
+      "shape": "D",
       "hvn": [
         19542.5
       ],
@@ -62,22 +62,22 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-29",
-    "last_close": 19548.0,
+    "last_close": 19551.5,
     "position": {
-      "pos": "inside",
-      "d_poc": 25.5,
-      "d_vah": -2.0,
-      "d_val": 408.0,
-      "d_poc_atr": 0.122,
-      "d_vah_atr": -0.0096,
-      "d_val_atr": 1.9519
+      "pos": "above",
+      "d_poc": 29.0,
+      "d_vah": 1.5,
+      "d_val": 411.5,
+      "d_poc_atr": 0.1387,
+      "d_vah_atr": 0.0072,
+      "d_val_atr": 1.9686
     },
     "acceptance": {
-      "side": null,
-      "count": 0,
+      "side": "above",
+      "count": 1,
       "accepted": false
     },
-    "failed_auction_today": "failed_above",
+    "failed_auction_today": null,
     "atr": 209.0283
   },
   "profiles": [
@@ -231,15 +231,15 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-29 00:00:00",
       "row_size": 5.0,
-      "poc": 19547.5,
-      "vah": 19560.0,
-      "val": 19505.0,
+      "poc": 19542.5,
+      "vah": 19565.0,
+      "val": 19510.0,
       "high": 19579.800781,
       "low": 19482.800781,
       "va_width": 55.0,
-      "va_share": 0.7861,
-      "total": 187.0,
-      "shape": "P",
+      "va_share": 0.7644,
+      "total": 191.0,
+      "shape": "D",
       "hvn": [
         19542.5
       ],
