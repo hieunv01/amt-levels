@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-29T11:21:08+00:00",
+  "generated_utc": "2026-12-29T13:20:59+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,17 +43,17 @@
       "end": "2026-12-29 00:00:00",
       "row_size": 2.0,
       "poc": 6259.0,
-      "vah": 6292.0,
+      "vah": 6296.0,
       "val": 6246.0,
       "high": 6314.549805,
       "low": 6242.540039,
-      "va_width": 46.0,
-      "va_share": 0.7087,
-      "total": 127.0,
+      "va_width": 50.0,
+      "va_share": 0.7872,
+      "total": 141.0,
       "shape": "B",
       "hvn": [
         6257.0,
-        6297.0
+        6295.0
       ],
       "lvn": [
         6271.0
@@ -63,15 +63,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-29",
-    "last_close": 6295.12,
+    "last_close": 6296.56,
     "position": {
       "pos": "above",
-      "d_poc": 124.1201,
-      "d_vah": 75.1201,
-      "d_val": 153.1201,
-      "d_poc_atr": 1.6139,
-      "d_vah_atr": 0.9768,
-      "d_val_atr": 1.991
+      "d_poc": 125.5601,
+      "d_vah": 76.5601,
+      "d_val": 154.5601,
+      "d_poc_atr": 1.6326,
+      "d_vah_atr": 0.9955,
+      "d_val_atr": 2.0097
     },
     "acceptance": {
       "side": "above",
@@ -228,17 +228,17 @@
       "end": "2026-12-29 00:00:00",
       "row_size": 2.0,
       "poc": 6259.0,
-      "vah": 6292.0,
+      "vah": 6296.0,
       "val": 6246.0,
       "high": 6314.549805,
       "low": 6242.540039,
-      "va_width": 46.0,
-      "va_share": 0.7087,
-      "total": 127.0,
+      "va_width": 50.0,
+      "va_share": 0.7872,
+      "total": 141.0,
       "shape": "B",
       "hvn": [
         6257.0,
-        6297.0
+        6295.0
       ],
       "lvn": [
         6271.0

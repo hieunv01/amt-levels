@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-29T11:21:14+00:00",
+  "generated_utc": "2026-12-29T13:21:03+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,17 +44,16 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-29 00:00:00",
       "row_size": 5.0,
-      "poc": 19507.5,
+      "poc": 19527.5,
       "vah": 19560.0,
       "val": 19505.0,
       "high": 19579.800781,
       "low": 19482.800781,
       "va_width": 55.0,
-      "va_share": 0.7431,
-      "total": 144.0,
-      "shape": "b",
+      "va_share": 0.7622,
+      "total": 164.0,
+      "shape": "D",
       "hvn": [
-        19512.5,
         19542.5
       ],
       "lvn": [],
@@ -63,22 +62,22 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-29",
-    "last_close": 19540.5,
+    "last_close": 19553.6,
     "position": {
-      "pos": "inside",
-      "d_poc": 18.0,
-      "d_vah": -9.5,
-      "d_val": 400.5,
-      "d_poc_atr": 0.0861,
-      "d_vah_atr": -0.0454,
-      "d_val_atr": 1.916
+      "pos": "above",
+      "d_poc": 31.0996,
+      "d_vah": 3.5996,
+      "d_val": 413.5996,
+      "d_poc_atr": 0.1488,
+      "d_vah_atr": 0.0172,
+      "d_val_atr": 1.9787
     },
     "acceptance": {
-      "side": null,
-      "count": 0,
+      "side": "above",
+      "count": 1,
       "accepted": false
     },
-    "failed_auction_today": "failed_above",
+    "failed_auction_today": null,
     "atr": 209.0283
   },
   "profiles": [
@@ -232,17 +231,16 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-29 00:00:00",
       "row_size": 5.0,
-      "poc": 19507.5,
+      "poc": 19527.5,
       "vah": 19560.0,
       "val": 19505.0,
       "high": 19579.800781,
       "low": 19482.800781,
       "va_width": 55.0,
-      "va_share": 0.7431,
-      "total": 144.0,
-      "shape": "b",
+      "va_share": 0.7622,
+      "total": 164.0,
+      "shape": "D",
       "hvn": [
-        19512.5,
         19542.5
       ],
       "lvn": [],
