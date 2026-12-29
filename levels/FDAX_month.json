@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-29T16:00:42+00:00",
+  "generated_utc": "2026-12-29T17:21:20+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,35 +49,33 @@
       "poc": 25806.25,
       "vah": 26062.5,
       "val": 25150.0,
-      "high": 26542.009766,
+      "high": 26545.619141,
       "low": 24778.390625,
       "va_width": 912.5,
-      "va_share": 0.7051,
-      "total": 1248.0,
+      "va_share": 0.7029,
+      "total": 1252.0,
       "shape": "B",
       "hvn": [
         25156.25,
-        25818.75,
-        26343.75
+        25818.75
       ],
       "lvn": [
-        25631.25,
-        26118.75
+        25631.25
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "normal",
       "migration": "overlap_lower"
     },
     "last_date": "2026-12-29",
-    "last_close": 26538.59,
+    "last_close": 26513.59,
     "position": {
       "pos": "inside",
-      "d_poc": 632.3398,
-      "d_vah": -448.9102,
-      "d_val": 1138.5898,
-      "d_poc_atr": 1.8707,
-      "d_vah_atr": -1.3281,
-      "d_val_atr": 3.3684
+      "d_poc": 607.3398,
+      "d_vah": -473.9102,
+      "d_val": 1113.5898,
+      "d_poc_atr": 1.7954,
+      "d_vah_atr": -1.401,
+      "d_val_atr": 3.292
     },
     "acceptance": {
       "side": null,
@@ -85,7 +83,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 338.0179
+    "atr": 338.2757
   },
   "profiles": [
     {
@@ -231,22 +229,20 @@
       "poc": 25806.25,
       "vah": 26062.5,
       "val": 25150.0,
-      "high": 26542.009766,
+      "high": 26545.619141,
       "low": 24778.390625,
       "va_width": 912.5,
-      "va_share": 0.7051,
-      "total": 1248.0,
+      "va_share": 0.7029,
+      "total": 1252.0,
       "shape": "B",
       "hvn": [
         25156.25,
-        25818.75,
-        26343.75
+        25818.75
       ],
       "lvn": [
-        25631.25,
-        26118.75
+        25631.25
       ],
-      "high_quality": "normal",
+      "high_quality": "poor",
       "low_quality": "normal",
       "migration": "overlap_lower"
     }
