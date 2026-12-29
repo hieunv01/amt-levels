@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-29T13:21:08+00:00",
+  "generated_utc": "2026-12-29T15:21:17+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -42,19 +42,19 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-29 00:00:00",
       "row_size": 5.0,
-      "poc": 10947.5,
-      "vah": 11020.0,
-      "val": 10715.0,
+      "poc": 10942.5,
+      "vah": 11025.0,
+      "val": 10710.0,
       "high": 11025.530273,
       "low": 10472.719727,
-      "va_width": 305.0,
-      "va_share": 0.7014,
-      "total": 1122.0,
+      "va_width": 315.0,
+      "va_share": 0.7184,
+      "total": 1133.0,
       "shape": "B",
       "hvn": [
         10532.5,
         10787.5,
-        10947.5
+        10942.5
       ],
       "lvn": [
         10572.5,
@@ -65,15 +65,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-29",
-    "last_close": 10936.05,
+    "last_close": 10944.09,
     "position": {
       "pos": "above",
-      "d_poc": 218.5498,
-      "d_vah": 16.0498,
-      "d_val": 401.0498,
-      "d_poc_atr": 2.0116,
-      "d_vah_atr": 0.1477,
-      "d_val_atr": 3.6914
+      "d_poc": 226.5898,
+      "d_vah": 24.0898,
+      "d_val": 409.0898,
+      "d_poc_atr": 2.0739,
+      "d_vah_atr": 0.2205,
+      "d_val_atr": 3.7442
     },
     "acceptance": {
       "side": "above",
@@ -81,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 108.6436
+    "atr": 109.26
   },
   "profiles": [
     {
@@ -225,19 +225,19 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-29 00:00:00",
       "row_size": 5.0,
-      "poc": 10947.5,
-      "vah": 11020.0,
-      "val": 10715.0,
+      "poc": 10942.5,
+      "vah": 11025.0,
+      "val": 10710.0,
       "high": 11025.530273,
       "low": 10472.719727,
-      "va_width": 305.0,
-      "va_share": 0.7014,
-      "total": 1122.0,
+      "va_width": 315.0,
+      "va_share": 0.7184,
+      "total": 1133.0,
       "shape": "B",
       "hvn": [
         10532.5,
         10787.5,
-        10947.5
+        10942.5
       ],
       "lvn": [
         10572.5,
