@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-29T03:21:15+00:00",
+  "generated_utc": "2026-12-29T04:13:18+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -52,8 +52,8 @@
       "high": 22858.210938,
       "low": 21714.369141,
       "va_width": 566.66,
-      "va_share": 0.7298,
-      "total": 692.0,
+      "va_share": 0.7309,
+      "total": 695.0,
       "shape": "D",
       "hvn": [
         22461.23
@@ -64,15 +64,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-29",
-    "last_close": 22610.18,
+    "last_close": 22604.23,
     "position": {
       "pos": "inside",
-      "d_poc": 227.1097,
-      "d_vah": -1345.8603,
-      "d_val": 705.8397,
-      "d_poc_atr": 0.7448,
-      "d_vah_atr": -4.4137,
-      "d_val_atr": 2.3147
+      "d_poc": 221.1605,
+      "d_vah": -1351.8095,
+      "d_val": 699.8905,
+      "d_poc_atr": 0.7247,
+      "d_vah_atr": -4.4295,
+      "d_val_atr": 2.2933
     },
     "acceptance": {
       "side": null,
@@ -80,7 +80,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 304.9314
+    "atr": 305.1864
   },
   "profiles": [
     {
@@ -91,28 +91,28 @@
       "end": "2026-07-31 00:00:00",
       "row_size": 19.54,
       "poc": 25118.67,
-      "vah": 25441.08,
-      "val": 23467.54,
+      "vah": 25323.84,
+      "val": 23545.7,
       "high": 25971.630859,
       "low": 22953.699219,
-      "va_width": 1973.54,
-      "va_share": 0.7185,
-      "total": 1023.0,
+      "va_width": 1778.14,
+      "va_share": 0.7095,
+      "total": 1160.0,
       "shape": "B",
       "hvn": [
         23516.39,
-        24141.67,
+        24180.75,
         25138.21,
         25802.57
       ],
       "lvn": [
         23750.87,
-        24669.25,
+        24552.01,
         25411.77
       ],
       "high_quality": "excess",
       "low_quality": "normal",
-      "migration": "overlap_lower"
+      "migration": "inside"
     },
     {
       "period": "2026-08",
@@ -240,8 +240,8 @@
       "high": 22858.210938,
       "low": 21714.369141,
       "va_width": 566.66,
-      "va_share": 0.7298,
-      "total": 692.0,
+      "va_share": 0.7309,
+      "total": 695.0,
       "shape": "D",
       "hvn": [
         22461.23
