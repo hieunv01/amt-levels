@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^STOXX50E",
   "kind": "tpo",
-  "generated_utc": "2026-12-30T11:21:12+00:00",
+  "generated_utc": "2026-12-30T13:21:08+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -50,8 +50,8 @@
       "high": 6326.939941,
       "low": 5940.830078,
       "va_width": 222.0,
-      "va_share": 0.709,
-      "total": 1835.0,
+      "va_share": 0.7059,
+      "total": 1843.0,
       "shape": "B",
       "hvn": [
         6023.0,
@@ -67,15 +67,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-30",
-    "last_close": 6309.21,
+    "last_close": 6311.74,
     "position": {
       "pos": "inside",
-      "d_poc": 160.21,
-      "d_vah": -8.79,
-      "d_val": 317.21,
-      "d_poc_atr": 2.1926,
-      "d_vah_atr": -0.1203,
-      "d_val_atr": 4.3413
+      "d_poc": 162.7402,
+      "d_vah": -6.2598,
+      "d_val": 319.7402,
+      "d_poc_atr": 2.2273,
+      "d_vah_atr": -0.0857,
+      "d_val_atr": 4.3759
     },
     "acceptance": {
       "side": null,
@@ -227,8 +227,8 @@
       "high": 6326.939941,
       "low": 5940.830078,
       "va_width": 222.0,
-      "va_share": 0.709,
-      "total": 1835.0,
+      "va_share": 0.7059,
+      "total": 1843.0,
       "shape": "B",
       "hvn": [
         6023.0,

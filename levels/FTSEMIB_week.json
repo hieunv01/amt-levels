@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:FTSEMIB.MI",
   "kind": "tpo",
-  "generated_utc": "2026-12-30T11:21:19+00:00",
+  "generated_utc": "2026-12-30T13:21:15+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,35 +45,35 @@
       "end": "2026-12-30 00:00:00",
       "row_size": 20.0,
       "poc": 51330.0,
-      "vah": 51580.0,
+      "vah": 51620.0,
       "val": 51280.0,
       "high": 51793.96875,
       "low": 51195.96875,
-      "va_width": 300.0,
-      "va_share": 0.7158,
-      "total": 190.0,
+      "va_width": 340.0,
+      "va_share": 0.7451,
+      "total": 204.0,
       "shape": "B",
       "hvn": [
         51350.0,
-        51650.0
+        51630.0
       ],
       "lvn": [
-        51570.0
+        51550.0
       ],
       "high_quality": "normal",
       "low_quality": "excess",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-30",
-    "last_close": 51623.35,
+    "last_close": 51643.15,
     "position": {
       "pos": "above",
-      "d_poc": 413.3516,
-      "d_vah": 283.3516,
-      "d_val": 1263.3516,
-      "d_poc_atr": 0.6171,
-      "d_vah_atr": 0.423,
-      "d_val_atr": 1.886
+      "d_poc": 433.1484,
+      "d_vah": 303.1484,
+      "d_val": 1283.1484,
+      "d_poc_atr": 0.6462,
+      "d_vah_atr": 0.4522,
+      "d_val_atr": 1.9142
     },
     "acceptance": {
       "side": "above",
@@ -81,7 +81,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 669.8463
+    "atr": 670.3477
   },
   "profiles": [
     {
@@ -232,20 +232,20 @@
       "end": "2026-12-30 00:00:00",
       "row_size": 20.0,
       "poc": 51330.0,
-      "vah": 51580.0,
+      "vah": 51620.0,
       "val": 51280.0,
       "high": 51793.96875,
       "low": 51195.96875,
-      "va_width": 300.0,
-      "va_share": 0.7158,
-      "total": 190.0,
+      "va_width": 340.0,
+      "va_share": 0.7451,
+      "total": 204.0,
       "shape": "B",
       "hvn": [
         51350.0,
-        51650.0
+        51630.0
       ],
       "lvn": [
-        51570.0
+        51550.0
       ],
       "high_quality": "normal",
       "low_quality": "excess",
