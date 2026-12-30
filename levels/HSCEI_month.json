@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-30T03:06:56+00:00",
+  "generated_utc": "2026-12-30T05:21:55+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "imbalance_down",
@@ -47,13 +47,13 @@
       "end": "2026-12-30 00:00:00",
       "row_size": 9.77,
       "poc": 7518.015,
-      "vah": 7620.6,
+      "vah": 7640.14,
       "val": 7454.51,
       "high": 7804.649902,
       "low": 7394.72998,
-      "va_width": 166.09,
-      "va_share": 0.7012,
-      "total": 589.0,
+      "va_width": 185.63,
+      "va_share": 0.7265,
+      "total": 596.0,
       "shape": "b",
       "hvn": [
         7488.705
@@ -61,18 +61,18 @@
       "lvn": [],
       "high_quality": "normal",
       "low_quality": "normal",
-      "migration": "lower"
+      "migration": "overlap_lower"
     },
     "last_date": "2026-12-30",
-    "last_close": 7743.34,
+    "last_close": 7735.18,
     "position": {
       "pos": "inside",
-      "d_poc": -185.0152,
-      "d_vah": -649.0902,
-      "d_val": 112.9698,
-      "d_poc_atr": -1.6914,
-      "d_vah_atr": -5.934,
-      "d_val_atr": 1.0328
+      "d_poc": -193.1748,
+      "d_vah": -657.2498,
+      "d_val": 104.8102,
+      "d_poc_atr": -1.7567,
+      "d_vah_atr": -5.977,
+      "d_val_atr": 0.9531
     },
     "acceptance": {
       "side": null,
@@ -80,7 +80,7 @@
       "accepted": false
     },
     "failed_auction_today": "failed_below",
-    "atr": 109.385
+    "atr": 109.9628
   },
   "profiles": [
     {
@@ -234,13 +234,13 @@
       "end": "2026-12-30 00:00:00",
       "row_size": 9.77,
       "poc": 7518.015,
-      "vah": 7620.6,
+      "vah": 7640.14,
       "val": 7454.51,
       "high": 7804.649902,
       "low": 7394.72998,
-      "va_width": 166.09,
-      "va_share": 0.7012,
-      "total": 589.0,
+      "va_width": 185.63,
+      "va_share": 0.7265,
+      "total": 596.0,
       "shape": "b",
       "hvn": [
         7488.705
@@ -248,7 +248,7 @@
       "lvn": [],
       "high_quality": "normal",
       "low_quality": "normal",
-      "migration": "lower"
+      "migration": "overlap_lower"
     }
   ]
 }

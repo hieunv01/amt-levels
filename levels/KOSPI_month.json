@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^KS11",
   "kind": "volume",
-  "generated_utc": "2026-12-30T03:06:53+00:00",
+  "generated_utc": "2026-12-30T05:21:52+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -43,17 +43,17 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-30 00:00:00",
       "row_size": 3.9079999999999995,
-      "poc": 5183.962,
-      "vah": 5381.316,
-      "val": 5103.848,
+      "poc": 5164.422,
+      "vah": 5385.224,
+      "val": 5107.756,
       "high": 5682.549805,
       "low": 4862.120117,
       "va_width": 277.468,
-      "va_share": 0.7052,
-      "total": 3547225.0,
+      "va_share": 0.7101,
+      "total": 3586322.0,
       "shape": "D",
       "hvn": [
-        5266.03
+        5168.33
       ],
       "lvn": [],
       "high_quality": "excess",
@@ -62,15 +62,15 @@
       "migration": "inside"
     },
     "last_date": "2026-12-30",
-    "last_close": 5157.46,
+    "last_close": 5156.2,
     "position": {
       "pos": "inside",
-      "d_poc": 110.278,
-      "d_vah": -345.004,
-      "d_val": 292.0,
-      "d_poc_atr": 0.715,
-      "d_vah_atr": -2.2368,
-      "d_val_atr": 1.8931
+      "d_poc": 109.0182,
+      "d_vah": -346.2638,
+      "d_val": 290.7402,
+      "d_poc_atr": 0.7054,
+      "d_vah_atr": -2.2404,
+      "d_val_atr": 1.8812
     },
     "acceptance": {
       "side": null,
@@ -78,7 +78,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 154.2407
+    "atr": 154.5543
   },
   "profiles": [
     {
@@ -232,17 +232,17 @@
       "start": "2026-12-01 00:00:00",
       "end": "2026-12-30 00:00:00",
       "row_size": 3.9079999999999995,
-      "poc": 5183.962,
-      "vah": 5381.316,
-      "val": 5103.848,
+      "poc": 5164.422,
+      "vah": 5385.224,
+      "val": 5107.756,
       "high": 5682.549805,
       "low": 4862.120117,
       "va_width": 277.468,
-      "va_share": 0.7052,
-      "total": 3547225.0,
+      "va_share": 0.7101,
+      "total": 3586322.0,
       "shape": "D",
       "hvn": [
-        5266.03
+        5168.33
       ],
       "lvn": [],
       "high_quality": "excess",

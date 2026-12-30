@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSCE",
   "kind": "tpo",
-  "generated_utc": "2026-12-30T03:06:55+00:00",
+  "generated_utc": "2026-12-30T05:21:54+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -44,31 +44,34 @@
       "row_size": 2.4425,
       "poc": 7680.44125,
       "vah": 7701.2025,
-      "val": 7625.485,
-      "high": 7753.370117,
+      "val": 7610.83,
+      "high": 7761.459961,
       "low": 7588.830078,
-      "va_width": 75.7175,
-      "va_share": 0.7068,
-      "total": 307.0,
-      "shape": "D",
+      "va_width": 90.3725,
+      "va_share": 0.705,
+      "total": 339.0,
+      "shape": "B",
       "hvn": [
-        7682.88375
+        7682.88375,
+        7726.84875
       ],
-      "lvn": [],
+      "lvn": [
+        7707.30875
+      ],
       "high_quality": "excess",
       "low_quality": "normal",
       "migration": "inside"
     },
     "last_date": "2026-12-30",
-    "last_close": 7743.58,
+    "last_close": 7735.18,
     "position": {
       "pos": "above",
-      "d_poc": 148.6263,
-      "d_vah": 25.2801,
-      "d_val": 218.2376,
-      "d_poc_atr": 1.3423,
-      "d_vah_atr": 0.2283,
-      "d_val_atr": 1.971
+      "d_poc": 140.2264,
+      "d_vah": 16.8802,
+      "d_val": 209.8377,
+      "d_poc_atr": 1.2599,
+      "d_vah_atr": 0.1517,
+      "d_val_atr": 1.8853
     },
     "acceptance": {
       "side": "above",
@@ -76,7 +79,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 110.7228
+    "atr": 111.3007
   },
   "profiles": [
     {
@@ -225,17 +228,20 @@
       "row_size": 2.4425,
       "poc": 7680.44125,
       "vah": 7701.2025,
-      "val": 7625.485,
-      "high": 7753.370117,
+      "val": 7610.83,
+      "high": 7761.459961,
       "low": 7588.830078,
-      "va_width": 75.7175,
-      "va_share": 0.7068,
-      "total": 307.0,
-      "shape": "D",
+      "va_width": 90.3725,
+      "va_share": 0.705,
+      "total": 339.0,
+      "shape": "B",
       "hvn": [
-        7682.88375
+        7682.88375,
+        7726.84875
       ],
-      "lvn": [],
+      "lvn": [
+        7707.30875
+      ],
       "high_quality": "excess",
       "low_quality": "normal",
       "migration": "inside"
