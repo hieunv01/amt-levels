@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:ES=F",
   "kind": "volume",
-  "generated_utc": "2026-12-30T17:20:54+00:00",
+  "generated_utc": "2026-12-30T18:25:24+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -41,33 +41,33 @@
       "end": "2026-12-30 00:00:00",
       "row_size": 2.5,
       "poc": 7456.25,
-      "vah": 7477.5,
+      "vah": 7482.5,
       "val": 7445.0,
       "high": 7498.0,
-      "low": 7403.0,
-      "va_width": 32.5,
-      "va_share": 0.7329,
-      "total": 2185145.0,
+      "low": 7386.0,
+      "va_width": 37.5,
+      "va_share": 0.7754,
+      "total": 2290731.0,
       "shape": "D",
       "hvn": [
         7456.25
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "poor",
+      "low_quality": "normal",
       "tpo_poc": 7456.25,
       "migration": "higher"
     },
     "last_date": "2026-12-30",
-    "last_close": 7406.0,
+    "last_close": 7392.25,
     "position": {
       "pos": "inside",
-      "d_poc": -0.25,
-      "d_vah": -21.5,
-      "d_val": 41.0,
-      "d_poc_atr": -0.002,
-      "d_vah_atr": -0.1687,
-      "d_val_atr": 0.3218
+      "d_poc": -14.0,
+      "d_vah": -35.25,
+      "d_val": 27.25,
+      "d_poc_atr": -0.1088,
+      "d_vah_atr": -0.2741,
+      "d_val_atr": 0.2119
     },
     "acceptance": {
       "side": null,
@@ -75,7 +75,7 @@
       "accepted": false
     },
     "failed_auction_today": "failed_above",
-    "atr": 127.4107
+    "atr": 128.625
   },
   "profiles": [
     {
@@ -228,20 +228,20 @@
       "end": "2026-12-30 00:00:00",
       "row_size": 2.5,
       "poc": 7456.25,
-      "vah": 7477.5,
+      "vah": 7482.5,
       "val": 7445.0,
       "high": 7498.0,
-      "low": 7403.0,
-      "va_width": 32.5,
-      "va_share": 0.7329,
-      "total": 2185145.0,
+      "low": 7386.0,
+      "va_width": 37.5,
+      "va_share": 0.7754,
+      "total": 2290731.0,
       "shape": "D",
       "hvn": [
         7456.25
       ],
       "lvn": [],
       "high_quality": "excess",
-      "low_quality": "poor",
+      "low_quality": "normal",
       "tpo_poc": 7456.25,
       "migration": "higher"
     }
