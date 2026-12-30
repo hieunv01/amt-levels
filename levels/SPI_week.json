@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-30T05:21:49+00:00",
+  "generated_utc": "2026-12-30T07:21:43+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,14 +45,14 @@
       "start": "2026-12-29 00:00:00",
       "end": "2026-12-30 00:00:00",
       "row_size": 1.992,
-      "poc": 9078.54,
-      "vah": 9087.504,
-      "val": 9053.64,
+      "poc": 9076.548,
+      "vah": 9089.496,
+      "val": 9059.616,
       "high": 9107.799805,
       "low": 9038.700195,
-      "va_width": 33.864,
-      "va_share": 0.7435,
-      "total": 191.0,
+      "va_width": 29.88,
+      "va_share": 0.7005,
+      "total": 197.0,
       "shape": "D",
       "hvn": [
         9078.54
@@ -63,15 +63,15 @@
       "migration": "higher"
     },
     "last_date": "2026-12-30",
-    "last_close": 9065.3,
+    "last_close": 9075.8,
     "position": {
       "pos": "above",
-      "d_poc": 96.3198,
-      "d_vah": 23.6118,
-      "d_val": 188.9478,
-      "d_poc_atr": 1.1381,
-      "d_vah_atr": 0.279,
-      "d_val_atr": 2.2325
+      "d_poc": 106.8198,
+      "d_vah": 34.1118,
+      "d_val": 199.4478,
+      "d_poc_atr": 1.2621,
+      "d_vah_atr": 0.403,
+      "d_val_atr": 2.3565
     },
     "acceptance": {
       "side": "above",
@@ -236,14 +236,14 @@
       "start": "2026-12-29 00:00:00",
       "end": "2026-12-30 00:00:00",
       "row_size": 1.992,
-      "poc": 9078.54,
-      "vah": 9087.504,
-      "val": 9053.64,
+      "poc": 9076.548,
+      "vah": 9089.496,
+      "val": 9059.616,
       "high": 9107.799805,
       "low": 9038.700195,
-      "va_width": 33.864,
-      "va_share": 0.7435,
-      "total": 191.0,
+      "va_width": 29.88,
+      "va_share": 0.7005,
+      "total": 197.0,
       "shape": "D",
       "hvn": [
         9078.54
