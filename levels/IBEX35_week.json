@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-30T09:21:19+00:00",
+  "generated_utc": "2026-12-30T11:21:17+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -47,38 +47,38 @@
       "poc": 19547.5,
       "vah": 19570.0,
       "val": 19515.0,
-      "high": 19586.400391,
+      "high": 19602.599609,
       "low": 19482.800781,
       "va_width": 55.0,
-      "va_share": 0.7442,
-      "total": 215.0,
+      "va_share": 0.7125,
+      "total": 240.0,
       "shape": "D",
       "hvn": [
         19547.5
       ],
       "lvn": [],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "poor",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-30",
-    "last_close": 19564.6,
+    "last_close": 19548.6,
     "position": {
-      "pos": "above",
-      "d_poc": 42.0996,
-      "d_vah": 14.5996,
-      "d_val": 424.5996,
-      "d_poc_atr": 0.208,
-      "d_vah_atr": 0.0721,
-      "d_val_atr": 2.0976
+      "pos": "inside",
+      "d_poc": 26.0996,
+      "d_vah": -1.4004,
+      "d_val": 408.5996,
+      "d_poc_atr": 0.1282,
+      "d_vah_atr": -0.0069,
+      "d_val_atr": 2.0071
     },
     "acceptance": {
-      "side": "above",
-      "count": 1,
+      "side": null,
+      "count": 0,
       "accepted": false
     },
-    "failed_auction_today": null,
-    "atr": 202.4213
+    "failed_auction_today": "failed_above",
+    "atr": 203.5784
   },
   "profiles": [
     {
@@ -234,17 +234,17 @@
       "poc": 19547.5,
       "vah": 19570.0,
       "val": 19515.0,
-      "high": 19586.400391,
+      "high": 19602.599609,
       "low": 19482.800781,
       "va_width": 55.0,
-      "va_share": 0.7442,
-      "total": 215.0,
+      "va_share": 0.7125,
+      "total": 240.0,
       "shape": "D",
       "hvn": [
         19547.5
       ],
       "lvn": [],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "poor",
       "migration": "overlap_higher"
     }

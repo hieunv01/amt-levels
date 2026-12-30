@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FCHI",
   "kind": "tpo",
-  "generated_utc": "2026-12-30T09:21:16+00:00",
+  "generated_utc": "2026-12-30T11:21:14+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -47,32 +47,32 @@
       "end": "2026-12-30 00:00:00",
       "row_size": 2.0,
       "poc": 8395.0,
-      "vah": 8404.0,
-      "val": 8386.0,
+      "vah": 8408.0,
+      "val": 8390.0,
       "high": 8420.75,
       "low": 8372.959961,
       "va_width": 18.0,
-      "va_share": 0.7789,
-      "total": 190.0,
+      "va_share": 0.7465,
+      "total": 213.0,
       "shape": "D",
       "hvn": [
-        8395.0
+        8397.0
       ],
       "lvn": [],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "excess",
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-30",
-    "last_close": 8410.28,
+    "last_close": 8396.3,
     "position": {
       "pos": "above",
-      "d_poc": 27.2803,
-      "d_vah": 20.2803,
-      "d_val": 180.2803,
-      "d_poc_atr": 0.3212,
-      "d_vah_atr": 0.2387,
-      "d_val_atr": 2.1223
+      "d_poc": 13.2998,
+      "d_vah": 6.2998,
+      "d_val": 166.2998,
+      "d_poc_atr": 0.1559,
+      "d_vah_atr": 0.0739,
+      "d_val_atr": 1.9499
     },
     "acceptance": {
       "side": "above",
@@ -80,7 +80,7 @@
       "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 84.945
+    "atr": 85.285
   },
   "profiles": [
     {
@@ -236,19 +236,19 @@
       "end": "2026-12-30 00:00:00",
       "row_size": 2.0,
       "poc": 8395.0,
-      "vah": 8404.0,
-      "val": 8386.0,
+      "vah": 8408.0,
+      "val": 8390.0,
       "high": 8420.75,
       "low": 8372.959961,
       "va_width": 18.0,
-      "va_share": 0.7789,
-      "total": 190.0,
+      "va_share": 0.7465,
+      "total": 213.0,
       "shape": "D",
       "hvn": [
-        8395.0
+        8397.0
       ],
       "lvn": [],
-      "high_quality": "excess",
+      "high_quality": "normal",
       "low_quality": "excess",
       "migration": "overlap_higher"
     }
