@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^GDAXI",
   "kind": "tpo",
-  "generated_utc": "2026-12-30T15:02:30+00:00",
+  "generated_utc": "2026-12-30T15:36:45+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -50,8 +50,8 @@
       "high": 26648.699219,
       "low": 26308.460938,
       "va_width": 230.0,
-      "va_share": 0.7442,
-      "total": 215.0,
+      "va_share": 0.7454,
+      "total": 216.0,
       "shape": "B",
       "hvn": [
         26375.0,
@@ -235,8 +235,8 @@
       "high": 26648.699219,
       "low": 26308.460938,
       "va_width": 230.0,
-      "va_share": 0.7442,
-      "total": 215.0,
+      "va_share": 0.7454,
+      "total": 216.0,
       "shape": "B",
       "hvn": [
         26375.0,
