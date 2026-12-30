@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:2823.HK",
   "kind": "volume",
-  "generated_utc": "2026-12-30T07:21:49+00:00",
+  "generated_utc": "2026-12-30T09:21:38+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -40,34 +40,37 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-30 00:00:00",
       "row_size": 0.01,
-      "poc": 14.225,
-      "vah": 14.51,
-      "val": 14.2,
-      "high": 14.57,
+      "poc": 14.235,
+      "vah": 14.46,
+      "val": 14.21,
+      "high": 14.58,
       "low": 14.06,
-      "va_width": 0.31,
-      "va_share": 0.7274,
-      "total": 18132426.0,
-      "shape": "b",
+      "va_width": 0.25,
+      "va_share": 0.7468,
+      "total": 13448126.0,
+      "shape": "B",
       "hvn": [
-        14.235
+        14.235,
+        14.445
       ],
-      "lvn": [],
-      "high_quality": "poor",
+      "lvn": [
+        14.325
+      ],
+      "high_quality": "normal",
       "low_quality": "excess",
       "tpo_poc": 14.255,
       "migration": "higher"
     },
     "last_date": "2026-12-30",
-    "last_close": 14.55,
+    "last_close": 14.58,
     "position": {
       "pos": "above",
-      "d_poc": 0.405,
-      "d_vah": 0.36,
-      "d_val": 0.45,
-      "d_poc_atr": 2.4231,
-      "d_vah_atr": 2.1538,
-      "d_val_atr": 2.6923
+      "d_poc": 0.435,
+      "d_vah": 0.39,
+      "d_val": 0.48,
+      "d_poc_atr": 2.6026,
+      "d_vah_atr": 2.3333,
+      "d_val_atr": 2.8718
     },
     "acceptance": {
       "side": "above",
@@ -218,20 +221,23 @@
       "start": "2026-12-28 00:00:00",
       "end": "2026-12-30 00:00:00",
       "row_size": 0.01,
-      "poc": 14.225,
-      "vah": 14.51,
-      "val": 14.2,
-      "high": 14.57,
+      "poc": 14.235,
+      "vah": 14.46,
+      "val": 14.21,
+      "high": 14.58,
       "low": 14.06,
-      "va_width": 0.31,
-      "va_share": 0.7274,
-      "total": 18132426.0,
-      "shape": "b",
+      "va_width": 0.25,
+      "va_share": 0.7468,
+      "total": 13448126.0,
+      "shape": "B",
       "hvn": [
-        14.235
+        14.235,
+        14.445
       ],
-      "lvn": [],
-      "high_quality": "poor",
+      "lvn": [
+        14.325
+      ],
+      "high_quality": "normal",
       "low_quality": "excess",
       "tpo_poc": 14.255,
       "migration": "higher"
