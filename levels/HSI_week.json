@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-31T02:36:27+00:00",
+  "generated_utc": "2026-12-31T03:12:06+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -48,8 +48,8 @@
       "high": 22797.339844,
       "low": 22330.910156,
       "va_width": 302.87,
-      "va_share": 0.7285,
-      "total": 291.0,
+      "va_share": 0.7351,
+      "total": 302.0,
       "shape": "B",
       "hvn": [
         22456.345,
@@ -65,22 +65,22 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-31",
-    "last_close": 22621.29,
+    "last_close": 22689.42,
     "position": {
-      "pos": "inside",
-      "d_poc": 418.9641,
-      "d_vah": -15.8009,
-      "d_val": 589.9391,
-      "d_poc_atr": 1.3484,
-      "d_vah_atr": -0.0509,
-      "d_val_atr": 1.8987
+      "pos": "above",
+      "d_poc": 487.0949,
+      "d_vah": 52.3299,
+      "d_val": 658.0699,
+      "d_poc_atr": 1.5677,
+      "d_vah_atr": 0.1684,
+      "d_val_atr": 2.118
     },
     "acceptance": {
-      "side": null,
-      "count": 0,
-      "accepted": false
+      "side": "above",
+      "count": 2,
+      "accepted": true
     },
-    "failed_auction_today": "failed_above",
+    "failed_auction_today": null,
     "atr": 310.7008
   },
   "profiles": [
@@ -235,8 +235,8 @@
       "high": 22797.339844,
       "low": 22330.910156,
       "va_width": 302.87,
-      "va_share": 0.7285,
-      "total": 291.0,
+      "va_share": 0.7351,
+      "total": 302.0,
       "shape": "B",
       "hvn": [
         22456.345,
