@@ -4,7 +4,7 @@
   "by": "month",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-31T11:21:23+00:00",
+  "generated_utc": "2026-12-31T13:21:23+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -48,8 +48,8 @@
       "high": 11025.530273,
       "low": 10472.719727,
       "va_width": 295.0,
-      "va_share": 0.7028,
-      "total": 1198.0,
+      "va_share": 0.7041,
+      "total": 1203.0,
       "shape": "B",
       "hvn": [
         10787.5,
@@ -63,15 +63,15 @@
       "migration": "overlap_higher"
     },
     "last_date": "2026-12-31",
-    "last_close": 10952.7,
+    "last_close": 10954.15,
     "position": {
       "pos": "above",
-      "d_poc": 235.2002,
-      "d_vah": 32.7002,
-      "d_val": 417.7002,
-      "d_poc_atr": 2.276,
-      "d_vah_atr": 0.3164,
-      "d_val_atr": 4.0421
+      "d_poc": 236.6504,
+      "d_vah": 34.1504,
+      "d_val": 419.1504,
+      "d_poc_atr": 2.2901,
+      "d_vah_atr": 0.3305,
+      "d_val_atr": 4.0561
     },
     "acceptance": {
       "side": "above",
@@ -229,8 +229,8 @@
       "high": 11025.530273,
       "low": 10472.719727,
       "va_width": 295.0,
-      "va_share": 0.7028,
-      "total": 1198.0,
+      "va_share": 0.7041,
+      "total": 1203.0,
       "shape": "B",
       "hvn": [
         10787.5,

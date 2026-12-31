@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-12-31T11:21:02+00:00",
+  "generated_utc": "2026-12-31T13:21:01+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -42,32 +42,32 @@
       "row_size": 20.0,
       "poc": 50810.0,
       "vah": 50900.0,
-      "val": 50680.0,
+      "val": 50640.0,
       "high": 50943.0,
-      "low": 50023.0,
-      "va_width": 220.0,
-      "va_share": 0.7055,
-      "total": 140359.0,
+      "low": 50021.0,
+      "va_width": 260.0,
+      "va_share": 0.7192,
+      "total": 142121.0,
       "shape": "P",
       "hvn": [
         50810.0
       ],
       "lvn": [],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 50810.0,
       "migration": "higher"
     },
     "last_date": "2026-12-31",
-    "last_close": 50087.0,
+    "last_close": 50039.0,
     "position": {
       "pos": "inside",
-      "d_poc": -103.0,
-      "d_vah": -273.0,
-      "d_val": 67.0,
-      "d_poc_atr": -0.1619,
-      "d_vah_atr": -0.4292,
-      "d_val_atr": 0.1053
+      "d_poc": -151.0,
+      "d_vah": -321.0,
+      "d_val": 19.0,
+      "d_poc_atr": -0.2373,
+      "d_vah_atr": -0.5045,
+      "d_val_atr": 0.0299
     },
     "acceptance": {
       "side": null,
@@ -75,7 +75,7 @@
       "accepted": false
     },
     "failed_auction_today": null,
-    "atr": 636.0714
+    "atr": 636.2143
   },
   "profiles": [
     {
@@ -220,19 +220,19 @@
       "row_size": 20.0,
       "poc": 50810.0,
       "vah": 50900.0,
-      "val": 50680.0,
+      "val": 50640.0,
       "high": 50943.0,
-      "low": 50023.0,
-      "va_width": 220.0,
-      "va_share": 0.7055,
-      "total": 140359.0,
+      "low": 50021.0,
+      "va_width": 260.0,
+      "va_share": 0.7192,
+      "total": 142121.0,
       "shape": "P",
       "hvn": [
         50810.0
       ],
       "lvn": [],
       "high_quality": "normal",
-      "low_quality": "normal",
+      "low_quality": "poor",
       "tpo_poc": 50810.0,
       "migration": "higher"
     }
