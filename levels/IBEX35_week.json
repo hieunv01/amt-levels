@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^IBEX",
   "kind": "tpo",
-  "generated_utc": "2026-12-31T13:21:17+00:00",
+  "generated_utc": "2026-12-31T15:15:17+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -51,7 +51,7 @@
       "low": 19428.099609,
       "va_width": 75.0,
       "va_share": 0.7485,
-      "total": 330.0,
+      "total": 334.0,
       "shape": "P",
       "hvn": [
         19552.5
@@ -238,7 +238,7 @@
       "low": 19428.099609,
       "va_width": 75.0,
       "va_share": 0.7485,
-      "total": 330.0,
+      "total": 334.0,
       "shape": "P",
       "hvn": [
         19552.5
