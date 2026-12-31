@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2026-12-31T07:21:31+00:00",
+  "generated_utc": "2026-12-31T09:21:16+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -45,7 +45,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-29 00:00:00",
-      "end": "2026-12-30 00:00:00",
+      "end": "2026-12-31 00:00:00",
       "row_size": 5.0,
       "poc": 10957.5,
       "vah": 10970.0,
@@ -53,8 +53,8 @@
       "high": 10986.830078,
       "low": 10923.070312,
       "va_width": 35.0,
-      "va_share": 0.7311,
-      "total": 119.0,
+      "va_share": 0.7388,
+      "total": 134.0,
       "shape": "D",
       "hvn": [
         10952.5
@@ -64,24 +64,24 @@
       "low_quality": "normal",
       "migration": "overlap_higher"
     },
-    "last_date": "2026-12-30",
-    "last_close": 10955.02,
+    "last_date": "2026-12-31",
+    "last_close": 10957.69,
     "position": {
       "pos": "above",
-      "d_poc": 172.5195,
-      "d_vah": 0.0195,
-      "d_val": 215.0195,
-      "d_poc_atr": 1.6374,
-      "d_vah_atr": 0.0002,
-      "d_val_atr": 2.0408
+      "d_poc": 175.1904,
+      "d_vah": 2.6904,
+      "d_val": 217.6904,
+      "d_poc_atr": 1.6999,
+      "d_vah_atr": 0.0261,
+      "d_val_atr": 2.1123
     },
     "acceptance": {
       "side": "above",
-      "count": 1,
-      "accepted": false
+      "count": 2,
+      "accepted": true
     },
     "failed_auction_today": null,
-    "atr": 105.3629
+    "atr": 103.0578
   },
   "profiles": [
     {
@@ -237,7 +237,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-29 00:00:00",
-      "end": "2026-12-30 00:00:00",
+      "end": "2026-12-31 00:00:00",
       "row_size": 5.0,
       "poc": 10957.5,
       "vah": 10970.0,
@@ -245,8 +245,8 @@
       "high": 10986.830078,
       "low": 10923.070312,
       "va_width": 35.0,
-      "va_share": 0.7311,
-      "total": 119.0,
+      "va_share": 0.7388,
+      "total": 134.0,
       "shape": "D",
       "hvn": [
         10952.5
