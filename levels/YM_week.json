@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:YM=F",
   "kind": "volume",
-  "generated_utc": "2026-12-30T22:33:46+00:00",
+  "generated_utc": "2026-12-31T01:21:16+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -21,8 +21,8 @@
       "high": 50921.0,
       "low": 49897.0,
       "va_width": 340.0,
-      "va_share": 0.7296,
-      "total": 184830.0,
+      "va_share": 0.7294,
+      "total": 184760.0,
       "shape": "b",
       "hvn": [
         50210.0
@@ -38,7 +38,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-28 00:00:00",
-      "end": "2026-12-30 00:00:00",
+      "end": "2026-12-31 00:00:00",
       "row_size": 20.0,
       "poc": 50810.0,
       "vah": 50900.0,
@@ -46,8 +46,8 @@
       "high": 50943.0,
       "low": 50205.0,
       "va_width": 220.0,
-      "va_share": 0.7469,
-      "total": 132542.0,
+      "va_share": 0.7429,
+      "total": 133258.0,
       "shape": "P",
       "hvn": [
         50810.0
@@ -58,24 +58,24 @@
       "tpo_poc": 50810.0,
       "migration": "higher"
     },
-    "last_date": "2026-12-30",
-    "last_close": 50302.0,
+    "last_date": "2026-12-31",
+    "last_close": 50252.0,
     "position": {
       "pos": "inside",
-      "d_poc": 112.0,
-      "d_vah": -58.0,
-      "d_val": 282.0,
-      "d_poc_atr": 0.1497,
-      "d_vah_atr": -0.0775,
-      "d_val_atr": 0.3769
+      "d_poc": 62.0,
+      "d_vah": -108.0,
+      "d_val": 232.0,
+      "d_poc_atr": 0.1,
+      "d_vah_atr": -0.1742,
+      "d_val_atr": 0.3741
     },
     "acceptance": {
       "side": null,
       "count": 0,
       "accepted": false
     },
-    "failed_auction_today": "failed_above",
-    "atr": 748.2143
+    "failed_auction_today": null,
+    "atr": 620.1429
   },
   "profiles": [
     {
@@ -91,8 +91,8 @@
       "high": 50879.0,
       "low": 48433.0,
       "va_width": 940.0,
-      "va_share": 0.7137,
-      "total": 346456.0,
+      "va_share": 0.7136,
+      "total": 346531.0,
       "shape": "D",
       "hvn": [
         49730.0
@@ -116,8 +116,8 @@
       "high": 51496.0,
       "low": 50680.0,
       "va_width": 380.0,
-      "va_share": 0.7057,
-      "total": 335342.0,
+      "va_share": 0.7058,
+      "total": 335259.0,
       "shape": "b",
       "hvn": [
         50990.0
@@ -141,8 +141,8 @@
       "high": 51031.0,
       "low": 48833.0,
       "va_width": 1580.0,
-      "va_share": 0.7071,
-      "total": 412317.0,
+      "va_share": 0.7074,
+      "total": 412708.0,
       "shape": "B",
       "hvn": [
         49150.0,
@@ -170,7 +170,7 @@
       "low": 47892.0,
       "va_width": 1380.0,
       "va_share": 0.7184,
-      "total": 500884.0,
+      "total": 500886.0,
       "shape": "B",
       "hvn": [
         48310.0,
@@ -199,8 +199,8 @@
       "high": 50921.0,
       "low": 49897.0,
       "va_width": 340.0,
-      "va_share": 0.7296,
-      "total": 184830.0,
+      "va_share": 0.7294,
+      "total": 184760.0,
       "shape": "b",
       "hvn": [
         50210.0
@@ -216,7 +216,7 @@
       "kind": "volume",
       "complete": false,
       "start": "2026-12-28 00:00:00",
-      "end": "2026-12-30 00:00:00",
+      "end": "2026-12-31 00:00:00",
       "row_size": 20.0,
       "poc": 50810.0,
       "vah": 50900.0,
@@ -224,8 +224,8 @@
       "high": 50943.0,
       "low": 50205.0,
       "va_width": 220.0,
-      "va_share": 0.7469,
-      "total": 132542.0,
+      "va_share": 0.7429,
+      "total": 133258.0,
       "shape": "P",
       "hvn": [
         50810.0
