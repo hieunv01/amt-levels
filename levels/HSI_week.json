@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^HSI",
   "kind": "tpo",
-  "generated_utc": "2026-12-31T01:21:31+00:00",
+  "generated_utc": "2026-12-31T02:36:27+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -40,7 +40,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-28 00:00:00",
-      "end": "2026-12-30 00:00:00",
+      "end": "2026-12-31 00:00:00",
       "row_size": 9.77,
       "poc": 22602.895,
       "vah": 22705.48,
@@ -48,8 +48,8 @@
       "high": 22797.339844,
       "low": 22330.910156,
       "va_width": 302.87,
-      "va_share": 0.7074,
-      "total": 270.0,
+      "va_share": 0.7285,
+      "total": 291.0,
       "shape": "B",
       "hvn": [
         22456.345,
@@ -64,24 +64,24 @@
       "low_quality": "normal",
       "migration": "overlap_higher"
     },
-    "last_date": "2026-12-30",
-    "last_close": 22723.81,
+    "last_date": "2026-12-31",
+    "last_close": 22621.29,
     "position": {
-      "pos": "above",
-      "d_poc": 521.4855,
-      "d_vah": 86.7205,
-      "d_val": 692.4605,
-      "d_poc_atr": 1.6474,
-      "d_vah_atr": 0.274,
-      "d_val_atr": 2.1876
+      "pos": "inside",
+      "d_poc": 418.9641,
+      "d_vah": -15.8009,
+      "d_val": 589.9391,
+      "d_poc_atr": 1.3484,
+      "d_vah_atr": -0.0509,
+      "d_val_atr": 1.8987
     },
     "acceptance": {
-      "side": "above",
-      "count": 1,
+      "side": null,
+      "count": 0,
       "accepted": false
     },
-    "failed_auction_today": null,
-    "atr": 316.5451
+    "failed_auction_today": "failed_above",
+    "atr": 310.7008
   },
   "profiles": [
     {
@@ -97,8 +97,8 @@
       "high": 22781.029297,
       "low": 21915.880859,
       "va_width": 381.03,
-      "va_share": 0.7111,
-      "total": 578.0,
+      "va_share": 0.7116,
+      "total": 579.0,
       "shape": "B",
       "hvn": [
         22378.185,
@@ -227,7 +227,7 @@
       "kind": "tpo",
       "complete": false,
       "start": "2026-12-28 00:00:00",
-      "end": "2026-12-30 00:00:00",
+      "end": "2026-12-31 00:00:00",
       "row_size": 9.77,
       "poc": 22602.895,
       "vah": 22705.48,
@@ -235,8 +235,8 @@
       "high": 22797.339844,
       "low": 22330.910156,
       "va_width": 302.87,
-      "va_share": 0.7074,
-      "total": 270.0,
+      "va_share": 0.7285,
+      "total": 291.0,
       "shape": "B",
       "hvn": [
         22456.345,

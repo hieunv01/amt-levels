@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^AXJO",
   "kind": "tpo",
-  "generated_utc": "2026-12-31T01:21:33+00:00",
+  "generated_utc": "2026-12-31T02:36:30+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -46,32 +46,35 @@
       "end": "2026-12-31 00:00:00",
       "row_size": 1.992,
       "poc": 9076.548,
-      "vah": 9089.496,
-      "val": 9043.68,
+      "vah": 9093.48,
+      "val": 9039.696,
       "high": 9107.799805,
-      "low": 8990.299805,
-      "va_width": 45.816,
-      "va_share": 0.709,
-      "total": 268.0,
-      "shape": "P",
+      "low": 8969.200195,
+      "va_width": 53.784,
+      "va_share": 0.7113,
+      "total": 284.0,
+      "shape": "B",
       "hvn": [
+        8996.868,
         9076.548
       ],
-      "lvn": [],
+      "lvn": [
+        9024.756
+      ],
       "high_quality": "excess",
-      "low_quality": "normal",
-      "migration": "higher"
+      "low_quality": "excess",
+      "migration": "overlap_higher"
     },
     "last_date": "2026-12-31",
-    "last_close": 8990.3,
+    "last_close": 8979.4,
     "position": {
       "pos": "inside",
-      "d_poc": 21.3198,
-      "d_vah": -51.3882,
-      "d_val": 113.9478,
-      "d_poc_atr": 0.2462,
-      "d_vah_atr": -0.5935,
-      "d_val_atr": 1.3161
+      "d_poc": 10.4204,
+      "d_vah": -62.2876,
+      "d_val": 103.0484,
+      "d_poc_atr": 0.1183,
+      "d_vah_atr": -0.7071,
+      "d_val_atr": 1.1699
     },
     "acceptance": {
       "side": null,
@@ -79,7 +82,7 @@
       "accepted": false
     },
     "failed_auction_today": "failed_above",
-    "atr": 86.5785
+    "atr": 88.0856
   },
   "profiles": [
     {
@@ -237,21 +240,24 @@
       "end": "2026-12-31 00:00:00",
       "row_size": 1.992,
       "poc": 9076.548,
-      "vah": 9089.496,
-      "val": 9043.68,
+      "vah": 9093.48,
+      "val": 9039.696,
       "high": 9107.799805,
-      "low": 8990.299805,
-      "va_width": 45.816,
-      "va_share": 0.709,
-      "total": 268.0,
-      "shape": "P",
+      "low": 8969.200195,
+      "va_width": 53.784,
+      "va_share": 0.7113,
+      "total": 284.0,
+      "shape": "B",
       "hvn": [
+        8996.868,
         9076.548
       ],
-      "lvn": [],
+      "lvn": [
+        9024.756
+      ],
       "high_quality": "excess",
-      "low_quality": "normal",
-      "migration": "higher"
+      "low_quality": "excess",
+      "migration": "overlap_higher"
     }
   ]
 }
