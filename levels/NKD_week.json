@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:NKD=F",
   "kind": "volume",
-  "generated_utc": "2026-12-31T09:20:57+00:00",
+  "generated_utc": "2026-12-31T11:20:58+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -49,8 +49,8 @@
       "high": 61455.0,
       "low": 59630.0,
       "va_width": 950.0,
-      "va_share": 0.7554,
-      "total": 8903.0,
+      "va_share": 0.7575,
+      "total": 8980.0,
       "shape": "D",
       "hvn": [
         60725.0
@@ -233,8 +233,8 @@
       "high": 61455.0,
       "low": 59630.0,
       "va_width": 950.0,
-      "va_share": 0.7554,
-      "total": 8903.0,
+      "va_share": 0.7575,
+      "total": 8980.0,
       "shape": "D",
       "hvn": [
         60725.0
