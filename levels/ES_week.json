@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:ES=F",
   "kind": "volume",
-  "generated_utc": "2026-12-31T22:21:42+00:00",
+  "generated_utc": "2027-01-01T01:20:46+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
@@ -22,7 +22,7 @@
       "low": 7344.25,
       "va_width": 62.5,
       "va_share": 0.7344,
-      "total": 3994877.0,
+      "total": 3993816.0,
       "shape": "D",
       "hvn": [
         7406.25
@@ -47,7 +47,7 @@
       "low": 7272.0,
       "va_width": 127.5,
       "va_share": 0.7016,
-      "total": 4208239.0,
+      "total": 4209178.0,
       "shape": "B",
       "hvn": [
         7306.25,
@@ -97,7 +97,7 @@
       "low": 6982.5,
       "va_width": 142.5,
       "va_share": 0.7055,
-      "total": 6542012.0,
+      "total": 6541714.0,
       "shape": "B",
       "hvn": [
         7191.25,
@@ -125,7 +125,7 @@
       "low": 7278.25,
       "va_width": 87.5,
       "va_share": 0.7272,
-      "total": 7486335.0,
+      "total": 7486329.0,
       "shape": "B",
       "hvn": [
         7358.75,
@@ -153,7 +153,7 @@
       "low": 6990.5,
       "va_width": 197.5,
       "va_share": 0.7083,
-      "total": 8880305.0,
+      "total": 8879338.0,
       "shape": "B",
       "hvn": [
         7073.75,
@@ -181,7 +181,7 @@
       "low": 6922.25,
       "va_width": 237.5,
       "va_share": 0.7038,
-      "total": 10248585.0,
+      "total": 10248580.0,
       "shape": "B",
       "hvn": [
         7003.75,
@@ -197,7 +197,7 @@
       ],
       "high_quality": "normal",
       "low_quality": "excess",
-      "tpo_poc": 7106.25,
+      "tpo_poc": 7103.75,
       "migration": "overlap_lower"
     },
     {
@@ -214,7 +214,7 @@
       "low": 7344.25,
       "va_width": 62.5,
       "va_share": 0.7344,
-      "total": 3994877.0,
+      "total": 3993816.0,
       "shape": "D",
       "hvn": [
         7406.25
@@ -239,7 +239,7 @@
       "low": 7272.0,
       "va_width": 127.5,
       "va_share": 0.7016,
-      "total": 4208239.0,
+      "total": 4209178.0,
       "shape": "B",
       "hvn": [
         7306.25,
