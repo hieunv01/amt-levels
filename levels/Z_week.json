@@ -4,7 +4,7 @@
   "by": "week",
   "source": "yfinance:^FTSE",
   "kind": "tpo",
-  "generated_utc": "2027-01-01T15:21:10+00:00",
+  "generated_utc": "2027-01-01T15:47:52+00:00",
   "cfd_shift": 0.0,
   "summary": {
     "regime": "balance",
